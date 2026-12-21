@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>শীতের গোসল পর্ব ৩ স্ক্রিপ্ট</title>
+<meta name="claude:search" content="Episode 3 (finale) script for a Bangla cartoon YouTube Shorts series at a tea stall: the bath live video goes viral as a ghost scream, the whole neighbourhood arrives with buckets for free tea, the owner ends the offer and gives the hero one cup of cold tea. Continuity and gap check against episode 2, shot-by-shot script, hook test, retention map, dry run, ElevenLabs line list with credit estimate, title, thumbnail and production checklist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;800&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b2221);--ink:light-dark(#14211f,#eef5f3);--mut:light-dark(#4f6360,#a9bfbb);--teal:light-dark(#0e5f5c,#3fb3ab);--tealbg:light-dark(#0e5f5c,#0f3a38);--sun:#f2b134;--red:light-dark(#d23c27,#ff7a5c);--line:light-dark(#dbe6e3,#21413e);--card:light-dark(#f3f8f7,#112e2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo Da 2","Hind Siliguri",system-ui,sans-serif;line-height:1.15;margin:0}
+h1{font-size:clamp(30px,4.4vw,46px);font-weight:800}
+h2{font-size:clamp(24px,3vw,34px);font-weight:800;margin-bottom:14px}
+h3{font-size:20px;font-weight:800;line-height:1.3;margin-bottom:8px}
+p{margin:0 0 12px;max-width:72ch}
+.band{padding:32px 20px;padding-block:clamp(26px,4vw,52px);padding-inline:max(5vw,16px)}
+.in{max-width:1100px;margin:0 auto}
+.hero{background:var(--tealbg);color:#fff}
+.hero p{color:#d6ebe8}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.meta span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 16px;font-size:14.5px}
+.board{margin-top:22px;max-width:560px;background:#1e2b22;border:6px solid #8a5a2b;border-radius:8px;padding:16px 20px;color:#f4f1e6;font:600 20px/1.45 "Baloo Da 2",sans-serif}
+.board small{display:block;font:600 14px/1.4 "Hind Siliguri",sans-serif;color:var(--sun);margin-bottom:4px}
+.alt{background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:start;vertical-align:top;padding:12px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--mut);font-size:14px}
+td.t{white-space:nowrap;font-weight:600;color:var(--teal)}
+.script th:nth-child(2){width:36%}
+.who{font-weight:700}
+.dir{color:var(--mut);font-size:14.5px}
+.sfx{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--red)}
+.beat{font-size:13.5px;font-weight:600;color:var(--teal);display:block;margin-bottom:2px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.card code{font-family:inherit;font-weight:600;color:var(--teal)}
+ul{margin:0;padding-inline-start:1.2em}
+li{margin-bottom:6px}
+.note{font-size:14px;color:var(--mut)}
+@media(max-width:640px){.script thead{display:none}.script tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.script td{border:0;padding:4px 4px}.script td.t{padding-top:0}}
+.scroll{overflow-x:auto}
+.ok,.no,.mid,.sm{display:inline-block;border-radius:999px;padding:8px 12px;font-size:13.5px;line-height:1.2;font-weight:600;white-space:nowrap}
+.ok{background:light-dark(#dcefe9,#14403b);color:var(--teal)}.no{background:light-dark(#fbe3dd,#4a1f17);color:var(--red)}.mid{background:light-dark(#fdf0d2,#4a3a12);color:light-dark(#7a5300,#f2c75c)}
+.verdict{border:1px solid var(--sun);background:light-dark(#fdf6e3,#2a2610);padding:16px 20px;border-radius:12px;margin:6px 0 4px;max-width:80ch}
+nav.jump{display:flex;flex-wrap:wrap;gap:6px;padding:10px max(5vw,16px);border-bottom:1px solid var(--line)}
+nav.jump a{color:var(--teal);font-weight:600;text-decoration:none;padding:8px 12px;border-radius:8px}
+nav.jump a:hover,nav.jump a:focus-visible{background:var(--card);outline:2px solid var(--teal)}
+.sm{background:var(--card);color:var(--mut);border:1px solid var(--line)}
+
+.scores th:nth-child(2),.scores th:nth-child(4),.scores td:nth-child(2),.scores td:nth-child(4){white-space:nowrap;text-align:center;font-weight:600}
+.scores td:first-child{min-width:9em}
+@media(max-width:640px){.scores tr{display:grid;grid-template-columns:1fr 4em 4em;border-bottom:1px solid var(--line)}.scores th,.scores td{border:0;padding:8px 4px}.scores td:first-child{min-width:0}.scores th:nth-child(3),.scores td:nth-child(3){grid-column:1/-1;order:4;padding-top:0}.scores th:nth-child(3){display:none}}
+summary{cursor:pointer;font-weight:600;color:var(--teal);padding:8px 0}
+details[open] summary{margin-bottom:10px}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="in">
+  <p style="margin-bottom:6px;color:var(--sun);font-weight:600">Life Flicks · শীতের গোসল সিরিজ · শেষ পর্ব</p>
+  <h1>শীতের গোসল: ভাইরাল ভূত · পর্ব ৩</h1>
+  <p style="margin-top:10px">ভিডিও আপলোড হয়েছে, দশ লাখ ভিউ! কিন্তু মানুষ ভাইরাল করেছে শুধু শেষের অন্ধকার পর্দা আর চিৎকারটা, নাম দিয়েছে "শীতের ভোরে ভূতের চিৎকার"। কুদ্দুস সেটাকেই প্রমাণ বলে চা চাইতে আসে, তখন দোকানের সামনে বালতি হাতে শত শত মানুষ। লাইভে নুসরাত নিজেই বলেছিল "পাবেন ৭ দিনের জন্য ফ্রি চা", দশ লাখ মানুষ শুনে ফেলেছে। মামা চক দিয়ে লিখে দেন "অফার শেষ!", তারপর চুপচাপ কুদ্দুসকে এক কাপ চা দেন। চা-টা ঠান্ডা।</p>
+  <div class="meta"><span>আপলোড: ২৮ ডিসেম্বর ২০২৬</span><span>দৈর্ঘ্য: প্রায় ৪০ সেকেন্ড</span><span>সংলাপ: ১০ লাইন, ৫৩ শব্দ</span><span>চরিত্র: কুদ্দুস, মামা, নুসরাত, ফজলু, হাবিব + ভিড়</span></div>
+  <div class="board"><small>দোকানের বোর্ড, পর্ব ৩-এর শেষে</small>নিয়ম: ঠান্ডা পানিতে গোসল = ৭ দিন চা ফ্রি<br><span style="font-size:22px;color:#ff7b6b">অফার শেষ!</span></div>
+ </div>
+</header>
+<nav class="jump" aria-label="অংশগুলো"><a href="#sync">পর্ব ২ থেকে ৩: সুতো আর ফাঁক</a><a href="#idea">গল্পের মূল</a><a href="#script">স্ক্রিপ্ট</a><a href="#hook">হুক ও রিটেনশন</a><a href="#check">ড্রাই রান ও ভয়েস</a><a href="#pack">টাইটেল, থাম্ব, প্রোডাকশন</a></nav>
+
+<section class="band" id="sync">
+ <div class="in">
+  <h2>পর্ব ২ থেকে পর্ব ৩: সুতো আর ফাঁক</h2>
+  <div class="verdict"><b>পর্ব ২ (সংস্করণ ৫) এখন এই পর্বের সাথে মেলানো।</b> পর্ব ২-এ কুদ্দুস নিজেই নুসরাতকে দিয়ে লাইভ করায়, আর গোপনে বলে "তিন কইলেই ক্যামেরা ঢাইকা দিবি"। লোভে প্ল্যান বাতিল করলেও নুসরাত শোনে না, ক্যামেরা ঢেকে দেয়। মামা দোকানে বসে ফোনে দেখেন শুধু অন্ধকার। নিচের প্রতিটা সুতো সেই অনুযায়ী মেলানো। <a href="https://claude.ai/artifact/6mwMixtAW1EFvUdNDNpCar">পর্ব ২-এর স্ক্রিপ্ট</a></div>
+  <div class="scroll" style="margin-top:18px"><table style="min-width:760px">
+   <thead><tr><th>পর্ব ২-এ যা আছে</th><th>ফাঁকটা কোথায়</th><th>কীভাবে মেটালাম</th></tr></thead>
+   <tbody>
+    <tr><td>পর্ব ২-এ লাইভ চলতেই থাকে, শুধু "তিন"-এ নুসরাত বুড়ো আঙুলে ক্যামেরা ঢাকে।</td><td>আপলোড হওয়া ভিডিওতে কী থাকবে, আর কোন অংশ ভাইরাল হবে, তা দুই পর্বে একই হতে হবে।</td><td><span class="ok">মেলে</span> ভিডিওতে আছে পুকুরঘাটে কুদ্দুসের ভাব নেওয়া আর ঝাঁপের ভঙ্গি, তারপর কালো পর্দা (কোণে আঙুলের কিনারা), তার পেছনে ঝপাস আর চিৎকার। মানুষ শেয়ার করেছে শুধু শেষের কালো অংশটা, তাই "ভূত"। মামার যুক্তি: "আগে ভাব, পরে অন্ধকার।"</td></tr>
+    <tr><td>পর্ব ২-এ মামা দোকানে বসে লাইভ দেখেন, গোসল হয় দোকান থেকে দূরের পুকুরঘাটে।</td><td>মামার কাছে লাইভই একমাত্র প্রমাণ, তাই তাঁর "প্রমাণ নাই" ন্যায্য। পর্ব ৩-এ তিনি কেন চা দেন, তার নতুন কারণ লাগবে।</td><td><span class="ok">পর্ব ৩-এ মেটানো</span> মামা দেখেন কুদ্দুসের সর্দি, তিনটা কম্বল, লাল নাক। নরম গলায় বলেন, "তোমার সর্দিটাই প্রমাণ... তুমি পাবা। এক কাপ।"</td></tr>
+    <tr><td>পর্ব ২-এ নুসরাত লাইভের শুরুতেই বলে "পাবেন ৭ দিনের জন্য ফ্রি চা...", লাইভের নামেও নিয়ম লেখা, আর কমেন্ট "পুকুর লাগে না, কাল বালতি নিয়া দোকানে আসতেছি 🪣"।</td><td>পর্ব ৩-এর ভিড় আসতে হলে দর্শককে নিয়মটা জানতে হবে।</td><td><span class="ok">মেলে</span> ভিড়ের একজনের ফোনে সেই লাইভ বাজে, নুসরাতের গলায় শোনা যায় "পাবেন ৭ দিনের জন্য ফ্রি চা..." (পর্ব ২-এর অডিও থেকেই)।</td></tr>
+    <tr><td>পর্ব ২-এ নুসরাত ভুল বুঝে লাইভে বলে "এখনই প্ল্যান মোতাবেক কাজ শুরু হবে!", আর শেষে মামার সামনেই ফাঁস করে "প্ল্যান মতো ঢাইকা দিছি, ভাই!"</td><td>মামা জানেন কুদ্দুস ফাঁকির প্ল্যান করেছিল। তাহলে পর্ব ৩-এ তিনি চা দেন কেন, আর দশ লাখ মানুষের "সাক্ষী" কথাটা তিনি কীভাবে নেন?</td><td><span class="ok">পর্ব ৩-এ মেটানো</span> "দশ লাখ মানুষ সাক্ষী!" শুনে মামা ভিডিওটা টেনে ঠিক "প্ল্যান মোতাবেক" অংশটা বাজান, ভুরু তোলেন। তারপর বলেন "পানি পড়ছে কই?"। শেষে চা দেন সর্দি দেখে: প্ল্যান যা-ই হোক, কুদ্দুস সত্যিই ভিজেছিল।</td></tr>
+    <tr><td>পর্ব ২-এর শেষ প্রশ্ন: "ভিডিওটা কি আপলোড হবে?"</td><td>–</td><td><span class="ok">উত্তর ০:০২-এ</span> হ্যাঁ, আপলোড হয়েছে, দশ লাখ ভিউ। কিন্তু উত্তরের সাথেই নতুন মোচড়: ভাইরাল হয়েছে "ভূত" হিসেবে।</td></tr>
+    <tr><td>পর্ব ২-এ কুদ্দুস বরফ-ঠান্ডা পানিতে ভিজে, বিশাল হাঁচি দিয়ে কাঠের মতো পড়ে যায়।</td><td>–</td><td><span class="ok">মেলে</span> পর্ব ৩-এ তার সর্দি: তিনটা কম্বল, লাল নাক, একটু পর পর হাঁচি। আর সেই সর্দিই শেষে প্রমাণ হয়।</td></tr>
+    <tr><td>পর্ব ২-এ কুদ্দুস কোনো চা পায় না।</td><td>–</td><td><span class="ok">মেলে</span> পর্ব ৩-এর এক কাপই তিন পর্বে তার প্রথম ফ্রি চা।</td></tr>
+    <tr><td>পর্ব ১-এর শেষে মামা চক দিয়ে লেখেন "(প্রমাণ সহ)"। পর্ব ২-এ কেটলিতে তালা।</td><td>–</td><td><span class="ok">মেলে</span> পর্ব ৩-এর শেষে একই চক দিয়ে লেখা হয় "অফার শেষ!"। আর শেষ জোক নিয়মের প্রথম শব্দ নিয়ে: "ঠান্ডা"।</td></tr>
+   </tbody>
+  </table></div>
+  <p class="note" style="margin-top:12px"><b>আগের পরিকল্পনা থেকে বাদ:</b> পুরনো পরিকল্পনায় পর্ব ৩ ছিল পুকুরে গোসল, আর বাবলু বোর্ডে লিখত "অফার শেষ"। পুকুর এখন পর্ব ২-এ চলে গেছে, তাই পর্ব ৩-এ আর পুকুর নেই। ভিড় বালতি হাতে দোকানেই আসে, কারণ কুদ্দুসের দশা দেখে সবাই বুঝেছে: দূরে গোসল করলে প্রমাণ থাকে না, তাই এবার মামার চোখের সামনে। আর "অফার শেষ" এখন মামা নিজেই লেখেন, তাই বাবলু এই সিরিজে আসে না। ২৫ ডিসেম্বর বাবলুর আলাদা Short থাকলে সেটা আলাদাই থাকবে।</p>
+ </div>
+</section>
+
+<section class="band alt" id="idea">
+ <div class="in">
+  <h2>গল্পের মূল</h2>
+  <div class="grid2">
+   <div class="card">
+    <h3>এক লাইনে</h3>
+    <p>কুদ্দুস ভাইরাল হয়, কিন্তু ভূত হিসেবে। সেই ভাইরাল ভিডিও দেখে পুরো এলাকা ফ্রি চায়ের জন্য বালতি হাতে হাজির হয়, তাই মামা অফার বন্ধ করে দেন। সবার শেষে মামা কুদ্দুসকে তার পাওনা এক কাপ চা দেন, কিন্তু ঠান্ডা।</p>
+    <h3 style="margin-top:16px">তিন পর্বে চরিত্রের যাত্রা</h3>
+    <ul>
+     <li><b>কুদ্দুস:</b> পর্ব ১-এ ফাঁকি দেয়, পর্ব ২-এ ভয় পায় কিন্তু লোভে ভেজে, পর্ব ৩-এ শেষ পর্যন্ত চা পায়। পুরো সিরিজে সে নিয়মের ফাঁক খুঁজেছে, শেষে সেই নিয়মের একটা শব্দেই ধরা খায়।</li>
+     <li><b>নুরু মামা:</b> প্রতিবার জেতেন, কিন্তু শেষ পর্বে নরম হন: কুদ্দুসের সর্দি দেখে মেনে নেন সে সত্যিই ভিজেছিল। তবে মামা তো মামাই, চা-টা দেন ঠান্ডা।</li>
+     <li><b>নুসরাত:</b> পর্ব ২-এ কুদ্দুসের কথায় লাইভ করেছিল আর প্ল্যান মতো ক্যামেরা ঢেকেছিল। পর্ব ৩-এ ভাইরালের খবর নিয়ে আসে।</li>
+    </ul>
+   </div>
+   <div class="card">
+    <h3>তিনটা চেনা সত্য</h3>
+    <ul>
+     <li><b>ভুল জিনিস ভাইরাল হওয়া:</b> আপনি যা দেখাতে চেয়েছেন, মানুষ তা নয়, অন্য কিছু নিয়ে মেতে ওঠে। ইন্টারনেটে এটা সবাই দেখেছে।</li>
+     <li><b>"ফ্রি" শুনলে ভিড়:</b> বাংলাদেশের যেকোনো দোকানের অফারে যা হয়।</li>
+     <li><b>শীতের সর্দি:</b> কম্বল মুড়ি, লাল নাক, হাঁচি।</li>
+    </ul>
+    <h3 style="margin-top:16px">শেষটা কেন খোলা</h3>
+    <p>কুদ্দুসের গল্প শেষ হয় (এক কাপ চা পায়), কিন্তু শেষ ফ্রেমে মামা বোর্ডের কোণে ছোট করে লেখেন: <b>"গরমের অফার আসছে..."</b>। সিরিজ শেষ, কিন্তু প্রশ্ন থেকে যায়: গরমে মামার নতুন নিয়ম কী হবে? এই প্রশ্ন কমেন্ট টানবে, আর পরের সিরিজের দর্শক জমা রাখবে।</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="script">
+ <div class="in">
+  <h2>স্ক্রিপ্ট, শট ধরে</h2>
+  <p>দৈর্ঘ্য প্রায় ৪০ সেকেন্ড: গল্প ৩৫, শেষ কার্ড ৫। সংলাপ ১০ লাইন, ৫৩ শব্দ, সব স্পিচ বাবলে। ফোনের ভেতরের ভিডিও দেখানো হবে বড় করে, যেন দর্শক নিজেই ফোনটা দেখছে।</p>
+  <table class="script">
+   <thead><tr><th>সময়</th><th>পর্দায় যা দেখা যাবে</th><th>সংলাপ আর শব্দ</th></tr></thead>
+   <tbody>
+    <tr><td class="t">০:০০–০:০৪</td><td><span class="beat">হুক: দশ লাখ ভিউ</span>প্রথম ফ্রেমে ফোনের স্ক্রিন পুরো পর্দা জুড়ে: ভিউ কাউন্টার পাগলের মতো ঘুরছে, <b>১২,৪০০ → ৩ লাখ → ১০ লাখ</b>, নোটিফিকেশনের বৃষ্টি। ফোন সরে গেলে দেখা যায় নুসরাত দৌড়ে আসছে। বেঞ্চে তিনটা কম্বল মুড়ি দিয়ে বসে কুদ্দুস, নাক টকটকে লাল।</td><td><span class="sfx">শব্দ: প্রথম ফ্রেমেই নোটিফিকেশনের টিং-টিং-টিং বৃষ্টি</span><br><span class="who">নুসরাত</span> <span class="dir">(হাঁপাতে হাঁপাতে)</span>: কুদ্দুস ভাই! ভিডিও আপলোড হইছে! দশ লাখ ভিউ!<br><span class="who">কুদ্দুস</span> <span class="dir">(কম্বল ছুঁড়ে লাফিয়ে উঠে, নাক বন্ধ গলায়)</span>: হাঁচ্চো! আমি... ভাইরাল!?</td></tr>
+    <tr><td class="t">০:০৪–০:০৯</td><td><span class="beat">শুরুর বিস্ময়: ভাইরাল, কিন্তু ভূত</span>নুসরাত বিব্রত হাসি দিয়ে ফোনটা দেখায়। ভাইরাল ক্লিপ: পুরো কালো পর্দা, কোণে নুসরাতের আঙুলের গোলাপি কিনারা, শুধু শব্দ। ক্লিপের নাম: <b>"শীতের ভোরে ভূতের চিৎকার 👻"</b>। কমেন্ট ভেসে যায়: <b>"ভাই এইটা জ্বিন"</b>, <b>"রাতে দেখবেন না"</b>। কুদ্দুসের মুখ ধীরে ঝুলে পড়ে।</td><td><span class="sfx">শব্দ: ফোন থেকে পর্ব ২-এর সেই ঝপাস আর "আআআআআ!", তারপর ভূতের সিনেমার মতো "উঁউঁউঁ" সুর</span><br><span class="who">নুসরাত</span> <span class="dir">(দাঁত বের করে, অস্বস্তিতে)</span>: ইয়ে... ভূত হিসাবে।</td></tr>
+    <tr><td class="t">০:০৯–০:১৪</td><td><span class="beat">দাবি: দশ লাখ সাক্ষী</span>দোকানে কুদ্দুস কম্বল জড়িয়েই কাউন্টারে ফোন ঠুকে রাখে। মামা ফোন দূরে ধরে দেখেন: কুদ্দুসের নায়কোচিত ভাব, তারপর ভিডিওটা টেনে ঠিক সেই জায়গায় থামান যেখানে নুসরাত বলছে "এখনই প্ল্যান মোতাবেক কাজ শুরু হবে!"। মামার এক ভুরু ওঠে, কুদ্দুস কম্বলের ভেতর একটু ঢুকে যায়। তারপর ঘাটে ঝাঁপের ভঙ্গি আর কালো পর্দা।</td><td><span class="who">কুদ্দুস</span> <span class="dir">(জোর গলায়, হাঁচি চেপে)</span>: দশ লাখ মানুষ সাক্ষী! এবার চা দেন!<br><span class="sfx">শব্দ: ফোন থেকে নুসরাতের "এখনই প্ল্যান মোতাবেক কাজ শুরু হবে!" (পর্ব ২-এর অডিও থেকে, নতুন ক্রেডিট লাগে না)</span><br><span class="who">নুরু মামা</span> <span class="dir">(ফোন থেকে চোখ না সরিয়ে)</span>: পানি পড়ছে কই? আগে ভাব, পরে অন্ধকার।</td></tr>
+    <tr><td class="t">০:১৪–০:১৮</td><td><span class="beat">প্রমাণ ভেঙে পড়ে</span>ফজলু এক নিঃশ্বাসে হুবহু সেই চিৎকার দিয়ে দেখান, এমনকি হাবিব চাচাও নির্বিকার মুখে মাথা নাড়েন। কুদ্দুস কম্বলের ভেতর আরও ছোট হয়ে যায়।</td><td><span class="who">ফজলু</span> <span class="dir">(গলা ছেড়ে, তারপর কাঁধ ঝাঁকিয়ে)</span>: আআআআ! এই চিৎকার তো আমিও পারি।</td></tr>
+    <tr><td class="t">০:১৮–০:২৩</td><td><span class="beat">মোড়: দশ লাখ মানুষের ফল</span>মাটি কাঁপার মতো গুমগুম শব্দ। হাবিব চাচা চায়ে চুমুক দিতে দিতে দোকানের বাইরে তাকান। কাট: দোকানের সামনে বিশাল ভিড়। সবার হাতে বালতি, মগ, গামছা, সবাই কাঁপছে। একজনের ফোনে সেই ভাইরাল লাইভ বাজছে, নুসরাতের গলা: "পাবেন ৭ দিনের জন্য ফ্রি চা..."</td><td><span class="sfx">শব্দ: ভিড়ের গুমগুম, তারপর তালে তালে "চা ফ্রি! চা ফ্রি!" (নিজে বানানো)</span><br><span class="who">হাবিব চাচা</span> <span class="dir">(মুখে কোনো ভাব নেই)</span>: নুরু... বাইরে চাইয়া দেখ।</td></tr>
+    <tr><td class="t">০:২৩–০:২৭</td><td><span class="beat">মামার আতঙ্ক: অফার শেষ</span>মামার মুখ সাদা হয়ে যায়: একশো মানুষ, সাত দিন করে ফ্রি চা! চক তুলে দৌড়ে গিয়ে বোর্ডের নিয়মের ওপর আড়াআড়ি বড় করে লেখেন: <b>"অফার শেষ!"</b> ভিড় একসাথে "ওওওহ" করে বালতি নামিয়ে বিড়বিড় করতে করতে চলে যায়।</td><td><span class="sfx">শব্দ: চকের তিনটা দ্রুত ক্যাঁচ, ভিড়ের হতাশ "ওওওহ" (নিজে বানানো)</span><br><span class="dir">কোনো সংলাপ নেই। মামার মুখ আর চকই যথেষ্ট।</span></td></tr>
+    <tr><td class="t">০:২৭–০:৩১</td><td><span class="beat">আবেগের মোড়: পাওনা</span>দোকান হঠাৎ চুপ। কুদ্দুস একা বেঞ্চে, মাথা নিচু। মামা কিছুক্ষণ তাকিয়ে থাকেন, তারপর আস্তে একটা কাপ এগিয়ে দেন। কুদ্দুসের চোখ ছলছল করে ওঠে। তিন পর্ব পর অবশেষে তার ফ্রি চা! দুই হাতে কাপটা ট্রফির মতো ধরে।</td><td><span class="sfx">শব্দ: সব থেমে যায়, শুধু কাপ রাখার "ঠুক"</span><br><span class="who">নুরু মামা</span> <span class="dir">(নরম গলায়)</span>: তোমার সর্দিটাই প্রমাণ... তুমি পাবা। এক কাপ।</td></tr>
+    <tr><td class="t">০:৩১–০:৩৫</td><td><span class="beat">শেষ মোচড়: ঠান্ডা চা</span>কুদ্দুস চোখ বন্ধ করে বড় চুমুক দেয়... চোখ ঝট করে খুলে যায়, চুল খাড়া। মামা চোখ টিপে হাসেন, তারপর বোর্ডের কোণে চক দিয়ে ছোট করে লেখেন: <b>"গরমের অফার আসছে..."</b>। কুদ্দুস এত জোরে হাঁচি দেয় যে কম্বল উড়ে যায়।</td><td><span class="who">কুদ্দুস</span> <span class="dir">(চুমুক দিয়েই, আতঙ্কে)</span>: এইটা তো ঠান্ডা!<br><span class="who">নুরু মামা</span> <span class="dir">(চোখ টিপে, বোর্ডের দিকে ইশারা করে)</span>: নিয়মে তো ঠান্ডাই লেখা আছিল।<br><span class="sfx">শব্দ: বিশাল "হাঁচ্চো!"</span></td></tr>
+    <tr><td class="t">০:৩৫–০:৪০</td><td><span class="beat">শেষ কার্ড</span>বোর্ডের কোণের "গরমের অফার আসছে..." লেখায় জুম। বড় লেখা: <b>"শীতের গোসল · শেষ"</b> → নিচে <b>"এর পর নুরু মামার নতুন কী অফার চান? কমেন্টে বলুন"</b> → ছোট লেখা <b>"পুরো সিরিজ দেখতে প্লেলিস্টে যান"</b>।</td><td><span class="sfx">শব্দ: সিরিজের চেনা "ডান-ডান-ডুউন", এবার শেষে একটা মজার "টুং"</span></td></tr>
+   </tbody>
+  </table>
+  <p class="note" style="margin-top:12px"><b>কেন জমবে বলে মনে করি:</b> পর্ব ২-এর প্রশ্নের উত্তর মেলে প্রথম দুই সেকেন্ডে, তাই ফিরে আসা দর্শক সাথে সাথে পুরস্কার পায়। কিন্তু উত্তরের ভেতরেই নতুন মোচড় ("ভূত হিসাবে")। মাঝখানের মোড়ে কুদ্দুসের নিজের ভাইরাল ভিডিওই তার অফার শেষ করে দেয়। আর শেষ পাঞ্চ ফিরে যায় সিরিজের একদম প্রথম শব্দে: "ঠান্ডা"।</p>
+ </div>
+</section>
+
+<section class="band alt" id="hook">
+ <div class="in">
+  <h2>হুক আর রিটেনশন</h2>
+  <p>ভিডিও এখনো বানানো হয়নি। নিচের হিসাব স্ক্রিপ্ট দেখে করা সম্পাদকীয় অনুমান, কোনো ডেটা নয়।</p>
+  <div class="grid2" style="margin-top:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr))">
+   <div class="card">
+    <h3>প্রথম ৩ সেকেন্ডের পরীক্ষা</h3>
+    <div class="scroll"><table>
+     <thead><tr><th>প্রশ্ন</th><th>পর্ব ৩</th></tr></thead>
+     <tbody>
+      <tr><td>প্রথম ফ্রেমে জোরালো শব্দ আর নড়াচড়া?</td><td><span class="ok">হ্যাঁ</span> নোটিফিকেশনের বৃষ্টি, ঘুরতে থাকা ভিউ কাউন্টার</td></tr>
+      <tr><td>এক নজরে বোঝা যায়?</td><td><span class="ok">হ্যাঁ</span> "দশ লাখ ভিউ" সবাই বোঝে</td></tr>
+      <tr><td>পর্ব ২-এর দর্শকের জন্য পুরস্কার?</td><td><span class="ok">হ্যাঁ</span> ০:০২-এ "আপলোড হইছে!"</td></tr>
+      <tr><td>পর্ব ২ না দেখলেও চলে?</td><td><span class="ok">হ্যাঁ</span> "কেউ ভাইরাল হলো" এটুকুই যথেষ্ট</td></tr>
+      <tr><td>৫ সেকেন্ডের মধ্যে চমক?</td><td><span class="ok">হ্যাঁ</span> "ইয়ে... ভূত হিসাবে।"</td></tr>
+     </tbody>
+    </table></div>
+   </div>
+   <div class="card">
+    <h3>প্রতি ৪–৫ সেকেন্ডে নতুন কিছু</h3>
+    <div class="scroll"><table>
+     <thead><tr><th>সময়</th><th>দর্শক কেন থাকবে</th><th>ঝুঁকি</th></tr></thead>
+     <tbody>
+      <tr><td>০:০০</td><td>দশ লাখ ভিউ, কুদ্দুসের লাফ</td><td><span class="ok">কম</span></td></tr>
+      <tr><td>০:০৪</td><td>ভূতের ক্লিপ, কমেন্ট, ঝুলে পড়া মুখ</td><td><span class="ok">কম</span></td></tr>
+      <tr><td>০:০৯</td><td>"দশ লাখ সাক্ষী!" বনাম "পানি পড়ছে কই?"</td><td><span class="mid">মাঝারি</span> দুটো লাইন পরপর, দ্রুত রাখতে হবে</td></tr>
+      <tr><td>০:১৪</td><td>ফজলুর হুবহু চিৎকার</td><td><span class="ok">কম</span></td></tr>
+      <tr><td>০:১৮</td><td>বালতি হাতে বিশাল ভিড়: বড় দৃশ্য</td><td><span class="ok">কম</span> সবচেয়ে বড় চমক</td></tr>
+      <tr><td>০:২৩</td><td>"অফার শেষ!", ভিড়ের হতাশা</td><td><span class="ok">কম</span></td></tr>
+      <tr><td>০:২৭</td><td>চুপচাপ আবেগের মুহূর্ত</td><td><span class="mid">মাঝারি</span> ৪ সেকেন্ডের বেশি টানবেন না</td></tr>
+      <tr><td>০:৩১</td><td>ঠান্ডা চা, শেষ পাঞ্চ, হাঁচি</td><td><span class="ok">কম</span></td></tr>
+      <tr><td>০:৩৫</td><td>"গরমের অফার আসছে..." প্রশ্ন</td><td><span class="mid">মাঝারি</span> কার্ড ৫ সেকেন্ডের বেশি নয়</td></tr>
+     </tbody>
+    </table></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="check">
+ <div class="in">
+  <h2>ড্রাই রান আর ভয়েস</h2>
+  <div class="grid2" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr))">
+   <div>
+    <h3>ড্রাই রান (সেকেন্ডে ২–২.৫ শব্দ)</h3>
+    <div class="scroll"><table>
+     <thead><tr><th>লাইন</th><th>শব্দ</th><th>সময়</th></tr></thead>
+     <tbody>
+      <tr><td>নুসরাত: কুদ্দুস ভাই! ভিডিও আপলোড হইছে! দশ লাখ ভিউ!</td><td>৮</td><td>~৩.০ সে.</td></tr>
+      <tr><td>কুদ্দুস: হাঁচ্চো! আমি... ভাইরাল!?</td><td>৩</td><td>~১.৮ সে.</td></tr>
+      <tr><td>নুসরাত: ইয়ে... ভূত হিসাবে।</td><td>৩</td><td>~১.৪ সে.</td></tr>
+      <tr><td>কুদ্দুস: দশ লাখ মানুষ সাক্ষী! এবার চা দেন!</td><td>৭</td><td>~২.৬ সে.</td></tr>
+      <tr><td>মামা: পানি পড়ছে কই? আগে ভাব, পরে অন্ধকার।</td><td>৭</td><td>~২.৮ সে.</td></tr>
+      <tr><td>ফজলু: আআআআ! এই চিৎকার তো আমিও পারি।</td><td>৬</td><td>~২.৬ সে.</td></tr>
+      <tr><td>হাবিব: নুরু... বাইরে চাইয়া দেখ।</td><td>৪</td><td>~২.০ সে.</td></tr>
+      <tr><td>মামা: তোমার সর্দিটাই প্রমাণ... তুমি পাবা। এক কাপ।</td><td>৭</td><td>~৩.২ সে.</td></tr>
+      <tr><td>কুদ্দুস: এইটা তো ঠান্ডা!</td><td>৩</td><td>~১.২ সে.</td></tr>
+      <tr><td>মামা: নিয়মে তো ঠান্ডাই লেখা আছিল।</td><td>৫</td><td>~২.০ সে.</td></tr>
+     </tbody>
+    </table></div>
+    <p class="note" style="margin-top:10px">মোট ৫৩ শব্দ, প্রায় ২৩ সেকেন্ড সংলাপ, ৩৫ সেকেন্ডের গল্পে। "চা ফ্রি! চা ফ্রি!", ভিড়ের "ওওওহ", আর ফোন থেকে বাজা চিৎকার (পর্ব ২-এর অডিও থেকেই নেওয়া) নিজে বসাব, ইলেভেন ল্যাবসে নয়।</p>
+   </div>
+   <div>
+    <h3>ইলেভেন ল্যাবস (প্রতি লাইন এক টেক)</h3>
+    <div class="scroll"><table>
+     <thead><tr><th>চরিত্র · ভয়েস</th><th>যা পাঠাতে হবে</th></tr></thead>
+     <tbody>
+      <tr><td>নুসরাত · Nusrat</td><td>[breathless, excited] কুদ্দুস ভাই! ভিডিও আপলোড হইছে! দশ লাখ ভিউ!</td></tr>
+      <tr><td>কুদ্দুস · Rakin – Warm</td><td>[sneezing, blocked nose] হাঁচ্চো! আমি... ভাইরাল!?</td></tr>
+      <tr><td>নুসরাত · Nusrat</td><td>[awkward] ইয়ে... ভূত হিসাবে।</td></tr>
+      <tr><td>কুদ্দুস · Rakin – Warm</td><td>[demanding] দশ লাখ মানুষ সাক্ষী! এবার চা দেন!</td></tr>
+      <tr><td>মামা · Kupjoler Manush</td><td>[unimpressed] পানি পড়ছে কই? আগে ভাব, পরে অন্ধকার।</td></tr>
+      <tr><td>ফজলু · Rafiq</td><td>[screams, then shrugs] আআআআ! এই চিৎকার তো আমিও পারি।</td></tr>
+      <tr><td>হাবিব · Habib – Mellow</td><td>[deadpan] নুরু... বাইরে চাইয়া দেখ।</td></tr>
+      <tr><td>মামা · Kupjoler Manush</td><td>[softly] তোমার সর্দিটাই প্রমাণ... তুমি পাবা। এক কাপ।</td></tr>
+      <tr><td>কুদ্দুস · Rakin – Warm</td><td>[shocked] এইটা তো ঠান্ডা!</td></tr>
+      <tr><td>মামা · Kupjoler Manush</td><td>[sly wink] নিয়মে তো ঠান্ডাই লেখা আছিল।</td></tr>
+     </tbody>
+    </table></div>
+    <p class="note" style="margin-top:10px"><b>ক্রেডিট:</b> মোট প্রায় ৪৪০ অক্ষর, মানে প্রায় ৪৪০ ক্রেডিট। পর্ব ২-এর জন্য প্রায় ৪৩৫ লাগবে, আর এখন বাকি প্রায় ৫৩০। তাই পর্ব ২ বানানোর পর পর্ব ৩-এর জন্য ক্রেডিট থাকবে না। মাসিক ক্রেডিট নতুন হওয়া পর্যন্ত অপেক্ষা করতে হবে, অথবা প্ল্যান বাড়াতে হবে। পর্ব ৩ আপলোড ২৮ ডিসেম্বর, তার আগে ক্রেডিট লাগবে।</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="pack">
+ <div class="in">
+  <h2>টাইটেল, থাম্বনেইল আর প্রোডাকশন</h2>
+  <div class="grid2">
+   <div class="card">
+    <h3>টাইটেল</h3>
+    <p><b>ভাইরাল হলো, কিন্তু ভূত হয়ে! viral vut | শীতের গোসল পর্ব ৩</b></p>
+    <p style="margin-top:8px">বিকল্প: <b>ফ্রি চায়ের জন্য পুরো এলাকা হাজির! 😱 | শীতের গোসল শেষ পর্ব | bangla cartoon golpo</b></p>
+    <h3 style="margin-top:16px">থাম্বনেইল (আপনার "চুপ থাকলে চা ফ্রি!" লেআউটে)</h3>
+    <ul>
+     <li>লেখা: সাদা <b>"১০ লাখ ভিউ"</b>, নিচে বড় হলুদ <b>"ভূত হয়ে!?"</b></li>
+     <li>দৃশ্য: কম্বল মোড়া লাল-নাক কুদ্দুস হাঁ করে ফোনের দিকে তাকিয়ে (ফোনে কালো পর্দা আর 👻), পেছনে মামা আর নুসরাত, নিচে বালতি হাতে ভিড়ের মুখ। লাল "!"।</li>
+    </ul>
+    <h3 style="margin-top:16px">পিন করা কমেন্ট</h3>
+    <p>এর পর নুরু মামার নতুন কী অফার চান? কমেন্টে বলুন, সেরা আইডিয়া দিয়েই পরের সিরিজ বানাব 👇</p>
+   </div>
+   <div class="card">
+    <h3>প্রোডাকশন চেকলিস্ট</h3>
+    <ul>
+     <li><b>কুদ্দুস:</b> তিনটা কম্বল (তিন রঙের), টকটকে লাল নাক (কিটের <code>redNose</code>), চুল শুকনা, এলোমেলো।</li>
+     <li><b>ফোনের স্ক্রিন:</b> ভিউ কাউন্টার, নোটিফিকেশন, ভাইরাল ক্লিপের কালো পর্দা (কোণে আঙুলের কিনারা, পর্ব ২-এর সেই ফাইল থেকেই), 👻 নাম, ভেসে যাওয়া কমেন্ট। পর্ব ২-এর লাইভের নকশাই রাখবেন, যাতে চেনা যায়।</li>
+     <li><b>ভিড়:</b> কিটের এক্সট্রা ১–৮, সবার হাতে বালতি, মগ বা গামছা। কয়েকজন কাঁপছে, একজনের ফোনে ভাইরাল লাইভ।</li>
+     <li><b>বোর্ড:</b> নিয়ম + "(প্রমাণ সহ)", তার ওপর আড়াআড়ি লাল চকে "অফার শেষ!", কোণে ছোট করে "গরমের অফার আসছে..."।</li>
+     <li><b>শব্দ:</b> প্রথম ফ্রেমে নোটিফিকেশনের বৃষ্টি। ফোনের চিৎকার পর্ব ২-এর অডিও থেকে। আবেগের মুহূর্তে সব শব্দ থামবে। মিউজিক নেই।</li>
+     <li><b>সিরিজ প্লেলিস্ট:</b> পর্ব ৩-এর ডেসক্রিপশনে আর পিন করা কমেন্টে পর্ব ১ আর ২-এর লিংক দিন। শেষ পর্ব থেকে অনেকে প্রথম পর্বে ফিরে যায়।</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+</body>
+</html>

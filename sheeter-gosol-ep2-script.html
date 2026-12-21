@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>শীতের গোসল পর্ব ২ স্ক্রিপ্ট</title>
+<meta name="claude:search" content="Episode 2 script (version 6, pond version) for a Bangla cartoon YouTube Shorts series at a tea stall: the cheat drags a vlogger in to live-stream a dive into the village pond as proof, secretly planning to have her cover the camera on three while he throws a brick in for the splash sound and wets his hair with a mug. Greed at five thousand viewers makes him toss the brick and jump for real, but she does not hear and covers the camera anyway; everyone was watching the phone, so nobody saw, and the owner watching remotely sees only black. Why the pond, continuity with episodes 1 and 3, shot-by-shot script, hook test, retention map, dry run, ElevenLabs lines with credit estimate, title, thumbnail and production checklist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;800&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b2221);--ink:light-dark(#14211f,#eef5f3);--mut:light-dark(#4f6360,#a9bfbb);--teal:light-dark(#0e5f5c,#3fb3ab);--tealbg:light-dark(#0e5f5c,#0f3a38);--sun:#f2b134;--red:light-dark(#d23c27,#ff7a5c);--line:light-dark(#dbe6e3,#21413e);--card:light-dark(#f3f8f7,#112e2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo Da 2","Hind Siliguri",system-ui,sans-serif;line-height:1.15;margin:0}
+h1{font-size:clamp(30px,4.4vw,46px);font-weight:800}
+h2{font-size:clamp(24px,3vw,34px);font-weight:800;margin-bottom:14px}
+h3{font-size:20px;font-weight:800;line-height:1.3;margin-bottom:8px}
+p{margin:0 0 12px;max-width:72ch}
+.band{padding:32px 20px;padding-block:clamp(26px,4vw,52px);padding-inline:max(5vw,16px)}
+.in{max-width:1100px;margin:0 auto}
+.hero{background:var(--tealbg);color:#fff}
+.hero p{color:#d6ebe8}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.meta span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 16px;font-size:14.5px}
+.board{margin-top:22px;max-width:560px;background:#1e2b22;border:6px solid #8a5a2b;border-radius:8px;padding:16px 20px;color:#f4f1e6;font:600 20px/1.45 "Baloo Da 2",sans-serif}
+.board small{display:block;font:600 14px/1.4 "Hind Siliguri",sans-serif;color:var(--sun);margin-bottom:4px}
+.alt{background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:start;vertical-align:top;padding:12px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--mut);font-size:14px}
+td.t{white-space:nowrap;font-weight:600;color:var(--teal)}
+.script th:nth-child(2){width:36%}
+.who{font-weight:700}
+.dir{color:var(--mut);font-size:14.5px}
+.sfx{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--red)}
+.beat{font-size:13.5px;font-weight:600;color:var(--teal);display:block;margin-bottom:2px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.card code{font-family:inherit;font-weight:600;color:var(--teal)}
+ul{margin:0;padding-inline-start:1.2em}
+li{margin-bottom:6px}
+.note{font-size:14px;color:var(--mut)}
+@media(max-width:640px){.script thead{display:none}.script tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.script td{border:0;padding:4px 4px}.script td.t{padding-top:0}}
+.scroll{overflow-x:auto}
+.ok,.no,.mid,.sm{display:inline-block;border-radius:999px;padding:8px 12px;font-size:13.5px;line-height:1.2;font-weight:600;white-space:nowrap}
+.ok{background:light-dark(#dcefe9,#14403b);color:var(--teal)}.no{background:light-dark(#fbe3dd,#4a1f17);color:var(--red)}.mid{background:light-dark(#fdf0d2,#4a3a12);color:light-dark(#7a5300,#f2c75c)}
+.verdict{border:1px solid var(--sun);background:light-dark(#fdf6e3,#2a2610);padding:16px 20px;border-radius:12px;margin:6px 0 4px;max-width:80ch}
+nav.jump{display:flex;flex-wrap:wrap;gap:6px;padding:10px max(5vw,16px);border-bottom:1px solid var(--line)}
+nav.jump a{color:var(--teal);font-weight:600;text-decoration:none;padding:8px 12px;border-radius:8px}
+nav.jump a:hover,nav.jump a:focus-visible{background:var(--card);outline:2px solid var(--teal)}
+.sm{background:var(--card);color:var(--mut);border:1px solid var(--line)}
+
+.scores th:nth-child(2),.scores th:nth-child(4),.scores td:nth-child(2),.scores td:nth-child(4){white-space:nowrap;text-align:center;font-weight:600}
+.scores td:first-child{min-width:9em}
+@media(max-width:640px){.scores tr{display:grid;grid-template-columns:1fr 4em 4em;border-bottom:1px solid var(--line)}.scores th,.scores td{border:0;padding:8px 4px}.scores td:first-child{min-width:0}.scores th:nth-child(3),.scores td:nth-child(3){grid-column:1/-1;order:4;padding-top:0}.scores th:nth-child(3){display:none}}
+summary{cursor:pointer;font-weight:600;color:var(--teal);padding:8px 0}
+details[open] summary{margin-bottom:10px}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="in">
+  <p style="margin-bottom:6px;color:var(--sun);font-weight:600">Life Flicks · শীতের গোসল সিরিজ · সংস্করণ ৬ (পুকুরঘাট)</p>
+  <h1>শীতের গোসল: লাইভে পুকুরে গোসল · পর্ব ২</h1>
+  <p style="margin-top:10px">কুদ্দুস নিজেই নুসরাতকে টেনে এনে ঘোষণা দেয়: "আজ পুকুরে প্রমাণ সহ গোসল হইব!" কানে কানে আসল প্ল্যান: "তিন কইলেই ক্যামেরা ঢাইকা দিবি।" ক্যামেরা অন্ধকার থাকতে সে পুকুরে একটা ইট ছুঁড়বে, শব্দ হবে ঝপাস, তারপর মাথায় এক মগ পানি ঢেলে বলবে ডুব দিয়েছে। কিন্তু লাইভে পাঁচ হাজার দর্শক দেখে লোভে সে ইটটা ফেলে দেয়, সত্যিই ঝাঁপ দিতে চায়। ভিড়ের হইচইয়ে নুসরাত "প্ল্যান বাতিল" শোনে না, "তিন"-এ ঠিকই ক্যামেরা ঢেকে দেয়। কুদ্দুস সত্যিই পুকুরে পড়ে, কিন্তু ঘাটের সবাই তখন তাকিয়ে ছিল ফোনের দিকে, আর দোকানে বসে মামা দেখেন শুধু অন্ধকার।</p>
+  <div class="meta"><span>আপলোড: ২৪ ডিসেম্বর ২০২৬</span><span>দৈর্ঘ্য: প্রায় ৪৩ সেকেন্ড</span><span>সংলাপ: ১১ লাইন, ৬২ শব্দ</span><span>চরিত্র: কুদ্দুস, নুসরাত, মামা, ফজলু, হাবিব + ভিড়</span></div>
+  <div class="board"><small>দোকানের বোর্ড, পর্ব ২</small>নিয়ম: ঠান্ডা পানিতে গোসল = ৭ দিন চা ফ্রি<br><span style="font-size:16px;color:var(--sun)">(প্রমাণ সহ)</span> <span style="font-size:14px;opacity:.75">· পাশে কেটলিতে শিকল আর তালা</span></div>
+ </div>
+</header>
+<nav class="jump" aria-label="অংশগুলো"><a href="#why">পুকুর কেন</a><a href="#sync">পর্ব ১ ও ৩-এর সুতো</a><a href="#script">স্ক্রিপ্ট</a><a href="#hook">হুক ও রিটেনশন</a><a href="#check">ড্রাই রান ও ভয়েস</a><a href="#pack">টাইটেল, থাম্ব, প্রোডাকশন</a></nav>
+
+<section class="band" id="why">
+ <div class="in">
+  <h2>পুকুর কেন, আর কী কী বদলালাম</h2>
+  <div class="verdict"><b>ভিত্তি আপনার দুই আইডিয়া:</b> কুদ্দুস নিজেই নুসরাতকে দিয়ে লাইভ করায়, আর গোসলটা হয় পুকুরে। আমি যোগ করেছি তিনটা জিনিস: চালটাকে হাতে ধরা যায় এমন করতে একটা <b>ইট</b>, প্ল্যান বাতিলের সময় সেই ইট ফেলে দেওয়া, আর ঝাঁপের মুহূর্তে <b>ঘাটের সবার চোখ ফোনে</b>। শেষটা না থাকলে ভিড় নিজের চোখে দেখে ফেলত, আর মামার "প্রমাণ নাই" টিকত না।</div>
+  <div class="grid2" style="margin-top:20px">
+   <div class="card">
+    <h3>পুকুরে কী লাভ</h3>
+    <ul>
+     <li><b>ধাপে ধাপে বড় হয়:</b> পর্ব ১-এ কাপ ধোয়ার বালতি, পর্ব ২-এ পুরো পুকুর। আবার বালতি ঢাললে পর্ব ১-এর গ্যাগই ফিরে আসত।</li>
+     <li><b>হুকেই চমক:</b> "আজ পুকুরে গোসল" শুনে ফজলুর মুখ থেকে চা ছিটকে পড়ে। শীতের ভোরে পুকুর সবাই চেনে, তাই ভয়টা দর্শক নিজের গায়েও টের পায়।</li>
+     <li><b>মামার দূরে থাকা স্বাভাবিক:</b> পুকুরঘাট দোকান থেকে খানিক দূরে, গাছের আড়ালে। মামা কাউন্টার ছেড়ে যেতে পারেন না, তাই ফোনের লাইভই তাঁর একমাত্র চোখ।</li>
+     <li><b>কালো পর্দার শব্দ আরও বড়:</b> পুকুরে মানুষ পড়ার গভীর ঝপাস আর ঢেউয়ের শব্দ বালতির চেয়ে অনেক ভারী। পর্ব ৩-এর "ভূতের চিৎকার" ক্লিপ এতে আরও জমে।</li>
+     <li><b>ভাব নেওয়ার বড় জায়গা:</b> ঘাটের শেষ সিঁড়িতে দুই হাত মেলে ডাইভারের ভঙ্গি। পর্ব ৩-এ মামার "আগে ভাব, পরে অন্ধকার" কথাটা এতে আরও খাটে।</li>
+    </ul>
+   </div>
+   <div class="card">
+    <h3>পুকুরে কী ঝুঁকি, আর সমাধান</h3>
+    <ul>
+     <li><b>দোকান হারিয়ে যাওয়া:</b> শুরু আর শেষ দুটোই দোকানে, মাঝে তিনবার কাট করে দোকানে মামার ফোন। পুকুরে মোট সময় প্রায় ২০ সেকেন্ড, বাকিটা দোকানে।</li>
+     <li><b>ভিড় নিজের চোখে দেখে ফেলবে:</b> ঘাটের সবাই নুসরাতের পেছনে গাদাগাদি করে ফোনের পর্দায় নিজেদের দেখছে। ঝাঁপের পরের এক ঝলকে দেখা যায়, সবার মুখ ফোনের আলোয়, আর পেছনে পুকুরে ঢেউয়ের গোল দাগ। ঘটনাটা ঘটেছে তাদের পিঠের পেছনে।</li>
+     <li><b>গায়ে পুকুরের চিহ্ন থাকলে সেটাই প্রমাণ:</b> শ্যাওলা, কচুরিপানা বা মাছ রাখা যাবে না, নইলে মামার কথা টেকে না। কুদ্দুস ফেরে শুধু ভেজা আর কাঁপতে কাঁপতে। আর নুসরাত ফাঁস করে দেয় যে ভেজা চুল তো প্ল্যানেই ছিল।</li>
+     <li><b>নতুন সেট:</b> কলপাড়ের বদলে পুকুরঘাট আঁকতে হবে। খাটুনি প্রায় সমান।</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="sync">
+ <div class="in">
+  <h2>পর্ব ১ আর পর্ব ৩-এর সুতো</h2>
+  <div class="scroll"><table style="min-width:760px">
+   <thead><tr><th>যা মিলতে হবে</th><th>পর্ব ২-এ কোথায়</th></tr></thead>
+   <tbody>
+    <tr><td>পর্ব ১-এর শেষ কার্ড: "পর্ব ২-এ কুদ্দুসের নতুন চাল!"</td><td><span class="ok">০:০৪</span> কানে কানে প্ল্যান, কল্পনায় ইট আর মগের ছবি, পর্দায় লেখা "কুদ্দুসের নতুন চাল 😏"।</td></tr>
+    <tr><td>পর্ব ১-এ বালতি দিয়ে ফাঁকি</td><td><span class="ok">০:০০</span> এবার পুকুর। ফাঁকির জন্য মগ হাতে থাকলেও বড় মঞ্চ পুকুর, তাই গ্যাগ পুনরাবৃত্তি হয় না।</td></tr>
+    <tr><td>পর্ব ১-এর শেষে কুদ্দুসের চোখ ছিল মামার কেটলিতে</td><td><span class="ok">০:০০</span> কেটলিতে শিকল আর তালা। গরম পানির রাস্তা বন্ধ, তাই নতুন চাল।</td></tr>
+    <tr><td>পর্ব ৩: ভাইরাল হয় "ভূতের চিৎকার", কালো পর্দা আর চিৎকার</td><td><span class="ok">০:২৫</span> নুসরাতের বুড়ো আঙুলে ঢাকা ক্যামেরা, লাইভ চলছে, কালো পর্দার পেছনে ঝপাস আর চিৎকার। ছবি আর শব্দ হুবহু এক।</td></tr>
+    <tr><td>পর্ব ৩: পুরো এলাকা বালতি হাতে দোকানে আসে</td><td><span class="ok">০:০৭ আর ০:১৪</span> লাইভের নামে নিয়ম লেখা, আর কমেন্ট: "পুকুর লাগে না, কাল বালতি নিয়া দোকানে আসতেছি 🪣"। পুকুর বদলালেও পর্ব ৩-এর বালতির ভিড় তাই খাপ খায়: সবাই এবার মামার চোখের সামনে গোসল করতে চায়।</td></tr>
+    <tr><td>পর্ব ৩: মামা বলেন "আগে ভাব, পরে অন্ধকার"</td><td><span class="ok">০:০৭–০:২৫</span> ঘাটের সিঁড়িতে ডাইভারের ভঙ্গি, তারপর কালো পর্দা।</td></tr>
+    <tr><td>পর্ব ৩-এ ভাইরাল ক্লিপের বর্ণনায় লেখা "বালতি তোলা"</td><td><span class="mid">পর্ব ৩-এ ছোট বদল</span> পুকুর সংস্করণে বালতি তোলা নেই, আছে ঘাটে ঝাঁপের ভঙ্গি। পর্ব ৩-এর দুই জায়গায় এই কথাটা আর পুকুর নিয়ে একটা নোট বদলাতে হবে। গল্প বা সংলাপ বদলাবে না।</td></tr>
+    <tr><td>পর্ব ৩: কুদ্দুসের সর্দি, আর মামার "তোমার সর্দিটাই প্রমাণ"</td><td><span class="ok">০:৩৪</span> পড়ে যাওয়ার আগে বিশাল হাঁচি। পুকুরের পানি সর্দির আরও জোরালো কারণ।</td></tr>
+    <tr><td>পর্ব ৩-এর আবেগ: "তিন পর্ব পর প্রথম ফ্রি চা"</td><td><span class="ok">মেলে</span> পর্ব ২-এ কুদ্দুস কোনো চা পায় না।</td></tr>
+    <tr><td>পর্ব ৩ শুরু হয় "ভিডিও আপলোড হইছে!" দিয়ে</td><td><span class="ok">০:৩৪</span> শেষ ছবি "লাইভ ভিডিও আপলোড হচ্ছে... ৯৯%"।</td></tr>
+   </tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="band" id="script">
+ <div class="in">
+  <h2>স্ক্রিপ্ট, শট ধরে</h2>
+  <p>দৈর্ঘ্য প্রায় ৪৩ সেকেন্ড: গল্প ৩৮, শেষ কার্ড ৫। দুটো জায়গা পাল্টাপাল্টি দেখানো হয়: <b>পুকুরঘাট</b> (কুদ্দুস, নুসরাত, ভিড়, ফোনের লাইভ ফ্রেম) আর <b>দোকান</b> (মামা, ফজলু, হাবিব মামার ফোনে লাইভ দেখছেন)। লাইভের ফ্রেমে ওপরে লাল <b>LIVE</b> ব্যাজ, দর্শক সংখ্যা আর লাইভের নাম, ডানদিকে কমেন্ট আর হার্ট।</p>
+  <table class="script">
+   <thead><tr><th>সময়</th><th>পর্দায় যা দেখা যাবে</th><th>সংলাপ আর শব্দ</th></tr></thead>
+   <tbody>
+    <tr><td class="t">০:০০–০:০৪</td><td><span class="beat">হুক: পুকুরের ঘোষণা</span>ভোরে দোকানের কাউন্টারে কুদ্দুস ঝড়ের মতো ঢোকে, এক হাতে নুসরাতের কবজি টেনে, আরেক হাতে বোর্ডের "(প্রমাণ সহ)" লেখায় চাপড় মারে। গায়ে মাফলার, চোখে ছবির নায়কের আত্মবিশ্বাস। "পুকুরে" শুনেই ফজলুর মুখ থেকে চা ফোয়ারার মতো ছিটকে পড়ে, হাবিবের কাপ মাঝপথে থেমে যায়। মামা এক ভুরু তোলেন। পাশে কেটলিতে শিকল আর তালা।</td><td><span class="sfx">শব্দ: প্রথম ফ্রেমেই বোর্ডে জোরালো চাপড়, নায়কোচিত ব্রাসের "ট্যাঁ!", তারপর চা ছিটকানোর "ফুৎ!"</span><br><span class="who">কুদ্দুস</span> <span class="dir">(গলা ফাটিয়ে)</span>: নুসরাত, লাইভ চালু কর! আজ পুকুরে প্রমাণ সহ গোসল হইব!</td></tr>
+    <tr><td class="t">০:০৪–০:০৭</td><td><span class="beat">কুদ্দুসের নতুন চাল</span>দোকান থেকে বেরোতে বেরোতে ক্লোজ-আপ, দুজনের মুখ পাশাপাশি, ছবির রং একটু গাঢ়। কুদ্দুস নুসরাতের কানে ফিসফিস করে, মাথার ওপর কল্পনা-বাবলে তিনটা ছোট ছবি: কালো ক্যামেরা → পুকুরে ইট ছোঁড়া → মাথায় এক মগ পানি আর শয়তানি হাসি। কুদ্দুস লুঙ্গির কোঁচড়ে একটা ইট গুঁজে নেয়। নুসরাত চোখ টিপে বুড়ো আঙুল দেখায়। পর্দায় লেখা: <b>"কুদ্দুসের নতুন চাল 😏"</b></td><td><span class="sfx">শব্দ: ষড়যন্ত্রের নিচু "ডুম", বাবলে ছোট্ট "টুপ"</span><br><span class="who">কুদ্দুস</span> <span class="dir">(ফিসফিস করে)</span>: তিন কইলেই ক্যামেরা ঢাইকা দিবি।</td></tr>
+    <tr><td class="t">০:০৭–০:১৪</td><td><span class="beat">লাইভ শুরু, দুই জায়গায়</span>পুকুরঘাট: কুয়াশা-ঢাকা পানি, পাশে কলাগাছ, দূরে দুটো হাঁস। লাইভের সেলফি ফ্রেম, সামনে নুসরাত। পেছনে ঘাটের সিঁড়িতে গেঞ্জি-লুঙ্গি পরা কুদ্দুস নায়কের মতো ভাব নিয়ে দাঁড়িয়ে, কোঁচড়ে ইটের উঁচু ঢিবি স্পষ্ট, পাশের থামের আড়ালে একটা মগ। ভিড় নুসরাতের পেছনে গাদাগাদি করে ফোনের পর্দায় নিজেদের দেখছে। লাইভের নাম: <b>"🔴 ঠান্ডা পানিতে গোসল = ৭ দিন চা ফ্রি! নুরু টি স্টল"</b>, দর্শক <b>১২</b>। কাট (১ সেকেন্ড): দোকানে মামা ফোন চোখের কাছে ধরে আছেন, দুই পাশ থেকে ফজলু আর হাবিব উঁকি দিচ্ছেন।</td><td><span class="sfx">শব্দ: লাইভ শুরুর "টিং!", ভিড়ের গুঞ্জন, হাঁসের দূরের "প্যাঁক"</span><br><span class="who">নুসরাত</span> <span class="dir">(ফোনে, উচ্ছ্বাসে)</span>: হ্যালো গাইজ, লাইভে আছি! আজ শীতের সকালে কুদ্দুস ভাইয়ের ঠান্ডা পানিতে গোসল, পাবেন ৭ দিনের জন্য ফ্রি চা...</td></tr>
+    <tr><td class="t">০:১৪–০:২১</td><td><span class="beat">মোড়: পাঁচ হাজার, লোভ, ইট বাদ</span>দর্শক সংখ্যা লাফায়: ৩৪০ → ১.২ হাজার → <b>৫.১ হাজার</b>, হার্টের বন্যা। কমেন্ট: <b>"ভাই পারবেন?"</b>, <b>"পুকুর লাগে না, কাল বালতি নিয়া দোকানে আসতেছি 🪣"</b>। কুদ্দুসের চোখ চকচক করে ওঠে, কল্পনা-বাবলে সে টিভিতে। কোঁচড় থেকে ইটটা বের করে পেছনের ঝোপে ছুঁড়ে দেয়, মগটা পা দিয়ে সরিয়ে দেয়, তারপর নুসরাতের দিকে ঝুঁকে ফিসফিস করে। ঠিক তখন ভিড় চেঁচিয়ে ওঠে "কুদ্দুস! কুদ্দুস!"। নুসরাত কানে হাত দেয়, ভুল বুঝে জোরে মাথা নেড়ে বুড়ো আঙুল দেখায়, ক্যামেরার দিকে ঘুরে ঘোষণা দেয়। কাট (আধা সেকেন্ড): দোকানে "প্ল্যান" শব্দটা শুনে মামার এক ভুরু উঠে যায়।</td><td><span class="sfx">শব্দ: সংখ্যা লাফানোর সাথে "টিং-টিং-টিং", ঝোপে ইট পড়ার "ঠক", তারপর ভিড়ের তালে তালে "কুদ্দুস! কুদ্দুস!" (নিজে বানানো)</span><br><span class="who">নুসরাত</span>: ভাইয়া, পাঁচ হাজার মানুষ দেখতেছে!<br><span class="who">কুদ্দুস</span> <span class="dir">(ফিসফিস করে, জরুরি, ভিড়ের শব্দে চাপা পড়ে)</span>: প্ল্যান বাতিল!<br><span class="who">নুসরাত</span> <span class="dir">(ভুল বুঝে, ক্যামেরার দিকে জোরে)</span>: এখনই প্ল্যান মোতাবেক কাজ শুরু হবে!</td></tr>
+    <tr><td class="t">০:২১–০:২৫</td><td><span class="beat">চূড়ান্ত মুহূর্ত</span>কুদ্দুস ঘাটের শেষ সিঁড়ির কিনারে উঠে দুই হাত মেলে দেয়, ডাইভারের ভঙ্গি, স্লো-মোশন, মুখে বীরের হাসি। পায়ের কাছে পানিতে কুয়াশা। কাট: দোকানে ফজলু ফোনের দিকে ঝুঁকে গুনতে শুরু করেন। পর্দায় বিশাল সংখ্যা: <b>"এক..."</b> <b>"দুই..."</b> <b>"তি—"</b></td><td><span class="who">কুদ্দুস</span> <span class="dir">(ক্যামেরার দিকে, বুক ফুলিয়ে)</span>: এইবার সত্যি সত্যি!<br><span class="who">ফজলু</span> <span class="dir">(দোকানে, ফোনের দিকে চেয়ে)</span>: এক... দুই... তি—</td></tr>
+    <tr><td class="t">০:২৫–০:২৮</td><td><span class="beat">প্ল্যান ঠিকই চলে: অন্ধকার</span>"তি—"-তে নুসরাত গর্বের সাথে বুড়ো আঙুল ক্যামেরায় চেপে ধরে। পুরো পর্দা কালো, কোণে আঙুলের একটু গোলাপি কিনারা। দোকানে মামার ফোনেও কালো। লাইভ কিন্তু চলছে, শব্দ রেকর্ড হচ্ছে। শেষ আধা সেকেন্ডে চওড়া শট: ঘাটের সবাই ফোনের আলোয় মুখ গুঁজে কালো পর্দার দিকে তাকিয়ে, আর তাদের পেছনে পুকুরে বড় বড় ঢেউয়ের গোল দাগ। কেউ পুকুরের দিকে তাকায়নি। <span class="dir">(কালো অংশটা ছবি-শব্দসহ আলাদা করে রাখবেন। এটাই পর্ব ৩-এর "ভূতের চিৎকার" ক্লিপ।)</span></td><td><span class="sfx">শব্দ: কালো পর্দায় গভীর, ভারী ঝপাস! তারপর ঢেউয়ের ছলাৎ ছলাৎ, হাঁসের ভয়ে উড়ে যাওয়া "প্যাঁক প্যাঁক"</span><br><span class="who">কুদ্দুস</span> <span class="dir">(পর্দার বাইরে, ঠান্ডায় লম্বা চিৎকার)</span>: আআআআআ!</td></tr>
+    <tr><td class="t">০:২৮–০:৩৪</td><td><span class="beat">ধরা: নিজের প্ল্যানেই</span>দোকান। কুদ্দুস ফিরে আসে ভিজে জবজবে, লুঙ্গি থেকে টপটপ পানি পড়ে পায়ের কাছে ছোট্ট জলাশয়, নিঃশ্বাসে ধোঁয়া, দাঁতে দাঁত লেগে খটখট, শরীর কাঠের মতো শক্ত। গায়ে শ্যাওলা বা পুকুরের কোনো চিহ্ন নেই। পাশে নুসরাত খুশিতে লাফাচ্ছে। কুদ্দুসের এক চোখ কাঁপতে থাকে, সে বুঝে গেছে। ফজলু আর হাবিব ধীরে তার দিকে ঘোরেন। মামা শান্তভাবে ফোনটা ঘুরিয়ে দেখান: কালো পর্দা।</td><td><span class="sfx">শব্দ: দাঁতের খটখট, পানির টপটপ</span><br><span class="who">নুসরাত</span> <span class="dir">(গর্বে, সবার সামনে)</span>: প্ল্যান মতো ঢাইকা দিছি, ভাই!<br><span class="who">নুরু মামা</span> <span class="dir">(ফোন দেখিয়ে, হাসি চেপে)</span>: প্রমাণ নাই... তো চা-ও নাই।</td></tr>
+    <tr><td class="t">০:৩৪–০:৩৮</td><td><span class="beat">ক্লিফহ্যাঙ্গার: ৯৯%</span>কুদ্দুস একটা বিশাল হাঁচি দেয়, তারপর কাঠের তক্তার মতো সোজা পেছনে পড়ে যায়, নিজের পানির জলাশয়ে ছপাৎ। ঠিক তখন নুসরাতের ফোনে নোটিফিকেশন: <b>"লাইভ ভিডিও আপলোড হচ্ছে... ৯৯%"</b>। সবাই, মাটিতে পড়ে থাকা কুদ্দুসও, ফোনের ওপর ঝুঁকে পড়ে। প্রগ্রেস বার নড়ে না।</td><td><span class="sfx">শব্দ: হাঁচ্চো (পর্দায় বড় লেখা, নিজে বানানো শব্দ), পড়ার ছপাৎ, নোটিফিকেশনের "পিং", সাসপেন্সের নিচু টোন</span><br><span class="dir">কোনো সংলাপ নেই।</span></td></tr>
+    <tr><td class="t">০:৩৮–০:৪৩</td><td><span class="beat">শেষ কার্ড</span>৯৯%-এ আটকে থাকা প্রগ্রেস বার। বড় লেখা: <b>"পর্ব ৩: ৯৯% থেকে ১০০%?"</b> → লাল ব্যাজ <b>"২৮ ডিসেম্বর"</b> → নিচে <b>"ভিডিওটা কি আপলোড হবে? কমেন্টে বলুন"</b>।</td><td><span class="sfx">শব্দ: "ডান-ডান-ডুউন" স্টিং (পর্ব ১-এর শেষ কার্ডের মতো)</span></td></tr>
+   </tbody>
+  </table>
+  <p class="note" style="margin-top:12px"><b>গল্পের মেরুদণ্ড:</b> বড় দাবি (০:০০) → গোপন চাল, ইট আর মগ (০:০৪) → চালের ভরসায় ভাব (০:০৭) → লোভে ইট বাদ, কিন্তু কথা পৌঁছায় না (০:১৪) → চাল নিজের মতো চলে, সবার চোখ ফোনে (০:২৫) → নিজের চালেই ধরা (০:২৮)। ইটটা দর্শকের জন্য চিহ্ন: ইট কোঁচড়ে মানে ফাঁকি, ইট ঝোপে মানে এবার সত্যি। সংলাপ চাপা পড়লেও দর্শক ছবি দেখেই বোঝে।</p>
+ </div>
+</section>
+
+<section class="band alt" id="hook">
+ <div class="in">
+  <h2>হুক আর রিটেনশন</h2>
+  <p>ভিডিও এখনো বানানো হয়নি। নিচের হিসাব স্ক্রিপ্ট দেখে করা সম্পাদকীয় অনুমান, কোনো ডেটা নয়।</p>
+  <div class="grid2" style="margin-top:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr))">
+   <div class="card">
+    <h3>প্রথম ৩ সেকেন্ডের পরীক্ষা</h3>
+    <div class="scroll"><table>
+     <thead><tr><th>প্রশ্ন</th><th>সংস্করণ ৬</th></tr></thead>
+     <tbody>
+      <tr><td>প্রথম ফ্রেমে জোরালো শব্দ আর নড়াচড়া?</td><td><span class="ok">হ্যাঁ</span> বোর্ডে চাপড়, ঝড়ের মতো ঢোকা</td></tr>
+      <tr><td>চমক?</td><td><span class="ok">হ্যাঁ</span> শীতের ভোরে "পুকুরে গোসল", ফজলুর চা ছিটকানো</td></tr>
+      <tr><td>চরিত্র নিজে গল্প চালায়?</td><td><span class="ok">হ্যাঁ</span> কুদ্দুসই নুসরাতকে টেনে আনে</td></tr>
+      <tr><td>৪ সেকেন্ডে দ্বিতীয় টান?</td><td><span class="ok">হ্যাঁ</span> গোপন প্ল্যান, ইট আর মগের ছবি</td></tr>
+      <tr><td>পর্ব ১ না দেখেও চলে?</td><td><span class="ok">হ্যাঁ</span> বোর্ড আর লাইভের নামে নিয়ম লেখা</td></tr>
+     </tbody>
+    </table></div>
+   </div>
+   <div class="card">
+    <h3>প্রতি ৩–৫ সেকেন্ডে নতুন কিছু</h3>
+    <div class="scroll"><table>
+     <thead><tr><th>সময়</th><th>দর্শক কেন থাকবে</th><th>ঝুঁকি</th></tr></thead>
+     <tbody>
+      <tr><td>০:০০</td><td>"পুকুরে গোসল!", চা ছিটকানো, তালা দেওয়া কেটলি</td><td><span class="ok">কম</span></td></tr>
+      <tr><td>০:০৪</td><td>ইট আর মগের গোপন প্ল্যান: "কাজ করবে কি?"</td><td><span class="ok">কম</span></td></tr>
+      <tr><td>০:০৭</td><td>কুয়াশা-ঢাকা পুকুর, ভাব, কোঁচড়ে ইট, মামা ফোনে দেখছেন</td><td><span class="ok">কম</span></td></tr>
+      <tr><td>০:১৪</td><td>৫ হাজার, ইট ঝোপে, "প্ল্যান বাতিল!" চাপা পড়ে, নুসরাতের ভুল ঘোষণা</td><td><span class="ok">কম</span> সবচেয়ে বড় টান</td></tr>
+      <tr><td>০:২১</td><td>ডাইভারের ভঙ্গি, এক-দুই-তি...</td><td><span class="ok">কম</span></td></tr>
+      <tr><td>০:২৫</td><td>অন্ধকারে ভারী ঝপাস, সবার চোখ ফোনে, পেছনে ঢেউ</td><td><span class="ok">কম</span></td></tr>
+      <tr><td>০:২৮</td><td>নুসরাত ফাঁস করে, "প্রমাণ নাই"</td><td><span class="ok">কম</span> পাঞ্চ</td></tr>
+      <tr><td>০:৩৪</td><td>হাঁচি, পতন, ৯৯%</td><td><span class="ok">কম</span></td></tr>
+      <tr><td>০:৩৮</td><td>পর্ব ৩-এর প্রশ্ন</td><td><span class="mid">মাঝারি</span> কার্ড ৫ সেকেন্ডের বেশি নয়</td></tr>
+     </tbody>
+    </table></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="check">
+ <div class="in">
+  <h2>ড্রাই রান আর ভয়েস</h2>
+  <div class="grid2" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr))">
+   <div>
+    <h3>ড্রাই রান (সেকেন্ডে ২–২.৫ শব্দ)</h3>
+    <div class="scroll"><table>
+     <thead><tr><th>লাইন</th><th>শব্দ</th><th>সময়</th></tr></thead>
+     <tbody>
+      <tr><td>কুদ্দুস: নুসরাত, লাইভ চালু কর! আজ পুকুরে প্রমাণ সহ গোসল হইব!</td><td>১০</td><td>~৩.৮ সে.</td></tr>
+      <tr><td>কুদ্দুস: তিন কইলেই ক্যামেরা ঢাইকা দিবি।</td><td>৫</td><td>~২.০ সে.</td></tr>
+      <tr><td>নুসরাত: হ্যালো গাইজ, লাইভে আছি! আজ শীতের সকালে কুদ্দুস ভাইয়ের ঠান্ডা পানিতে গোসল, পাবেন ৭ দিনের জন্য ফ্রি চা...</td><td>১৮</td><td>~৬.৫ সে.</td></tr>
+      <tr><td>নুসরাত: ভাইয়া, পাঁচ হাজার মানুষ দেখতেছে!</td><td>৫</td><td>~১.৮ সে.</td></tr>
+      <tr><td>কুদ্দুস: প্ল্যান বাতিল!</td><td>২</td><td>~০.৯ সে.</td></tr>
+      <tr><td>নুসরাত: এখনই প্ল্যান মোতাবেক কাজ শুরু হবে!</td><td>৬</td><td>~২.৪ সে.</td></tr>
+      <tr><td>কুদ্দুস: এইবার সত্যি সত্যি!</td><td>৩</td><td>~১.২ সে.</td></tr>
+      <tr><td>ফজলু: এক... দুই... তি—</td><td>৩</td><td>~২.০ সে.</td></tr>
+      <tr><td>কুদ্দুস: আআআআআ! (চিৎকার)</td><td>–</td><td>~১.৫ সে.</td></tr>
+      <tr><td>নুসরাত: প্ল্যান মতো ঢাইকা দিছি, ভাই!</td><td>৫</td><td>~১.৮ সে.</td></tr>
+      <tr><td>মামা: প্রমাণ নাই... তো চা-ও নাই।</td><td>৫</td><td>~২.২ সে.</td></tr>
+     </tbody>
+    </table></div>
+    <p class="note" style="margin-top:10px">মোট ৬২ শব্দ আর একটা চিৎকার, প্রায় ২৬ সেকেন্ড সংলাপ, ৩৮ সেকেন্ডের গল্পে। ভিড়ের "কুদ্দুস! কুদ্দুস!", চা ছিটকানো, ইটের ঠক, হাঁস, ঢেউ, হাঁচি আর সব সাউন্ড ইফেক্ট নিজে বানাব, ইলেভেন ল্যাবসে নয়।</p>
+   </div>
+   <div>
+    <h3>ইলেভেন ল্যাবস (প্রতি লাইন এক টেক)</h3>
+    <div class="scroll"><table>
+     <thead><tr><th>চরিত্র · ভয়েস</th><th>যা পাঠাতে হবে</th></tr></thead>
+     <tbody>
+      <tr><td>কুদ্দুস · Rakin – Warm</td><td>[shouting] নুসরাত, লাইভ চালু কর! আজ পুকুরে প্রমাণ সহ গোসল হইব!</td></tr>
+      <tr><td>কুদ্দুস · Rakin – Warm</td><td>[whisper] তিন কইলেই ক্যামেরা ঢাইকা দিবি।</td></tr>
+      <tr><td>নুসরাত · Nusrat</td><td>[excited] হ্যালো গাইজ, লাইভে আছি! আজ শীতের সকালে কুদ্দুস ভাইয়ের ঠান্ডা পানিতে গোসল, পাবেন সাত দিনের জন্য ফ্রি চা...</td></tr>
+      <tr><td>নুসরাত · Nusrat</td><td>[excited] ভাইয়া, পাঁচ হাজার মানুষ দেখতেছে!</td></tr>
+      <tr><td>কুদ্দুস · Rakin – Warm</td><td>[whisper] প্ল্যান বাতিল!</td></tr>
+      <tr><td>নুসরাত · Nusrat</td><td>[announcing] এখনই প্ল্যান মোতাবেক কাজ শুরু হবে!</td></tr>
+      <tr><td>কুদ্দুস · Rakin – Warm</td><td>[heroic] এইবার সত্যি সত্যি!</td></tr>
+      <tr><td>ফজলু · Rafiq</td><td>[counting] এক... দুই... তি—</td></tr>
+      <tr><td>কুদ্দুস · Rakin – Warm</td><td>[screaming] আআআআআ!</td></tr>
+      <tr><td>নুসরাত · Nusrat</td><td>[proud] প্ল্যান মতো ঢাইকা দিছি, ভাই!</td></tr>
+      <tr><td>মামা · Kupjoler Manush</td><td>[smirking] প্রমাণ নাই... তো চা-ও নাই।</td></tr>
+     </tbody>
+    </table></div>
+    <p class="note" style="margin-top:10px"><b>ক্রেডিট:</b> "পুকুরে" শব্দটা যোগ হওয়ায় প্রথম লাইন একটু বড় হয়েছে, বাকি সংলাপ আগের মতো। মোট প্রায় ৪৭৭ অক্ষর, মানে প্রায় ৪৭৭ ক্রেডিট, আর এখন বাকি প্রায় ৫৩০। পর্ব ২ বানানো যাবে, হাতে থাকবে মাত্র ৫০-এর মতো, কোনো লাইন আবার বানানোর জায়গা নেই। পর্ব ৩-এর জন্য ক্রেডিট নতুন হতে হবে, অথবা প্ল্যান বাড়াতে হবে।</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="pack">
+ <div class="in">
+  <h2>টাইটেল, থাম্বনেইল আর প্রোডাকশন</h2>
+  <div class="grid2">
+   <div class="card">
+    <h3>টাইটেল</h3>
+    <p><b>শীতের ভোরে লাইভে পুকুরে গোসল! live e pukure gosol | শীতের গোসল পর্ব ২</b></p>
+    <p style="margin-top:8px">বিকল্প: <b>কুদ্দুসের চালাকি ফাঁস! 😏 | শীতের গোসল পর্ব ২ | bangla cartoon golpo</b></p>
+    <h3 style="margin-top:16px">থাম্বনেইল (আপনার "চুপ থাকলে চা ফ্রি!" লেআউটে)</h3>
+    <ul>
+     <li>লেখা: সাদা <b>"লাইভে"</b>, নিচে বড় হলুদ <b>"পুকুরে গোসল!?"</b></li>
+     <li>দৃশ্য: ঘাটের কিনারে দুই হাত মেলে ঝাঁপের ভঙ্গিতে কুদ্দুস, নিচে কুয়াশা-ঢাকা পুকুর। সামনে ফোন হাতে নুসরাত (ফোনে লাল LIVE আর "৫.১K"), তার বুড়ো আঙুল ক্যামেরার দিকে এগোচ্ছে। পাশের ছোট ফ্রেমে দোকানে ফোন হাতে মামা। লাল "!"।</li>
+    </ul>
+    <h3 style="margin-top:16px">পিন করা কমেন্ট</h3>
+    <p>কুদ্দুস কি সত্যিই পুকুরে পড়েছিল? 😏 আর ভিডিওটা কি ১০০% আপলোড হবে? কমেন্টে বলুন 👇</p>
+   </div>
+   <div class="card">
+    <h3>প্রোডাকশন চেকলিস্ট</h3>
+    <ul>
+     <li><b>নতুন সেট, পুকুরঘাট:</b> ইটের বাঁধানো ঘাট আর সিঁড়ি, একটা থাম, পাশে কলাগাছ আর ঝোপ, কুয়াশা-ঢাকা পানি, দূরে দুটো হাঁস। কিটে নেই, একই স্টাইলে আঁকতে হবে (মোটা বাদামি আউটলাইন, ফ্ল্যাট রং)। পর্ব ১-এর কুয়াশার মাত্রাই রাখবেন, বেশি নয়।</li>
+     <li><b>দোকানের সেট:</b> বোর্ডে নিয়ম আর "(প্রমাণ সহ)", কেটলিতে শিকল আর তালা। মামা ফোন চোখের কাছে ধরে আছেন, দুই পাশে ফজলু আর হাবিব।</li>
+     <li><b>চরিত্র:</b> নুসরাত (কিট: SALMA spec), হাতে ফোন। কুদ্দুস প্রথমে মাফলার আর সোয়েটারে, ঘাটে গেঞ্জি আর লুঙ্গিতে। ভিড়ে কিটের ৩–৪ জন এক্সট্রা, সবার মুখ নুসরাতের ফোনের দিকে।</li>
+     <li><b>প্রপস:</b> ইট (লুঙ্গির কোঁচড়ে উঁচু হয়ে থাকবে, যাতে দর্শক খেয়াল করে), একটা মগ। ফেরার সময় কুদ্দুসের গায়ে শ্যাওলা বা পুকুরের কোনো চিহ্ন রাখা যাবে না।</li>
+     <li><b>লাইভের ফ্রেম:</b> লাল LIVE ব্যাজ, দর্শক সংখ্যা, লাইভের নাম, ভেসে যাওয়া কমেন্ট আর হার্ট। সব লেখা Shorts-এর বোতামের বাইরে রাখবেন।</li>
+     <li><b>আঙুলে ঢাকা ক্যামেরা:</b> পুরো পর্দা কালো, কোণে গোলাপি আঙুলের কিনারা। দোকানের ফোনেও একই কালো পর্দা। অংশটা আলাদা ফাইল করে রাখবেন, পর্ব ৩-এ লাগবে।</li>
+     <li><b>শব্দ:</b> প্রথম ফ্রেমে বোর্ডে চাপড়, অন্ধকারে বালতির চেয়ে গভীর আর ভারী ঝপাস, শেষ কার্ডে পর্ব ১-এর "ডান-ডান-ডুউন"। মিউজিক নেই।</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+</body>
+</html>

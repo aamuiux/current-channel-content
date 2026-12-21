@@ -1,0 +1,8 @@
+# build output and dependencies (recreate locally)
+lifeflicks-video/node_modules/
+lifeflicks-video/out/
+lifeflicks-video/stills/
+# OS / tool caches
+.DS_Store
+.impeccable/
+*.log

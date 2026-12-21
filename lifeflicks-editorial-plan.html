@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Life Flicks Shorts report</title>
+<meta name="claude:search" content="A Bangla editorial plan for a cartoon YouTube Shorts channel built around a neighbourhood tea stall: channel analysis, what viewers search for, what rival channels' Shorts are doing, a show bible with recurring characters and formats, eight story ideas and a two-week posting calendar. Teal tea-stall illustration, bar charts and story cards, like a production brief.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;800&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b2221);--ink:light-dark(#14211f,#eef5f3);--mut:light-dark(#4f6360,#a9bfbb);--teal:light-dark(#0e5f5c,#3fb3ab);--tealbg:light-dark(#0e5f5c,#0f3a38);--sun:#f2b134;--red:light-dark(#d23c27,#ff7a5c);--line:light-dark(#dbe6e3,#21413e);--card:light-dark(#f3f8f7,#112e2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo Da 2","Hind Siliguri",system-ui,sans-serif;line-height:1.15;margin:0}
+h1{font-size:clamp(32px,4.6vw,50px);font-weight:800}
+h2{font-size:clamp(26px,3.3vw,38px);font-weight:800;margin-bottom:14px}
+h3{font-size:22px;font-weight:800;line-height:1.3}
+p{margin:0 0 12px;max-width:72ch}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.hero{background:var(--tealbg);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero p{color:#d6ebe8}
+.k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.k div{border-top:3px solid var(--sun);padding-top:10px}
+.k b{display:block;font:800 clamp(26px,3.4vw,38px)/1.1 "Baloo Da 2",sans-serif;color:#fff}
+.k span{font-size:14px;color:#cfe5e1;line-height:1.45;display:block}
+.hero svg{width:100%;height:auto;display:block}
+nav.scroll{display:flex;gap:6px;white-space:nowrap;border-bottom:1px solid var(--line);padding:8px max(5vw,16px);background:var(--bg)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:3}}
+nav a{color:var(--teal);text-decoration:none;font-weight:600;padding:10px 12px;border-radius:8px}
+nav a:hover,nav a:focus-visible{background:var(--card);outline:2px solid var(--teal)}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+.alt{background:var(--card)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:24px}
+.find{display:grid;gap:18px}
+.find article{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.find h3{margin-bottom:8px}
+.bars{display:grid;gap:10px;margin:12px 0 4px}
+.bars .row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:12px;align-items:center;font-size:15px}
+.bar{height:30px;border-radius:6px;display:flex;align-items:center;padding-inline:10px;font-weight:600;color:#fff;white-space:nowrap;font-size:14.5px;min-width:4.5em}
+.cA{background:var(--teal)}.cB{background:var(--sun);color:#1b1b1b}.cC{background:var(--red)}.cG{background:#6f807d}
+.note{font-size:14px;color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mut);background:var(--card)}
+td b{font-weight:600}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.cast div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.cast b{display:block;font:800 19px/1.3 "Baloo Da 2",sans-serif}
+.cast .new{border-color:var(--sun);box-shadow:inset 0 0 0 1px var(--sun)}
+.fmt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0;margin-top:14px}
+.fmt div{padding:16px 18px;border-left:4px solid var(--teal);background:var(--bg)}
+.fmt div:nth-child(2){border-color:var(--sun)}.fmt div:nth-child(3){border-color:var(--red)}
+.fmt b{display:block;font:800 20px/1.3 "Baloo Da 2",sans-serif;margin-bottom:4px}
+.fmt small{display:block;color:var(--mut);font-size:14px;margin-top:6px}
+ul.pts{padding:0;margin:0;list-style:none;display:grid;gap:10px}
+ul.pts li{padding-left:18px;position:relative;max-width:72ch}
+ul.pts li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--teal)}
+.bad li::before{background:var(--red)!important}
+.tpl{display:grid;gap:10px;align-content:start}
+.tpl div{background:var(--bg);border-radius:10px;padding:12px 16px;border:1px solid var(--line)}
+.tpl code{font-family:inherit;font-weight:600;color:var(--teal)}
+.ideas{display:grid;gap:22px}
+.idea{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.4vw,28px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(16px,3vw,36px)}
+.idea.keep{border:2px solid var(--sun)}
+@media(max-width:760px){.idea,.hero .in{grid-template-columns:minmax(0,1fr)}}
+.idea .n{font:800 15px/1.2 "Baloo Da 2",sans-serif;color:var(--red);margin-bottom:6px}
+.idea h3 small{display:block;font:600 15px/1.5 "Hind Siliguri",sans-serif;color:var(--mut);margin-top:4px}
+.tag{display:inline-block;font-size:13.5px;font-weight:600;padding:5px 12px;border-radius:99px;background:var(--sun);color:#1b1b1b;margin:10px 6px 0 0}
+.tag.t2{background:var(--teal);color:#fff}.tag.t3{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.idea dl{margin:0;display:grid;gap:10px}
+.idea dt{font-weight:600;color:var(--teal)}
+.idea dd{margin:0}
+.hook{font-size:17px;font-weight:600;border-left:4px solid var(--red);padding-left:12px;margin:14px 0 6px}
+ol.beats{margin:0;padding-left:20px;display:grid;gap:6px}
+.cal{display:grid;gap:6px}
+.cal .d{display:grid;grid-template-columns:7.5em minmax(0,1fr) 9em;gap:12px;align-items:center;padding:10px 14px;background:var(--card);border-radius:10px}
+.cal .d span:first-child{font-weight:600}
+.cal .d i{font-style:normal;font-size:13.5px;font-weight:600;padding:5px 12px;border-radius:99px;text-align:center}
+.f1{background:var(--teal);color:#fff}.f2{background:var(--sun);color:#1b1b1b}.f3{background:var(--red);color:#fff}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.bars .row{grid-template-columns:minmax(0,1fr)}.cal .d{grid-template-columns:minmax(0,1fr)}.cal .d i{justify-self:start}}
+a{color:var(--teal)}
+footer{font-size:14px;color:var(--mut)}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="in">
+  <div>
+   <p style="font-weight:600;color:var(--sun);margin-bottom:10px">Life Flicks · এডিটোরিয়াল প্ল্যান · ২০ ডিসেম্বর ২০২৬</p>
+   <h1>আপনার চ্যানেলের আসল শো হলো "নুরু মামার চায়ের দোকান"। একে নিয়মিত সিরিজ বানান</h1>
+   <p style="margin-top:16px">ভিউ যা এসেছে প্রায় সবই এই দোকান আর আশেপাশের দোকানের গল্প থেকে। কিন্তু সাবস্ক্রাইবার আসছে কম, কারণ দর্শক এখনো বুঝতে পারছে না কাল আবার এখানে এসে কী পাবে। তাই প্ল্যান হলো: একটাই সেট, চেনা চরিত্রগুলো, তিন ধরনের ফরম্যাট, আর এমন গল্প যেগুলো মানুষ এখন সার্চ করছে।</p>
+   <div class="k">
+    <div><b>৯৩%</b><span>ভিউ এসেছে দোকানের গল্প থেকে (২৪টার মধ্যে ১০টা)</span></div>
+    <div><b>১.৬</b><span>সাবস্ক্রাইবার প্রতি ১,০০০ ভিউতে। AR Story-র সমান ভিডিও, কিন্তু তাদের সাবস্ক্রাইবার ৭ গুণ</span></div>
+    <div><b>৮</b><span>গল্প, সব একই সেটে, নতুন অ্যাসেট প্রায় লাগবেই না</span></div>
+   </div>
+  </div>
+  <svg viewBox="0 0 520 440" role="img" aria-label="নুরু মামার চায়ের দোকানের ছবি: সামনে নোটিশ বোর্ড, ছাদে ঝুলন্ত কাপ, নিচে চেনা কাস্টমারদের নাম">
+   <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14706c"/><stop offset="1" stop-color="#0e5f5c"/></linearGradient>
+    <linearGradient id="tin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9aa9a6"/><stop offset="1" stop-color="#6f7f7c"/></linearGradient>
+   </defs>
+   <rect width="520" height="440" fill="url(#sky)"/>
+   <rect x="0" y="40" width="60" height="300" fill="#1b7c77" opacity=".55"/>
+   <rect x="462" y="20" width="58" height="320" fill="#1b7c77" opacity=".55"/>
+   <ellipse cx="260" cy="420" rx="250" ry="18" fill="#0a4744"/>
+   <path d="M40 92 L480 92 L500 128 L20 128 Z" fill="url(#tin)"/>
+   <rect x="20" y="128" width="480" height="8" fill="#56635f"/>
+   <rect x="170" y="44" width="180" height="44" rx="6" fill="#7a4a24"/>
+   <rect x="176" y="50" width="168" height="32" rx="4" fill="#f6e7c9"/>
+   <text x="260" y="74" text-anchor="middle" font-family="Baloo Da 2, Hind Siliguri, sans-serif" font-weight="800" font-size="22" fill="#7a4a24">নুরু টি স্টল</text>
+   <rect x="48" y="136" width="424" height="270" fill="#0b4f4c"/>
+   <g stroke="#e9e1cf" stroke-width="1.5">
+    <line x1="300" y1="136" x2="300" y2="170"/><line x1="350" y1="136" x2="350" y2="184"/><line x1="400" y1="136" x2="400" y2="166"/><line x1="446" y1="136" x2="446" y2="180"/>
+   </g>
+   <path d="M290 170h20l-3 18h-14z M340 184h20l-3 18h-14z M390 166h20l-3 18h-14z M436 180h20l-3 18h-14z" fill="#fff"/>
+   <rect x="66" y="152" width="150" height="104" rx="6" fill="#2b1d14"/>
+   <rect x="72" y="158" width="138" height="92" rx="4" fill="#1f5a3c"/>
+   <text x="141" y="186" text-anchor="middle" font-family="Baloo Da 2, Hind Siliguri, sans-serif" font-weight="800" font-size="17" fill="#fff">আজকের নিয়ম</text>
+   <text x="141" y="212" text-anchor="middle" font-family="Hind Siliguri, sans-serif" font-size="14" fill="#f2b134">চা খাইলে আগুন ফ্রি</text>
+   <text x="141" y="234" text-anchor="middle" font-family="Hind Siliguri, sans-serif" font-size="13" fill="#d6ebe8">বাকি কাল থেকে</text>
+   <circle cx="330" cy="236" r="32" fill="#c98a5a"/>
+   <path d="M298 228 q32 -38 64 0" fill="#2b1d14"/>
+   <path d="M314 248 q16 9 32 0" stroke="#2b1d14" stroke-width="6" fill="none" stroke-linecap="round"/>
+   <circle cx="319" cy="232" r="3.5" fill="#1b120c"/><circle cx="341" cy="232" r="3.5" fill="#1b120c"/>
+   <path d="M284 300 q46 -40 92 0z" fill="#f2b134"/>
+   <rect x="48" y="300" width="424" height="106" fill="#c98a3f"/>
+   <rect x="48" y="300" width="424" height="10" fill="#e3a957"/>
+   <rect x="404" y="272" width="40" height="28" rx="4" fill="#d9d9d9"/><rect x="410" y="264" width="28" height="10" rx="3" fill="#bdbdbd"/>
+   <path d="M424 260 q-6 -12 0 -22 q6 -10 0 -20" stroke="#fff" stroke-width="2.5" fill="none" opacity=".7"/>
+   <g font-family="Hind Siliguri, sans-serif" font-size="14" font-weight="600" text-anchor="middle">
+    <rect x="62" y="330" width="104" height="30" rx="15" fill="#f6e7c9"/><text x="114" y="350" fill="#7a4a24">কিপটা কুদ্দুস</text>
+    <rect x="174" y="330" width="80" height="30" rx="15" fill="#f6e7c9"/><text x="214" y="350" fill="#7a4a24">ফজলু ভাই</text>
+    <rect x="262" y="330" width="66" height="30" rx="15" fill="#f6e7c9"/><text x="295" y="350" fill="#7a4a24">সজীব</text>
+    <rect x="336" y="330" width="122" height="30" rx="15" fill="#f2b134"/><text x="397" y="350" fill="#1b1b1b">ভাগ্নে বাবলু (নতুন)</text>
+   </g>
+   <text x="260" y="432" text-anchor="middle" font-family="Hind Siliguri, sans-serif" font-size="14" fill="#cfe5e1">একটাই সেট, চেনা কাস্ট, রোজ নতুন নিয়ম</text>
+  </svg>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="অংশগুলো">
+ <a href="#deep">গভীর বিশ্লেষণ</a><a href="#search">মানুষ কী সার্চ করছে</a><a href="#vidiq">vidIQ</a><a href="#market">বাজারে কী চলছে</a><a href="#bible">শো-এর কাঠামো</a><a href="#pack">টাইটেল ও হুক</a><a href="#stories">৮টি গল্প</a><a href="#calendar">ক্যালেন্ডার</a><a href="#subs">সাবস্ক্রাইব বাড়ানো</a>
+</nav>
+
+<section class="band" id="deep">
+ <div class="in">
+  <h2>গভীর বিশ্লেষণ: পাঁচটা জিনিস যা ডেটা বলছে</h2>
+  <div class="find">
+   <article>
+    <h3>১. ইউটিউব আপনার চ্যানেলকে "চায়ের দোকানের মজার গল্প" হিসেবে চিনে ফেলেছে</h3>
+    <p>প্রতিটা নতুন Short প্রথমে দেখানো হয় তাদের, যারা আগে নুরু মামাকে দেখেছে। পারিবারিক ড্রামা সেই দর্শকের কাছে গিয়ে প্রথম দুই সেকেন্ডেই স্ক্রল হয়ে যায়। তবে যারা পুরোটা দেখে, তারা ড্রামায় বেশি লাইক দেয় (২.০% বনাম ১.৬%)। মানে গল্প খারাপ না, শুধু এই চ্যানেলে ভুল জায়গায় পড়েছে।</p>
+    <div class="bars">
+     <div class="row"><span>দোকানের গল্প</span><div class="bar cA" style="width:100%">৪১.৭k ভিউ</div></div>
+     <div class="row"><span>নুরু চাচা (দারোয়ান)</span><div class="bar cB" style="width:22%">৪.০k</div></div>
+     <div class="row"><span>পারিবারিক ড্রামা</span><div class="bar cC" style="width:16%">১.৯k</div></div>
+    </div>
+    <p class="note">প্রতি Short-এ মাঝামাঝি (median) ভিউ, ২০ ডিসেম্বর পর্যন্ত। একই থিম দোকানের ভেতরে দিলে চলে: চাকরি খোঁজা ছেলের গল্প ড্রামা হিসেবে ১-৩k পেয়েছে, আর "নুরু মামার অদ্ভুত ভুল" হিসেবে ৪৪k।</p>
+   </article>
+   <article>
+    <h3>২. ভিউ আসছে, সাবস্ক্রাইবার আসছে না</h3>
+    <p>প্রায় ১০ লাখ ভিউতে ১,৬৪০ জন সাবস্ক্রাইবার। AR Story Bangla-ও ঠিক ২৬টা ভিডিও দিয়েছে, কিন্তু তাদের সাবস্ক্রাইবার ১১,৯০০। পার্থক্যটা চ্যানেলের "কথা দেওয়া"তে। তাদের ডেসক্রিপশনে স্পষ্ট লেখা "বুদ্ধি দিয়ে ছোট ব্যবসাকে বড় করার গল্প", আর প্রতিটা ভিডিও সেই একই ফরম্যাটে। আপনার ডেসক্রিপশন সাধারণ ("জীবন অসংখ্য গল্পে ভরা…")। চ্যানেলে একমাত্র প্লেলিস্ট "বউ শাশুড়ির সংসার", যেটা সবচেয়ে কম চলেছে। নুরু মামার কোনো প্লেলিস্টই নেই।</p>
+    <div class="bars">
+     <div class="row"><span>Life Flicks (২৬ ভিডিও)</span><div class="bar cG" style="width:14%">১.৬k</div></div>
+     <div class="row"><span>AR Story Bangla (২৬)</span><div class="bar cA" style="width:43%">১১.৯k</div></div>
+     <div class="row"><span>Radioshammi (৬৭)</span><div class="bar cA" style="width:100%">২৭.৯k</div></div>
+    </div>
+    <p class="note">সাবস্ক্রাইবার, ২০ ডিসেম্বর।</p>
+   </article>
+   <article>
+    <h3>৩. কমেন্ট কম, কারণ প্রশ্নের উত্তর দিতে ভাবতে হয়</h3>
+    <p>১০ লাখ ভিউতে ১২৮টা কমেন্ট। বাজারে যে Short-গুলো কমেন্ট টানে, সেগুলো হয় ধাঁধা দেয় ("হিসাবটা মেলাতে পেরেছেন? উত্তর কমেন্টে"), নয়তো তর্ক বাধায় ("ভুলটা কার?")। আপনার পিন করা প্রশ্ন ("আপনার বাবা কোন মিথ্যা বলেছেন?") উত্তর দিতে ভাবতে হয়, তাই মানুষ শুধু ইমোজি দিয়ে চলে যায়।</p>
+   </article>
+   <article>
+    <h3>৪. আপনার সব ভিডিও ২-৩ মিনিটের, অথচ শীতের কমেডি চলছে ৪৫ সেকেন্ডে</h3>
+    <p>DUOSTICK-এর "চাদর দিতে গিয়ে বোম্বলের মহাবিপদ!" ৪৫ সেকেন্ডের, ৮ দিনে ১৩.৯ লাখ ভিউ। "শীতের দিন গুসল করা" ৪৭ সেকেন্ডের, ৫.৩ লাখ। ছোট গ্যাগ বানাতে খরচ কম, আর দর্শক বারবার দেখে। তাই ২.৫ মিনিটের মূল গল্পের পাশে একটা সস্তা ছোট ফরম্যাট দরকার।</p>
+   </article>
+   <article>
+    <h3>৫. জেতা টাইটেলে থাকে অদ্ভুত একটা জিনিস, হারা টাইটেলে থাকে দুঃখের বর্ণনা</h3>
+    <p>৩৫k-র বেশি ভিউ পাওয়া ৭টার মধ্যে ৬টার টাইটেলেই একটা অদ্ভুত নিয়ম বা প্রশ্ন: "ঝুলছে কার চা?", "অদ্ভুত ডেলিভারি", "ক্লাস টুর ছাত্র!"। যেগুলো চলেনি সেগুলো দুঃখের কথা বলে: "শাশুড়ির কথায় ভেঙে পড়ল বউ", "বড় ছেলের জন্য কে? 💔"। তবে শুধু "অদ্ভুত" শব্দে কাজ হয় না। "বাবার অদ্ভুত মিথ্যা" আর "অচেনা কিস্তির অদ্ভুত রহস্য" দোকানের বাইরের গল্প, দুটোই ৪k-র নিচে। অদ্ভুত জিনিসটা দোকানের চেনা জগতের ভেতরে হতে হবে।</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="search">
+ <div class="in">
+  <h2>মানুষ এখন কী সার্চ করছে</h2>
+  <p>প্রথম টেবিলটা YouTube-এর নিজের সার্চ সাজেশন থেকে (autocomplete, বাংলাদেশ, বাংলা ভাষা)। মানুষ যত বেশি কোনো কিছু টাইপ করে, সাজেশনে সেটা তত আগে আসে। নিচে vidIQ থেকে মাসিক সার্চের সংখ্যা।</p>
+  <div class="scroll">
+  <table class="stack">
+   <thead><tr><th>কিওয়ার্ড</th><th>মানুষ যা টাইপ করছে</th><th>আপনার জন্য মানে</th></tr></thead>
+   <tbody>
+    <tr><td><b>কিপটা</b></td><td>কিপটা জামাই, কিপটা শশুর, কিপটা প্রবাসী, কিপটা ফ্যামিলি নাটক ১৪</td><td>আপনার "এলাকার বিখ্যাত কিপটা" এখন নিজের নামে চরিত্র হবে: কিপটা কুদ্দুস</td></tr>
+    <tr><td><b>শীতের গোসল</b></td><td>শীতের গোসল নাটক ১, ২, ৩, পর্ব ১</td><td>মানুষ পর্ব ধরে খোঁজে, তাই একটা ছোট গ্যাগ সিরিজ</td></tr>
+    <tr><td><b>চায়ের দোকানে আড্ডা</b></td><td>চায়ের দোকানে আড্ডা ভুতের গল্প, কার্টুন, সকাল সন্ধ্যা</td><td>আপনার সেট আর ভূতের গল্প, দুটো একসাথে মানুষ খুঁজছে</td></tr>
+    <tr><td><b>বিসিএস</b></td><td>চায়ের দোকানদারের বউ বিসিএস ক্যাডার, রিকশাওয়ালার ছেলে বিসিএস ক্যাডার</td><td>সজীবের চাকরি খোঁজার গল্পের শেষটা এখানেই</td></tr>
+    <tr><td><b>প্রবাসী</b></td><td>প্রবাসী টাকার মেশিন, কিপটা প্রবাসী যখন দেশে আসে</td><td>শীতে প্রবাসীরা দেশে ফেরেন। "পুরোনো টিভি" গল্পের সেই ছেলেদের একজনকে ফেরান</td></tr>
+    <tr><td><b>মামা ভাগ্নে</b></td><td>মামা ভাগ্নে নাটক, মামা ভাগিনা</td><td>নুরু মামার একটা ভাগ্নে দরকার। এটাই একমাত্র নতুন চরিত্র</td></tr>
+    <tr><td><b>জামাই</b></td><td>জামাই আদর, জামাই পিঠা, জামাই শশুর</td><td>শীতে জামাইকে পিঠার দাওয়াত দেওয়ার রেওয়াজ, কিপটা কুদ্দুসের সাথে মিলিয়ে</td></tr>
+    <tr><td><b>বাংলা কার্টুন</b></td><td>bhoot, horror, golpo, ২০২৬, নতুন</td><td>ভূতের কার্টুন এখন সবচেয়ে বড় ক্যাটাগরি, তবে আপনার ভূত হবে মজার</td></tr>
+   </tbody>
+  </table>
+  </div>
+  <h3 id="vidiq" style="margin-top:28px">vidIQ-এর হিসাব: মাসে কত সার্চ, কত প্রতিযোগিতা</h3>
+  <p>vidIQ-এর বিনামূল্যের অ্যাকাউন্ট থেকে, ২০ ডিসেম্বর ২০২৬। "মোট স্কোর" vidIQ-এর নিজের হিসাব, ১০০-র মধ্যে: সার্চ বেশি আর প্রতিযোগিতা কম হলে স্কোর বেশি।</p>
+  <div class="scroll">
+  <table class="stack">
+   <thead><tr><th>কিওয়ার্ড</th><th>মাসিক সার্চ</th><th>গত মাসের তুলনায়</th><th>প্রতিযোগিতা</th><th>মোট স্কোর</th></tr></thead>
+   <tbody>
+    <tr><td><b>bangla golpo</b></td><td>৯,৯৪,৫৪২</td><td></td><td>কম</td><td>৭৯</td></tr>
+    <tr><td><b>bangla cartoon</b></td><td>৪৫,৭১,৪৬২</td><td></td><td>বেশি (৬৩)</td><td>৭৪</td></tr>
+    <tr><td><b>bangla animation</b></td><td>১০,০৬,১৮৯</td><td></td><td>মাঝারি (৫৫)</td><td>৭২</td></tr>
+    <tr><td><b>bangla cartoon golpo</b></td><td>২,০৩,৭৪৯</td><td></td><td>মাঝারি (৪৩)</td><td>৭০</td></tr>
+    <tr><td><b>bangla funny cartoon</b></td><td>৪৭,৭০৯</td><td>বাড়ছে, +১২২%</td><td>মাঝারি (৫২)</td><td>৬১</td></tr>
+    <tr><td><b>bangla natok</b></td><td>৫৬,৮২,৭০১</td><td></td><td>মাঝারি (৫৮)</td><td>৭৭</td></tr>
+    <tr><td><b>bangla natok 2026</b></td><td>১৫,৮২,৮৬৬</td><td>বাড়ছে, +৩১%</td><td>মাঝারি (৫৯)</td><td>৭২</td></tr>
+    <tr><td><b>funny natok</b></td><td>৬,১৭,৩৬২</td><td></td><td>মাঝারি (৫৩)</td><td>৭১</td></tr>
+    <tr><td><b>bangla funny video</b></td><td>২,০৫,০২১</td><td>বাড়ছে, +৩৯%</td><td>বেশি (৬৫)</td><td>৬১</td></tr>
+    <tr><td><b>kipta natok</b></td><td>১,৮৬,৭৮৭</td><td></td><td>মাঝারি (৫৬)</td><td>৬৫</td></tr>
+    <tr><td><b>bangla funny natok</b></td><td>১,৭৭,৯৪৯</td><td></td><td>মাঝারি</td><td>৬৫</td></tr>
+    <tr><td><b>bangla comedy natok</b></td><td>১,৫৬,২১৩</td><td>বাড়ছে, +৮৭%</td><td>মাঝারি (৫৪)</td><td>৬৫</td></tr>
+    <tr><td><b>bangla short film</b></td><td>১,১৩,৩২১</td><td></td><td>মাঝারি (৫০)</td><td>৬৫</td></tr>
+    <tr><td><b>natok shorts</b></td><td>৩৩,৫০৫</td><td>কমছে, −৭০%</td><td>বেশি (৬২)</td><td>৫৬</td></tr>
+    <tr><td><b>bangla drama shorts</b></td><td>৮,৬৬৬</td><td></td><td>মাঝারি</td><td>৫৭</td></tr>
+    <tr><td><b>কিপটা, চায়ের দোকান, শীতের গোসল, জামাই শ্বশুর, bou shashuri natok</b></td><td>৭৫০-র কম</td><td></td><td>মাঝারি থেকে বেশি</td><td>১৪–২৩</td></tr>
+   </tbody>
+  </table>
+  </div>
+  <div class="grid2" style="margin-top:18px">
+   <article>
+    <h3>সবচেয়ে বড় শিক্ষা: বাংলা হরফের সার্চ vidIQ প্রায় গুনতেই পারে না</h3>
+    <p>"কিপটা" লিখলে দেখায় ৭৫০-র কম, অথচ "kipta natok" দেখায় ১.৮৭ লাখ। আবার YouTube-এর সাজেশনে "কিপটা জামাই", "কিপটা প্রবাসী" অনেক উপরে আসে। মানে মানুষ দুইভাবেই খোঁজে, কিন্তু vidIQ শুধু ইংরেজি হরফেরটা ঠিকমতো গোনে। তাই বাংলা কিওয়ার্ডে vidIQ-এর কম স্কোর দেখে গল্প বাদ দেবেন না। টাইটেলে বাংলা থাকবে, আর ইংরেজি হরফের কিওয়ার্ডটা থাকবে টাইটেলের শেষে আর ডেসক্রিপশনে।</p>
+   </article>
+   <article>
+    <h3>এখান থেকে যা বদলাচ্ছি</h3>
+    <ul class="pts">
+     <li>টাইটেলের শেষে লিখুন "| bangla cartoon golpo"। আপনার চ্যানেল কার্টুনের, আর এই কিওয়ার্ডে সার্চ মাসে ২ লাখ, প্রতিযোগিতা মাঝারি (৪৩)। "natok" দিয়ে লিখবেন না: ওটা সার্চ করা দর্শক মানুষ অভিনীত নাটক আশা করে, কার্টুন দেখে সরে যেতে পারে। "natok shorts" এক মাসে ৭০% কমেছেও।</li>
+     <li>কিপটা কুদ্দুসের প্রতিটা পর্বে ডেসক্রিপশনে "kipta" রাখুন। "kipta natok"-এ সার্চ ১.৮৭ লাখ, তবে সেটা নাটকের দর্শক, তাই টাইটেলে নয়। vidIQ নিজেও "কিপ্টা শশুরকে কিভাবে শিক্ষা দিল জামাই" কিওয়ার্ডটাকে সম্পর্কিত হিসেবে দেখিয়েছে, তাই ২৩ ডিসেম্বরের "কিপটা কুদ্দুসের জামাই আদর" ঠিক জায়গায় আছে।</li>
+     <li>ডেসক্রিপশনের প্রথম লাইন: "bangla cartoon golpo | bangla funny cartoon | bangla golpo"। "bangla golpo"-র স্কোর এই তালিকায় সবচেয়ে বেশি (৭৯), প্রতিযোগিতা কম। "bangla funny cartoon" এক মাসে ১২২% বেড়েছে।</li>
+     <li>ক্যালেন্ডারের ক্রম বদলাচ্ছি না। কিওয়ার্ডের হিসাবও একই দিকে দেখায়: হাসির গল্প, কিপটা, আর পরিবার।</li>
+    </ul>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="market">
+ <div class="in">
+  <h2>বাজারে কী চলছে: গত এক মাসে বাংলা কার্টুন Shorts</h2>
+  <p>YouTube সার্চে "এই মাস, Shorts, সবচেয়ে বেশি ভিউ" ফিল্টার দিয়ে খুঁজেছি। প্রতিটা থেকে কী শেখার আছে, পাশে লেখা।</p>
+  <div class="scroll">
+  <table class="stack">
+   <thead><tr><th>Short</th><th>চ্যানেল</th><th>ভিউ</th><th>দৈর্ঘ্য</th><th>শেখার জিনিস</th></tr></thead>
+   <tbody>
+    <tr><td>চাদর দিতে গিয়ে বোম্বলের মহাবিপদ! 😂</td><td>DUOSTICK</td><td class="num">১৩.৯ লাখ, ৮ দিনে</td><td class="num">৪৫ সে.</td><td>শীত, আর ভালো কাজ উল্টে যাওয়া। এক জোকেই শেষ</td></tr>
+    <tr><td>Ma Nijey Bhijto, Kintu Cheleke Kokhono Bhijte Deyni 😢</td><td>Golpor Ghor Animation</td><td class="num">১১.৮ লাখ</td><td class="num">১৮০ সে.</td><td>টাইটেলেই একটা স্পষ্ট ত্যাগের ছবি</td></tr>
+    <tr><td>১২ টাকার চা ১০ টাকায় বেচেও মাসে ৮০ হাজার লাভ! কীভাবে? 🤔</td><td>AR Story Bangla</td><td class="num">১০.২ লাখ</td><td class="num">১৭৬ সে.</td><td>চায়ের দোকান আর ধাঁধা, শেষে "উত্তর কমেন্টে"</td></tr>
+    <tr><td>মামা vs বিল্টু: ১৯-১৯! শেষ রসগোল্লায় পটাং কাণ্ড 🤣</td><td>Mr Alamin Talk</td><td class="num">৮.৯ লাখ</td><td class="num">-</td><td>মামা বনাম দুষ্টু বাচ্চা, চেনা চরিত্রের সিরিজ</td></tr>
+    <tr><td>বিয়ে হলো মোবাইলের পর্দায়, ২ বছরে বউয়ের হাতটাও ধরিনি 😢</td><td>The Shift</td><td class="num">৭.৮ লাখ</td><td class="num">১৬৩ সে.</td><td>প্রবাসীর গল্প, নির্দিষ্ট সংখ্যা দিয়ে বলা</td></tr>
+    <tr><td>Tutor comes for snacks 😂 | 5 minutes for puffed rice, 3 hours for biryani!</td><td>Animagic by Ripa</td><td class="num">৭.৮ লাখ, ২ দিনে</td><td class="num">-</td><td>উল্টো তুলনা দিয়ে জোক, চেনা চরিত্র</td></tr>
+    <tr><td>রাত ২টায় ছাদে কে দৌড়াচ্ছে? | Part-1</td><td>Afraid Bangla</td><td class="num">৭.৬ লাখ</td><td class="num">-</td><td>রহস্যের প্রশ্ন + Part-1, দর্শক পরের পর্বের জন্য ফেরে</td></tr>
+    <tr><td>শীতের দিন গুসল করা 🥶🤣</td><td>SM Media Story</td><td class="num">৫.৩ লাখ</td><td class="num">৪৭ সে.</td><td>সবার চেনা শীতের কষ্ট, ছোট গ্যাগ</td></tr>
+    <tr><td>জামাই প্রতিদিন অফিসে দুইটা টিফিন নিয়া যায়, তারপর যা জানলাম 😨</td><td>Radioshammi</td><td class="num">৩.১ লাখ</td><td class="num">১৮১ সে.</td><td>রহস্য দিয়ে শুরু, দয়ার টুইস্টে শেষ: একদম আপনার স্টাইল</td></tr>
+   </tbody>
+  </table>
+  </div>
+  <p class="note" style="margin-top:12px">ভিউ পড়া হয়েছে ২০ ডিসেম্বর। "-" মানে দৈর্ঘ্য যাচাই করা হয়নি।</p>
+ </div>
+</section>
+
+<section class="band alt" id="bible">
+ <div class="in">
+  <h2>শো-এর কাঠামো: একটা সেট, ছয়টা চরিত্র, তিনটা ফরম্যাট</h2>
+  <p>প্রোডাকশনে সবচেয়ে বড় সাশ্রয় হলো যা আছে সেটাই বারবার ব্যবহার করা। দোকানের ব্যাকগ্রাউন্ড চার রকম আলোয় (দিন, সন্ধ্যা, কুয়াশার রাত, বৃষ্টি), আর প্রতিটা চরিত্রের পাঁচটা করে এক্সপ্রেশন। তাহলে রোজ নতুন করে বানাতে হবে শুধু স্ক্রিপ্ট আর ভয়েস।</p>
+  <h3 style="margin:20px 0 10px">চরিত্র</h3>
+  <div class="cast">
+   <div><b>নুরু মামা</b>দোকানের মালিক। প্রতিদিন নতুন একটা নিয়ম দেন। শেষ লাইনটা সবসময় তাঁর।</div>
+   <div><b>কিপটা কুদ্দুস</b>আগের "এলাকার বিখ্যাত কিপটা", এখন নিজের নামে। প্রতিটা নিয়মের ফাঁক খোঁজে। "কিপটা" কিওয়ার্ড টানবে।</div>
+   <div><b>ফজলু ভাই</b>সারাদিন কথা বলেন ("চুপ থাকলে চা ফ্রি" থেকে)। জোকের জন্য।</div>
+   <div><b>সজীব</b>মাস্টার্স পাশ, চাকরি খুঁজছে ("অদ্ভুত ভুল" থেকে)। লম্বা, আশার গল্প, শেষে বিসিএস।</div>
+   <div><b>হাবিব চাচা</b>বয়স্ক নিয়মিত কাস্টমার। গল্প ঘুরিয়ে দেওয়ার মতো একটা কথা বলেন।</div>
+   <div class="new"><b>ভাগ্নে বাবলু (নতুন)</b>স্কুল ছুটিতে মামার দোকানে কাজ করতে এসেছে। দুষ্টু, হিসাবে কাঁচা। "মামা ভাগ্নে" জুটি।</div>
+  </div>
+  <p class="note" style="margin-top:12px">স্কুলের দারোয়ান "নুরু চাচা"-র নাম বদলে দিন (যেমন "মতিন চাচা"), নইলে দুই নুরু নিয়ে দর্শক গুলিয়ে ফেলে।</p>
+  <h3 style="margin:24px 0 4px">তিনটা ফরম্যাট</h3>
+  <div class="fmt">
+   <div><b>মূল গল্প · ২-২.৫ মিনিট</b>নোটিশ বোর্ডে নতুন নিয়ম, তারপর ৩টা মজার কাস্টমার, শেষে ছোট একটা মন ভালো করা টুইস্ট।<small>সপ্তাহে ৩-৪টা। আপনার ৩৫k-র বেশি ভিউ পাওয়া ৭টা Short-ই এই ছাঁচে।</small></div>
+   <div><b>নুরু মামার ধাঁধা · ১.৫-২ মিনিট</b>"দাম বাড়াল, তবু ভিড় বাড়ল! কীভাবে?" শুরুতে প্রশ্ন, শেষে উত্তর, পিনে নতুন চ্যালেঞ্জ।<small>সপ্তাহে ১-২টা। কমেন্ট আর শেয়ার আনবে।</small></div>
+   <div><b>৪৫ সেকেন্ডের গ্যাগ</b>একটাই জোক, কুদ্দুস বা বাবলুকে নিয়ে, পর্ব নম্বরসহ (শীতের গোসল ১, ২, ৩)।<small>সপ্তাহে ২-৩টা। বানাতে সবচেয়ে কম সময় লাগে।</small></div>
+  </div>
+  <div class="grid2" style="margin-top:24px">
+   <div>
+    <h3 style="margin-bottom:10px">যা রাখবেন</h3>
+    <ul class="pts">
+     <li>প্রতিটা গল্প দোকানে, অথবা দোকানের কোনো চরিত্রকে ঘিরে।</li>
+     <li>টুইস্ট আশার আর ছোট: একটা ভালো কাজ, একটা লাইন, এক কাপ চা।</li>
+     <li>আগের পর্বের রেফারেন্স (কলব্যাক), যাতে নিয়মিত দর্শক নিজেকে "ভেতরের লোক" ভাবে।</li>
+    </ul>
+   </div>
+   <div>
+    <h3 style="margin-bottom:10px">যা বাদ দেবেন</h3>
+    <ul class="pts bad">
+     <li>দোকানের বাইরের বউ-শাশুড়ি সিরিজ আর উক্তির (কোট) Short।</li>
+     <li>মৃত্যু বা শোকের টুইস্ট। আপনার দর্শক এখানে হাসতে আর মন ভালো করতে আসে।</li>
+     <li>যে গল্পে নতুন পেশা, নতুন সেট আর একগাদা নতুন চরিত্র লাগে। খরচ বেশি, দর্শকের কাছে চেনাও কম।</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="pack">
+ <div class="in">
+  <h2>টাইটেল, প্রথম ৩ সেকেন্ড আর পিন করা কমেন্ট</h2>
+  <div class="grid2">
+   <div class="tpl">
+    <h3>তিনটা টাইটেল ছাঁচ</h3>
+    <div><code>[অদ্ভুত জিনিস] কেন / কার?</code><br>চায়ের দোকানে ঝুলছে কার চা? (৫.৭৯ লাখ, আপনার)</div>
+    <div><code>[X] করেও [উল্টো ফল]! কীভাবে?</code><br>১২ টাকার চা ১০ টাকায় বেচেও মাসে ৮০ হাজার লাভ! (১০ লাখ, অন্য চ্যানেল)</div>
+    <div><code>[চরিত্র] যখন [অবস্থা]</code><br>কিপটা প্রবাসী যখন দেশে আসে (মানুষ হুবহু এটা সার্চ করে)</div>
+    <p class="note">শুরু বাংলায়, তারপর "| bangla cartoon golpo"। হ্যাশট্যাগ সর্বোচ্চ ২টা।</p>
+   </div>
+   <div class="tpl">
+    <h3>প্রথম ৩ সেকেন্ড</h3>
+    <div>প্রথম ফ্রেম সবসময় নোটিশ বোর্ড, সাথে বড় করে একটা বাংলা প্রশ্ন। এটাই আপনার চ্যানেলের সিগনেচার শট।</div>
+    <div>শুরুতে একটা সাউন্ড সিগনেচার: কেটলির শিস, বা গ্লাসে চামচের টুং টাং।</div>
+    <div>শুরুতে কান্না, দুঃখের মিউজিক বা নীতিকথা নয়। প্রথম লাইনেই একটা প্রশ্ন বা ঝামেলা।</div>
+    <h3 style="margin-top:8px">পিন করা কমেন্ট</h3>
+    <div>উত্তর হবে এক শব্দের: "আপনার পাড়ার কিপটার নাম কী?", "ভাপা না চিতই?", "হিসাবটা মেলাতে পারলেন?"</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="stories">
+ <div class="in">
+  <h2>৮টি গল্প: আপনার পছন্দের Story 4 আর ৭টি নতুন</h2>
+  <p>Story 4 কেন ভালো লেগেছে, সেখান থেকেই নতুন গল্পগুলো বানানো: একই দোকান, আগের চরিত্রদের ফিরে আসা, সবার চেনা একটা দিন বা মৌসুম, একটা মজার নিয়ম, ছোট ছোট জোক, আর আশার একটা শেষ। আগের অপছন্দ হওয়া ৪টা গল্পে যা ছিল (নতুন পেশা, নতুন সেট, মৃত্যুর টুইস্ট), সেগুলো এবার বাদ।</p>
+  <div class="ideas">
+
+   <article class="idea keep">
+    <div><div class="n">আপনার পছন্দ · রেখে দিলাম</div>
+     <h3>থার্টি ফার্স্টে নুরু মামার রাত বারোটার চা<small>thirty first e nuru mamar raat barotar cha · মূল গল্প</small></h3>
+     <span class="tag">৩১ ডিসেম্বর</span><span class="tag t2">নতুন অ্যাসেট: নেই</span><span class="tag t3">কিওয়ার্ড: thirty first night</span>
+     <p class="hook">নোটিশ: "নতুন বছরের প্রতিজ্ঞা কন, চা ফ্রি। প্রতিজ্ঞা ভাঙলে সারা বছর চা ডাবল দাম।"</p>
+    </div>
+    <dl><dt>মজার অংশ</dt><dd><ol class="beats"><li>জিম করার প্রতিজ্ঞা, হাতে পরোটা।</li><li>ফজলু ভাই প্রতিজ্ঞা করেন কম কথা বলবেন, ভাঙেন চার সেকেন্ডে।</li><li>কিপটা কুদ্দুস বলেন বাকি শোধ করবেন, মামা সাথে সাথে খাতা খুলে বসেন।</li><li>সজীব চুপ, কোনো প্রতিজ্ঞা নেই।</li></ol></dd>
+     <dt>টুইস্ট</dt><dd>রাত ১২টায় সবাই চিৎকার করে ওঠে। মামা বছরের প্রথম কাপটা দেন সেই ঝাড়ুদারকে, যাকে কেউ শুভেচ্ছা জানায়নি। ঠিক তখন সজীবের ফোনে ইন্টারভিউয়ের কল আসে। মামা: "প্রতিজ্ঞা লাগে না বাবা, দুই কাপ চা লাগে।"</dd>
+     <dt>পিন করা কমেন্ট</dt><dd>২০২৭-এ আপনার একটা প্রতিজ্ঞা লিখুন, এক লাইনে 👇</dd></dl>
+   </article>
+
+   <article class="idea">
+    <div><div class="n">নতুন ১ · সেরা বাছাই</div>
+     <h3>দাম ২ টাকা বাড়াল, তবু শীতে নুরু মামার দোকানে ভিড় তিনগুণ! কীভাবে? 🔥<small>dam barailo tobu bhir tin gun · নুরু মামার ধাঁধা</small></h3>
+     <span class="tag">২২ ডিসেম্বর</span><span class="tag t2">নতুন অ্যাসেট: একটা আগুনের মালসা</span><span class="tag t3">শৈত্যপ্রবাহ + চায়ের দোকানের ধাঁধা</span>
+     <p class="hook">কুদ্দুস: "শীতে মানুষ ঘর থেইকা বাইর হয় না, আর মামা দাম বাড়াইছে! দোকান তো বন্ধ হইব!"</p>
+    </div>
+    <dl><dt>মজার অংশ</dt><dd><ol class="beats"><li>নতুন নিয়ম: "চা খাইলে আগুন ফ্রি।" বেঞ্চের পাশে কয়লার মালসা।</li><li>কুদ্দুস চা না কিনেই আগুনে হাত গরম করতে আসে। মামা তার সামনে একটা ছোট্ট মোমবাতি জ্বালিয়ে দেন।</li><li>ফজলু ভাই আগুনের পাশে বসে তিন কাপ খেয়ে ফেলেন, কারণ উঠতেই ইচ্ছা করে না।</li></ol></dd>
+     <dt>উত্তর (শেষে)</dt><dd>আগুনের পাশে মানুষ বেশিক্ষণ বসে, তাই বেশি কাপ খায়। আর রাতের রিকশাওয়ালা আর পাহারাদারদের জন্য আগুন একদম ফ্রি। তারা আরও লোক ডেকে আনে, তাই ভিড় তিনগুণ। হিসাব আর দয়া, দুটোই এক গল্পে।</dd>
+     <dt>পিন করা কমেন্ট</dt><dd>শীতে দোকানে ভিড় বাড়ানোর আরেকটা বুদ্ধি বলুন। সেরাটা নুরু মামা পরের পর্বে ট্রাই করবেন 👇</dd></dl>
+   </article>
+
+   <article class="idea">
+    <div><div class="n">নতুন ২ · সেরা বাছাই</div>
+     <h3>কিপটা কুদ্দুসের জামাই আদর<small>kipta kuddus er jamai ador · মূল গল্প</small></h3>
+     <span class="tag">২৩ ডিসেম্বর</span><span class="tag t2">নতুন অ্যাসেট: জামাই চরিত্র</span><span class="tag t3">কিওয়ার্ড: কিপটা শশুর, জামাই আদর, জামাই পিঠা</span>
+     <p class="hook">কুদ্দুস ফিসফিস করে: "মামা, আজ জামাই আসতেছে। কইছি এই দোকান আমার। আপনি খালি ম্যানেজার, বুঝছেন?"</p>
+    </div>
+    <dl><dt>মজার অংশ</dt><dd><ol class="beats"><li>নুরু মামা "ম্যানেজার" সাজেন, আর কুদ্দুসকে ডাকেন "মালিক সাহেব"।</li><li>জামাই সব অর্ডার করে: ভাপা, চিতই, দুধ চা, বিস্কুট। প্রতিটা অর্ডারে কুদ্দুসের ঘাম বাড়ে।</li><li>কুদ্দুস জামাইকে বোঝায়, "এইখানকার নিয়ম, পিঠা খাইলে খালি গন্ধ নিতে হয়।"</li></ol></dd>
+     <dt>টুইস্ট</dt><dd>জামাই চুপচাপ পুরো বিল দেয়, সাথে কুদ্দুসের দুই বছরের বাকিও। বলে: "আব্বা, আপনার মেয়ে কইছে, আপনি সারাজীবন নিজের জন্য এক টাকাও খরচ করেন নাই, সব জমাইছেন ওর বিয়ের জন্য।" কুদ্দুস কেন কিপটা, দর্শক প্রথমবার জানে। কোনো মৃত্যু নেই, শুধু মন ভালো।</dd>
+     <dt>পিন করা কমেন্ট</dt><dd>আপনার পরিবারের সবচেয়ে কিপটা মানুষটা কে? শুধু সম্পর্কটা লিখুন 😄</dd></dl>
+   </article>
+
+   <article class="idea">
+    <div><div class="n">নতুন ৩</div>
+     <h3>শীতের গোসল: নুরু মামার বাজি (পর্ব ১, ২, ৩)<small>sheeter gosol: nuru mamar baji · ৪৫ সেকেন্ডের গ্যাগ সিরিজ</small></h3>
+     <span class="tag">২১, ২৪, ২৮ ডিসেম্বর</span><span class="tag t2">নতুন অ্যাসেট: নেই</span><span class="tag t3">কিওয়ার্ড: শীতের গোসল নাটক ১-২-৩</span>
+     <p class="hook">নোটিশ: "যে আজ ঠান্ডা পানিতে গোসল কইরা আসবে, সারা সপ্তাহ চা ফ্রি!"</p>
+    </div>
+    <dl><dt>একটাই জোক, তিন পর্বে তিনভাবে</dt><dd><ol class="beats"><li>পর্ব ১: কুদ্দুস ভেজা চুলে আসে, মাথায় একটা চা-পাতা। আসলে কাপ ধোয়ার বালতির পানি দিয়ে ভিজিয়েছে। মামা তার "নিয়মে লেখা নাই" যুক্তি দিয়েই তাকে হারান, তাই ফ্রি চা পায় না। <a href="https://claude.ai/artifact/KBHCXtUKikWUfgktwqDnYm">পুরো স্ক্রিপ্ট</a></li><li>পর্ব ২: কুদ্দুস নিজেই নুসরাতকে দিয়ে লাইভ করায়, "আজ প্রমাণ সহ গোসল হইব!"। গোপন প্ল্যান: তিন কইলেই ক্যামেরা ঢাকা। পাঁচ হাজার দর্শক দেখে লোভে প্ল্যান বাতিল করে, কিন্তু নুসরাত শোনে না: কুদ্দুস সত্যিই ভেজে, মামা ফোনে দেখেন শুধু অন্ধকার। শেষ ছবি: "আপলোড হচ্ছে... ৯৯%"। <a href="https://claude.ai/artifact/6mwMixtAW1EFvUdNDNpCar">পুরো স্ক্রিপ্ট</a></li><li>পর্ব ৩: ভিডিও আপলোড হয়ে দশ লাখ ভিউ, কিন্তু ভাইরাল "ভূতের চিৎকার" হিসেবে। লাইভে বোর্ড দেখে পুরো এলাকা বালতি হাতে হাজির, মামা লেখেন "অফার শেষ!"। শেষে কুদ্দুস পায় এক কাপ চা, ঠান্ডা। <a href="https://claude.ai/artifact/P3TRYSvmmsNdVXvFnmpUqR">পুরো স্ক্রিপ্ট</a></li></ol></dd>
+     <dt>পিন করা কমেন্ট</dt><dd>শীতে আপনি সপ্তাহে কয়দিন গোসল করেন? সত্যি কথা বলবেন 🥶</dd></dl>
+   </article>
+
+   <article class="idea">
+    <div><div class="n">নতুন ৪ · সেরা বাছাই</div>
+     <h3>নুরু মামার দোকানে নতুন ম্যানেজার: ভাগ্নে বাবলু!<small>nuru mamar notun manager bhagne bablu · মূল গল্প, নতুন চরিত্রের শুরু</small></h3>
+     <span class="tag">২৫ ডিসেম্বর (রেজাল্ট আর স্কুল ছুটির সপ্তাহ)</span><span class="tag t2">নতুন অ্যাসেট: বাবলু</span><span class="tag t3">কিওয়ার্ড: মামা ভাগ্নে</span>
+     <p class="hook">বাবলু ব্যাগ হাতে: "মামা, রেজাল্ট খারাপ। আব্বা কইছে ছুটিতে তোমার দোকানে কাম কইরা অংক শিখতে!"</p>
+    </div>
+    <dl><dt>মজার অংশ</dt><dd><ol class="beats"><li>বাবলু আঙুলে গুনে হিসাব করে, ১০ টাকার চায়ের দাম তিন রকম বলে।</li><li>যে তার প্রশংসা করে, তার জন্য ডিসকাউন্ট। ফজলু ভাই প্রশংসা করে করে বিনা পয়সায় চার কাপ খেয়ে ফেলেন।</li><li>কুদ্দুসের জন্য বাবলু চালু করে "কিপটা ট্যাক্স": ২ টাকা বেশি।</li></ol></dd>
+     <dt>টুইস্ট</dt><dd>দিন শেষে হিসাবে ৩০ টাকা কম। মামা দেখেন, বাবলু নিজের টিপের কৌটা থেকে এক বৃদ্ধ রিকশাওয়ালার চায়ের দাম দিয়ে রেখেছে। মামা হাসেন: "অংক কাঁচা, মন পাকা। কাল থেকে তুই আসল ম্যানেজার।" এখান থেকে সিরিজ শুরু।</dd>
+     <dt>পিন করা কমেন্ট</dt><dd>বাবলুর পরের দায়িত্ব কী হবে? আপনি ঠিক করে দিন 👇</dd></dl>
+   </article>
+
+   <article class="idea">
+    <div><div class="n">নতুন ৫</div>
+     <h3>কুয়াশার রাতে নুরু মামার দোকানে কে চা খেয়ে যায়? 👻 (পর্ব ১ ও ২)<small>kuashar raate ke cha kheye jay · ভূতের গল্প, তবে মজার</small></h3>
+     <span class="tag">২৬-২৭ ডিসেম্বর</span><span class="tag t2">নতুন অ্যাসেট: রাতের কুয়াশার আলো</span><span class="tag t3">কিওয়ার্ড: চায়ের দোকানে আড্ডা ভুতের গল্প</span>
+     <p class="hook">সকালে মামা দোকান খোলেন: একটা খালি কাপ, পাশে ঠিক ১০ টাকা। "দোকান তো তালা দেওয়া ছিল!"</p>
+    </div>
+    <dl><dt>পর্ব ১: ভয় আর আড্ডা</dt><dd><ol class="beats"><li>তিন রাত ধরে একই ঘটনা। আড্ডায় সবাই নিজের ভূতের গল্প বলে, প্রতিটা আগেরটার চেয়ে বেশি বাড়িয়ে।</li><li>বাবলু ভয়ে মামার লুঙ্গি ধরে থাকে। ফজলু ভাই জীবনে প্রথমবার চুপ।</li><li>সবাই ঠিক করে আজ রাতে পাহারা দেবে। কুয়াশায় একটা ছায়া এগিয়ে আসে… "পর্ব ২-এ দেখুন"।</li></ol></dd>
+     <dt>পর্ব ২: আসল রহস্য</dt><dd>ছায়াটা কিপটা কুদ্দুস। ঘুমের মধ্যে হাঁটে, পেছনের ভাঙা টিন দিয়ে ঢোকে, চা বানিয়ে খায়, আর পুরো দাম রেখে যায়। জেগে থাকলে জীবনে কোনোদিন পুরো দাম দেয়নি। মামা: "ঘুমের মধ্যে যে বাকি রাখে না, জাইগা থাকলে তার সমস্যাটা কী?"</dd>
+     <dt>পিন করা কমেন্ট</dt><dd>পর্ব ১-এ: "ছায়াটা কে? আপনার অনুমান লিখুন" (পর্ব ২ আসার আগেই কমেন্ট জমবে)</dd></dl>
+   </article>
+
+   <article class="idea">
+    <div><div class="n">নতুন ৬</div>
+     <h3>শীতে দেশে ফিরল প্রবাসী রফিক, সবাই চায় গিফট!<small>probashi rofik deshe firlo · মূল গল্প, "পুরোনো টিভি"র পরের পর্ব</small></h3>
+     <span class="tag">২৯ ডিসেম্বর</span><span class="tag t2">নতুন অ্যাসেট: নেই (রফিক আগের পর্বে আছে)</span><span class="tag t3">কিওয়ার্ড: প্রবাসী, কিপটা প্রবাসী যখন দেশে আসে</span>
+     <p class="hook">রফিক: "মামা, এক কাপ চা মানে দুবাইয়ে শূন্য দশমিক তিন দিরহাম! এত সস্তা!"</p>
+    </div>
+    <dl><dt>মজার অংশ</dt><dd><ol class="beats"><li>সবাই লিস্ট নিয়ে হাজির: ফজলু ভাই পারফিউম চান, বাবলু মোবাইল, কুদ্দুস "যা দিবা তাই, ফ্রি হইলেই চলব"।</li><li>রফিক সব দামের হিসাব দিরহামে করে, কেউ কিছু বোঝে না।</li><li>দেখা যায় রফিকের ব্যাগে কারো জন্য কিছু নেই। সবার মন খারাপ।</li></ol></dd>
+     <dt>টুইস্ট</dt><dd>ব্যাগ থেকে বের হয় একটা বাঁধানো ছবি: বারো বছর আগে পুরোনো টিভির সামনে বেঞ্চে গাদাগাদি করে বসা বারোজন ছেলে। নিচে লেখা "নুরু মামার দোকান, আমাদের প্রথম ঠিকানা"। রফিক একটা নতুন টিভিও এনেছে, কিন্তু মামা ছবিটা টাঙান পুরোনো টিভির পাশেই।</dd>
+     <dt>পিন করা কমেন্ট</dt><dd>আপনার পরিবারের কে প্রবাসে আছেন? দেশটার নাম লিখুন 🇧🇩</dd></dl>
+   </article>
+
+   <article class="idea">
+    <div><div class="n">নতুন ৭</div>
+     <h3>চায়ের দোকানে জিপ থামল: সজীব এখন বিসিএস ক্যাডার?<small>chayer dokane jeep thamlo · মূল গল্প, Story 4-এর পরের পর্ব</small></h3>
+     <span class="tag">২ জানুয়ারি</span><span class="tag t2">নতুন অ্যাসেট: একটা সরকারি জিপ</span><span class="tag t3">কিওয়ার্ড: চায়ের দোকানদার বিসিএস ক্যাডার</span>
+     <p class="hook">দোকানের সামনে সরকারি জিপ থামে। কুদ্দুস: "রেইড! মামা, বাকির খাতা লুকান!"</p>
+    </div>
+    <dl><dt>মজার অংশ</dt><dd><ol class="beats"><li>কুদ্দুস জীবনে প্রথমবার সবার সামনে বাকি শোধ করতে চায়।</li><li>ফজলু ভাই "আমি কিছু কই নাই" বলতে বলতে নিজেই সব বলে দেন।</li><li>বাবলু নোটিশ বোর্ড উল্টে লিখে দেয় "দোকান বন্ধ"।</li></ol></dd>
+     <dt>টুইস্ট</dt><dd>জিপ থেকে নামে সজীব। কোণার সেই বেঞ্চে বসে বলে: "মামা, দুই কাপ।" সাতচল্লিশ দিনের সেই "ভুল" কাপগুলোর দাম দিতে চায়, মামা নেন না। বরং কোণায় বসা নতুন এক চাকরিপ্রার্থী ছেলেকে দেখিয়ে বলেন: "দাম দিবি? ওর দ্বিতীয় কাপটা তুই বানা।"</dd>
+     <dt>পিন করা কমেন্ট</dt><dd>চাকরি খোঁজার দিনগুলোতে আপনার পাশে কে ছিল? শুধু নামটা লিখুন ❤️</dd></dl>
+   </article>
+
+  </div>
+  <p class="note" style="margin-top:16px">যেকোনো দিনের ফাঁকে দেওয়ার মতো ছোট আরেকটা: "চায়ের দোকানে ভোট: ভাপা না চিতই?" (৪৫ সেকেন্ড)। কুদ্দুস আর ফজলু ভাই দুই পক্ষে তর্ক করেন, পিনে "আপনি কোন দলে?"। কমেন্ট টানার সবচেয়ে সহজ ফরম্যাট।</p>
+ </div>
+</section>
+
+<section class="band" id="calendar">
+ <div class="in">
+  <h2>দুই সপ্তাহের পোস্টিং ক্যালেন্ডার</h2>
+  <p>দিনে একটা পোস্ট। দুইটা মূল গল্পের মাঝে একটা গ্যাগ বা ধাঁধা, যাতে প্রোডাকশনে চাপ না পড়ে।</p>
+  <div class="cal">
+   <div class="d"><span>২১ ডিসেম্বর</span><span>শীতের গোসল: নুরু মামার বাজি · পর্ব ১</span><i class="f3">৪৫ সে. গ্যাগ</i></div>
+   <div class="d"><span>২২ ডিসেম্বর</span><span>দাম ২ টাকা বাড়াল, তবু ভিড় তিনগুণ! কীভাবে?</span><i class="f2">ধাঁধা</i></div>
+   <div class="d"><span>২৩ ডিসেম্বর</span><span>কিপটা কুদ্দুসের জামাই আদর</span><i class="f1">মূল গল্প</i></div>
+   <div class="d"><span>২৪ ডিসেম্বর</span><span>শীতের গোসল · পর্ব ২</span><i class="f3">৪৫ সে. গ্যাগ</i></div>
+   <div class="d"><span>২৫ ডিসেম্বর</span><span>নুরু মামার দোকানে নতুন ম্যানেজার: ভাগ্নে বাবলু!</span><i class="f1">মূল গল্প</i></div>
+   <div class="d"><span>২৬ ডিসেম্বর</span><span>কুয়াশার রাতে কে চা খেয়ে যায়? · পর্ব ১</span><i class="f1">মূল গল্প</i></div>
+   <div class="d"><span>২৭ ডিসেম্বর</span><span>কুয়াশার রাতে কে চা খেয়ে যায়? · পর্ব ২</span><i class="f1">মূল গল্প</i></div>
+   <div class="d"><span>২৮ ডিসেম্বর</span><span>শীতের গোসল · পর্ব ৩</span><i class="f3">৪৫ সে. গ্যাগ</i></div>
+   <div class="d"><span>২৯ ডিসেম্বর</span><span>শীতে দেশে ফিরল প্রবাসী রফিক, সবাই চায় গিফট!</span><i class="f1">মূল গল্প</i></div>
+   <div class="d"><span>৩০ ডিসেম্বর</span><span>চায়ের দোকানে ভোট: ভাপা না চিতই?</span><i class="f3">৪৫ সে. গ্যাগ</i></div>
+   <div class="d"><span>৩১ ডিসেম্বর</span><span>থার্টি ফার্স্টে নুরু মামার রাত বারোটার চা</span><i class="f1">মূল গল্প</i></div>
+   <div class="d"><span>২ জানুয়ারি</span><span>চায়ের দোকানে জিপ থামল: সজীব এখন বিসিএস ক্যাডার?</span><i class="f1">মূল গল্প</i></div>
+  </div>
+  <p class="note" style="margin-top:12px">সামনের জন্য: রমজান ২০২৭ শুরু হতে পারে ৮ ফেব্রুয়ারির কাছাকাছি (চাঁদ দেখার ওপর নির্ভর করে)। তখন থেকে দোকানে "ইফতারের নিয়ম" সিরিজ শুরু করা যায়।</p>
+ </div>
+</section>
+
+<section class="band alt" id="subs">
+ <div class="in grid2">
+  <div>
+   <h2>সাবস্ক্রাইব বাড়াতে এই সপ্তাহের কাজ</h2>
+   <ul class="pts">
+    <li><b>চ্যানেলের ডেসক্রিপশন বদলান</b>, স্পষ্ট একটা কথা দিয়ে। যেমন: "নুরু মামার চায়ের দোকান: প্রতিদিন নতুন নিয়ম, একটা হাসি আর একটা মন ভালো করা গল্প।"</li>
+    <li><b>প্লেলিস্ট বানান:</b> "নুরু মামার চায়ের দোকান", "কিপটা কুদ্দুস", "শীতের গোসল"। "বউ শাশুড়ির সংসার" চ্যানেলের সামনে থেকে সরিয়ে দিন।</li>
+    <li><b>প্রতিটা Short-এ "Related video" হিসেবে</b> আগের বা পরের পর্ব জুড়ে দিন, যাতে একটা দেখে দর্শক পরেরটায় চলে যায়।</li>
+    <li><b>শেষ লাইনে চরিত্রের মুখে CTA দিন:</b> নুরু মামা বলেন, "কাল কুদ্দুস কী করে দেখতে চাইলে দোকানের নিয়মিত কাস্টমার হইয়া যান।" শুধু "Subscribe করুন" বলার চেয়ে এতে কাজ বেশি হয়।</li>
+    <li><b>সিরিজে পর্ব নম্বর দিন</b>, আর পর্ব ১-এর পিনে লিখুন "পর্ব ২ কাল সন্ধ্যায়"।</li>
+   </ul>
+  </div>
+  <div>
+   <h2>যা এখনো যাচাই করা বাকি</h2>
+   <ul class="pts bad">
+    <li><b>vidIQ:</b> বিনামূল্যের অ্যাকাউন্টে প্রতিটা কিওয়ার্ডের সাথে মাত্র ৩টা সম্পর্কিত কিওয়ার্ড দেখায়, বাকিগুলো দেখতে টাকা দিতে হয়। বাংলা হরফের সার্চ গোনা যায়নি। vidIQ-এর Shorts আর Channels তালিকায় বাংলা হাসির নাটকের প্রায় কিছুই আসেনি, তাই প্রতিযোগীর তথ্য আগের মতো YouTube থেকে নেওয়া।</li>
+    <li><b>YouTube Studio:</b> রিটেনশন, "viewed vs swiped away" আর কোন Short থেকে কতজন সাবস্ক্রাইব করেছে, এগুলো পাবলিক না। প্রথম ৩ সেকেন্ড নিয়ে আমার ধারণাটা মিলিয়ে নিতে এগুলো দেখুন।</li>
+    <li><b>রাজনীতি থেকে দূরে থাকুন:</b> এই মুহূর্তের রাজনৈতিক অস্থিরতা নিয়ে কোনো গল্প নয়। এতে পারিবারিক দর্শক ভাগ হয়ে যায়, বিজ্ঞাপনেও সমস্যা হতে পারে।</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="in">ডেটার উৎস: আপনার চ্যানেলের পাবলিক Shorts পেজ, প্রতিটা Short-এর পেজ আর কমেন্ট; YouTube সার্চ সাজেশন (বাংলাদেশ, বাংলা); YouTube সার্চে গত এক মাসের সবচেয়ে বেশি দেখা বাংলা কার্টুন Shorts; AR Story Bangla আর Radioshammi-র পাবলিক চ্যানেল পেজ। সব দেখা হয়েছে ২০ ডিসেম্বর ২০২৬; ভিউ আর লাইক প্রতি ঘণ্টায় বদলায়।</div></footer>
+
+</body>
+</html>

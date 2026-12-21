@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>শীতের গোসল পর্ব ১ স্ক্রিপ্ট</title>
+<meta name="claude:search" content="Editorial review (smoke test, dry-run timing, vidIQ keywords) and revised shooting script for a 45-second Bangla cartoon YouTube Short set at a tea stall: a winter bath bet where a stingy customer fakes a cold bath. Shot-by-shot timing, dialogue, sound cues, title, description and pinned comment, laid out like a production sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;800&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b2221);--ink:light-dark(#14211f,#eef5f3);--mut:light-dark(#4f6360,#a9bfbb);--teal:light-dark(#0e5f5c,#3fb3ab);--tealbg:light-dark(#0e5f5c,#0f3a38);--sun:#f2b134;--red:light-dark(#d23c27,#ff7a5c);--line:light-dark(#dbe6e3,#21413e);--card:light-dark(#f3f8f7,#112e2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo Da 2","Hind Siliguri",system-ui,sans-serif;line-height:1.15;margin:0}
+h1{font-size:clamp(30px,4.4vw,46px);font-weight:800}
+h2{font-size:clamp(24px,3vw,34px);font-weight:800;margin-bottom:14px}
+h3{font-size:20px;font-weight:800;line-height:1.3;margin-bottom:8px}
+p{margin:0 0 12px;max-width:72ch}
+.band{padding-block:clamp(26px,4vw,52px);padding-inline:max(5vw,16px)}
+.in{max-width:1100px;margin:0 auto}
+.hero{background:var(--tealbg);color:#fff}
+.hero p{color:#d6ebe8}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.meta span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 16px;font-size:14.5px}
+.board{margin-top:22px;max-width:560px;background:#1e2b22;border:6px solid #8a5a2b;border-radius:8px;padding:16px 20px;color:#f4f1e6;font:600 20px/1.45 "Baloo Da 2",sans-serif}
+.board small{display:block;font:600 14px/1.4 "Hind Siliguri",sans-serif;color:var(--sun);margin-bottom:4px}
+.alt{background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:start;vertical-align:top;padding:12px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--mut);font-size:14px}
+td.t{white-space:nowrap;font-weight:600;color:var(--teal)}
+.script th:nth-child(2){width:36%}
+.who{font-weight:700}
+.dir{color:var(--mut);font-size:14.5px}
+.sfx{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--red)}
+.beat{font-size:13.5px;font-weight:600;color:var(--teal);display:block;margin-bottom:2px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.card code{font-family:inherit;font-weight:600;color:var(--teal)}
+ul{margin:0;padding-inline-start:1.2em}
+li{margin-bottom:6px}
+.note{font-size:14px;color:var(--mut)}
+@media(max-width:640px){.script thead{display:none}.script tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.script td{border:0;padding:4px 4px}.script td.t{padding-top:0}}
+.scroll{overflow-x:auto}
+.ok,.no,.mid{display:inline-block;border-radius:999px;padding:8px 12px;font-size:13.5px;line-height:1.2;font-weight:600;white-space:nowrap}
+.ok{background:light-dark(#dcefe9,#14403b);color:var(--teal)}.no{background:light-dark(#fbe3dd,#4a1f17);color:var(--red)}.mid{background:light-dark(#fdf0d2,#4a3a12);color:light-dark(#7a5300,#f2c75c)}
+.verdict{border:1px solid var(--sun);background:light-dark(#fdf6e3,#2a2610);padding:16px 20px;border-radius:12px;margin:6px 0 4px;max-width:80ch}
+nav.jump{display:flex;flex-wrap:wrap;gap:6px;padding:10px max(5vw,16px);border-bottom:1px solid var(--line)}
+nav.jump a{color:var(--teal);font-weight:600;text-decoration:none;padding:8px 12px;border-radius:8px}
+nav.jump a:hover,nav.jump a:focus-visible{background:var(--card);outline:2px solid var(--teal)}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="in">
+  <p style="margin-bottom:6px;color:var(--sun);font-weight:600">Life Flicks · ৪৫ সেকেন্ডের গ্যাগ · সংস্করণ ২</p>
+  <h1>শীতের গোসল: নুরু মামার বাজি · পর্ব ১</h1>
+  <p style="margin-top:10px">কুদ্দুস গোসল না করেই ফ্রি চা নিতে আসে। ধরা পড়ে মাথায় লেগে থাকা চা-পাতায়, আর শেষে নিজের ফাঁকিতেই হেরে যায়।</p>
+  <div class="meta"><span>আপলোড: ২১ ডিসেম্বর ২০২৬</span><span>দৈর্ঘ্য: ৪৫ সেকেন্ড</span><span>সংলাপ: ৪৯ শব্দ</span><span>চরিত্র: ৪ জন</span></div>
+ </div>
+</header>
+<nav class="jump" aria-label="অংশগুলো"><a href="#review">সম্পাদকীয় রিভিউ</a><a href="#smoke">স্মোক টেস্ট</a><a href="#dry">ড্রাই রান</a><a href="#vidiq">vidIQ</a><a href="#script">নতুন স্ক্রিপ্ট</a><a href="#pack">টাইটেল ও প্রোডাকশন</a></nav>
+
+<section class="band" id="review">
+ <div class="in">
+  <h2>সম্পাদকীয় রিভিউ</h2>
+  <div class="verdict"><b>রায়:</b> গল্পের মূল ভাবনা ভালো: চেনা অভ্যাস, কুদ্দুসের চরিত্র আর দোকানের নিয়মের ছাঁচ, তিনটাই আছে। কিন্তু প্রথম সংস্করণ সেভাবে চলত না। শুরুটা স্থির, জোকটা চোখে দেখা যায় না, আর শেষটা পরের পর্বের যুক্তি ভেঙে দেয়। এই তিনটা ঠিক করে নিচে দ্বিতীয় সংস্করণ দিয়েছি।</div>
+  <div class="grid2" style="margin-top:20px">
+   <div class="card">
+    <h3>যা কাজ করছে</h3>
+    <ul>
+     <li><b>চেনা অভ্যাস:</b> শীতে গোসল এড়ানোটা সবাই চেনে। পিন করা কমেন্টের প্রশ্নে মানুষ নিজের কথা স্বীকার করবে, তাতে কমেন্ট বাড়বে।</li>
+     <li><b>চরিত্র মিলছে:</b> কুদ্দুসের "নিয়মে লেখা নাই" লাইনটা তার চরিত্রের সাথে মেলে, সে সবসময় নিয়মের ফাঁক খোঁজে। শেষ লাইন নুরু মামার, শো-এর কাঠামো অনুযায়ী।</li>
+     <li><b>জেতা ছাঁচ:</b> নোটিশ বোর্ডের নিয়ম দিয়ে গল্প শুরু, আপনার যে Short-গুলো সবচেয়ে বেশি চলেছে সেগুলোর মতোই।</li>
+     <li><b>প্রোডাকশন সহজ:</b> পুরোনো সেট, পুরোনো চরিত্র, নতুন বলতে প্রায় কিছু লাগে না।</li>
+    </ul>
+   </div>
+   <div class="card">
+    <h3>যা ভাঙছিল, আর যা বদলালাম</h3>
+    <ul>
+     <li><b>শুরুটা স্থির।</b> প্রথম ৩ সেকেন্ডে শুধু লেখা, কোনো চরিত্র নেই, তাই আঙুল সোয়াইপ করে চলে যাবে। <i>এখন:</i> প্রথম ফ্রেমেই কুদ্দুস ভেজা শরীরে কাঁপতে কাঁপতে ঢোকে, নিয়মের বোর্ড তার পেছনে।</li>
+     <li><b>জোকটা চোখে দেখা যায় না।</b> কার্টুনে চায়ের "গন্ধ" দেখানো যায় না, আর দর্শককে দুই ধাপে ধরতে হতো: গন্ধ, তারপর বালতি। <i>এখন:</i> মাথায় একটা চা-পাতা লেগে আছে, চুল থেকে বাদামি পানি পড়ছে। প্রথম ফ্রেম থেকেই সূত্রটা দেখা যায়, যে খেয়াল করবে সে নিজেকে চালাক ভাববে আর কমেন্টে লিখবে।</li>
+     <li><b>শেষটা সিরিজ ভাঙে।</b> মামা সাত দিনের ফ্রি চা দিয়ে দেন। তাহলে পর্ব ২-এ কুদ্দুস আবার চেষ্টা করবে কেন? <i>এখন:</i> মামা কুদ্দুসের যুক্তি দিয়েই তাকে হারান: "নিয়মে লেখা নাই কোন পানি? তাইলে লেখা নাই কোন চা-ও।" তারপর চা-পাতাটা ঠান্ডা পানির গ্লাসে ফেলে হাতে ধরিয়ে দেন। কুদ্দুস কিছুই পায় না, তাই পর্ব ২-এর কারণ থাকে।</li>
+     <li><b>ফজলুর "ফ্রিজ" লাইন বাদ।</b> সময় ধরত না, গল্পও এগোয় না। ফজলু এখন শুধু হাসতে গিয়ে চায়ে বিষম খান।</li>
+     <li><b>ভুল কিওয়ার্ড।</b> "natok" খোঁজা দর্শক মানুষ অভিনীত নাটক আশা করে, অথচ আপনার চ্যানেল কার্টুনের। <i>এখন:</i> "bangla cartoon golpo" (নিচে vidIQ অংশে কারণ)।</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="smoke">
+ <div class="in">
+  <h2>স্মোক টেস্ট: মৌলিক জিনিসগুলো চলছে কিনা</h2>
+  <p>প্রতিটা প্রশ্নের উত্তর হ্যাঁ বা না। প্রথম সংস্করণের পাশে নতুনটা।</p>
+  <div class="scroll">
+  <table>
+   <thead><tr><th>পরীক্ষা</th><th>সংস্করণ ১</th><th>সংস্করণ ২</th></tr></thead>
+   <tbody>
+    <tr><td>প্রথম ৩ সেকেন্ডে চরিত্র আর ঝামেলা আছে?</td><td><span class="no">না</span> শুধু বোর্ড</td><td><span class="ok">হ্যাঁ</span> কুদ্দুস ভেজা অবস্থায় ঢোকে</td></tr>
+    <tr><td>জোকটা চোখে দেখে বোঝা যায়?</td><td><span class="no">না</span> গন্ধ দেখা যায় না</td><td><span class="ok">হ্যাঁ</span> চা-পাতা, বাদামি পানি</td></tr>
+    <tr><td>বুঝতে এক ধাপের বেশি ভাবতে হয়?</td><td><span class="no">দুই ধাপ</span></td><td><span class="ok">এক ধাপ</span> বালতি শুধু নিশ্চিত করে</td></tr>
+    <tr><td>মাঝখানে একটা চমক আছে?</td><td><span class="ok">হ্যাঁ</span> ০:২২</td><td><span class="ok">হ্যাঁ</span> ০:০৪-এ চা-পাতা, ০:১৫-এ বালতি</td></tr>
+    <tr><td>শেষ লাইন নুরু মামার?</td><td><span class="ok">হ্যাঁ</span></td><td><span class="ok">হ্যাঁ</span></td></tr>
+    <tr><td>কুদ্দুস নিয়মের ফাঁক খোঁজে?</td><td><span class="ok">হ্যাঁ</span></td><td><span class="ok">হ্যাঁ</span> আর সেই ফাঁকেই হারে</td></tr>
+    <tr><td>পর্ব ২-এর সাথে যুক্তি মেলে?</td><td><span class="no">না</span> সে ফ্রি চা জিতে যায়</td><td><span class="ok">হ্যাঁ</span> সে কিছুই পায় না</td></tr>
+    <tr><td>প্রতিটা শট সময়ের মধ্যে বলা যায়?</td><td><span class="no">না</span> দুটো শট লম্বা</td><td><span class="ok">হ্যাঁ</span></td></tr>
+    <tr><td>শেষ ফ্রেম থেকে আবার শুরুতে লুপ হয়?</td><td><span class="ok">হ্যাঁ</span> বোর্ড থেকে বোর্ড</td><td><span class="ok">হ্যাঁ</span> দরজায় কুদ্দুস থেকে দরজায় কুদ্দুস</td></tr>
+    <tr><td>কিওয়ার্ড চ্যানেলের ধরনের সাথে মেলে?</td><td><span class="no">না</span> natok</td><td><span class="ok">হ্যাঁ</span> cartoon golpo</td></tr>
+    <tr><td>টাইটেল ১০০ অক্ষরের মধ্যে?</td><td><span class="ok">হ্যাঁ</span> ৮৬</td><td><span class="ok">হ্যাঁ</span> ৮৫</td></tr>
+    <tr><td>দুঃখ, মৃত্যু বা রাজনীতি নেই?</td><td><span class="ok">হ্যাঁ</span></td><td><span class="ok">হ্যাঁ</span></td></tr>
+    <tr><td>বাবলু নেই (সে আসবে ২৫ ডিসেম্বর)?</td><td><span class="ok">হ্যাঁ</span></td><td><span class="ok">হ্যাঁ</span></td></tr>
+    <tr><td>নতুন অ্যাসেট প্রায় লাগে না?</td><td><span class="mid">সামান্য</span> বালতি, পানির ফোঁটা</td><td><span class="mid">সামান্য</span> বালতি, বাদামি ফোঁটা, চা-পাতা, গ্লাস</td></tr>
+   </tbody>
+  </table>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="dry">
+ <div class="in">
+  <h2>ড্রাই রান: প্রতিটা শটে সংলাপ সময়ে ধরে কিনা</h2>
+  <p>অভিনয় করে বলা বাংলা কার্টুন ভয়েস ধরেছি সেকেন্ডে ২ থেকে ২.৫ শব্দ। সাথে যোগ করেছি থামা, চুমুক বা কাটের মতো বিরতির সময়। "লম্বা" মানে ধীরে বললে শটের সময়ে ধরে না। প্রথম সংস্করণে সংলাপ ছিল ৭২ শব্দ। আগে পেজে "প্রায় ৯০" লিখেছিলাম, সেটা ভুল ছিল।</p>
+  <div class="grid2">
+   <div>
+    <h3>সংস্করণ ১ · ৭২ শব্দ · লাগে ৩৭–৪৪ সেকেন্ড</h3>
+    <div class="scroll"><table>
+     <thead><tr><th>শট</th><th>হাতে সময়</th><th>লাগবে</th><th></th></tr></thead>
+     <tbody>
+      <tr><td>০:০৩ মামার নিয়ম</td><td>৫ সে.</td><td>৪.৩–৫.৩</td><td><span class="mid">টানাটানি</span></td></tr>
+      <tr><td>০:০৮ ফজলুর "ফ্রিজ"</td><td>৩ সে.</td><td>৩.১–৩.৮</td><td><span class="no">লম্বা</span></td></tr>
+      <tr><td>০:১১ কুদ্দুস ঢোকে</td><td>৫ সে.</td><td>৪.২–৫.১</td><td><span class="mid">টানাটানি</span></td></tr>
+      <tr><td>০:১৬ গন্ধ আর শ্যাম্পু</td><td>৬ সে.</td><td>৬.৪–৭.৭</td><td><span class="no">লম্বা</span></td></tr>
+      <tr><td>০:৩৫ মামার শেষ লাইন</td><td>৮ সে.</td><td>৭.৯–৯.৫</td><td><span class="mid">টানাটানি</span></td></tr>
+     </tbody>
+    </table></div>
+    <p class="note" style="margin-top:8px">মোট সময়ে ধরে, কিন্তু হাসির জন্য থামার জায়গা থাকে না।</p>
+   </div>
+   <div>
+    <h3>সংস্করণ ২ · ৪৯ শব্দ · লাগে ৩২–৩৭ সেকেন্ড</h3>
+    <div class="scroll"><table>
+     <thead><tr><th>শট</th><th>হাতে সময়</th><th>লাগবে</th><th></th></tr></thead>
+     <tbody>
+      <tr><td>০:০০ কুদ্দুস ঢোকে</td><td>৪ সে.</td><td>২.৯–৩.৫</td><td><span class="ok">ঠিক আছে</span></td></tr>
+      <tr><td>০:০৪ চা-পাতা তোলা</td><td>৫ সে.</td><td>৪.২–৪.৫</td><td><span class="ok">ঠিক আছে</span></td></tr>
+      <tr><td>০:০৯ শ্যাম্পুর অজুহাত</td><td>৬ সে.</td><td>৪.৭–৫.৫</td><td><span class="ok">ঠিক আছে</span></td></tr>
+      <tr><td>০:১৫ হাবিব চাচা, বালতি</td><td>৭ সে.</td><td>৫.৮–৬.৫</td><td><span class="ok">ঠিক আছে</span></td></tr>
+      <tr><td>০:২২ "নিয়মে লেখা নাই"</td><td>৭ সে.</td><td>৫.৫–৬.৫</td><td><span class="ok">ঠিক আছে</span></td></tr>
+      <tr><td>০:২৯ মামার পাল্টা চাল</td><td>১১ সে.</td><td>৯.০–১০.৫</td><td><span class="ok">ঠিক আছে</span></td></tr>
+     </tbody>
+    </table></div>
+    <p class="note" style="margin-top:8px">৮–১৩ সেকেন্ড বাড়তি থাকে হাসির বিরতি আর মুখভঙ্গির জন্য। ভয়েস রেকর্ডের আগে একবার জোরে পড়ে স্টপওয়াচে মেপে নিন, এখানের হিসাবটা অনুমান।</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="vidiq">
+ <div class="in">
+  <h2>vidIQ: এই পর্বের কিওয়ার্ড</h2>
+  <p>vidIQ-এর বিনামূল্যের অ্যাকাউন্ট থেকে, ২০ ডিসেম্বর ২০২৬। "মোট স্কোর" vidIQ-এর নিজের হিসাব, ১০০-র মধ্যে।</p>
+  <div class="scroll">
+  <table>
+   <thead><tr><th>কিওয়ার্ড</th><th>মাসিক সার্চ</th><th>গত মাসের তুলনায়</th><th>প্রতিযোগিতা</th><th>মোট স্কোর</th></tr></thead>
+   <tbody>
+    <tr><td><b>bangla golpo</b></td><td>৯,৯৪,৫৪২</td><td></td><td>কম</td><td><b>৭৯</b></td></tr>
+    <tr><td><b>bangla cartoon</b></td><td>৪৫,৭১,৪৬২</td><td></td><td>বেশি (৬৩)</td><td>৭৪</td></tr>
+    <tr><td><b>bangla animation</b></td><td>১০,০৬,১৮৯</td><td></td><td>মাঝারি (৫৫)</td><td>৭২</td></tr>
+    <tr><td><b>bangla cartoon golpo</b></td><td>২,০৩,৭৪৯</td><td></td><td>মাঝারি (৪৩)</td><td>৭০</td></tr>
+    <tr><td><b>bangla funny cartoon</b></td><td>৪৭,৭০৯</td><td>বাড়ছে, +১২২%</td><td>মাঝারি (৫২)</td><td>৬১</td></tr>
+    <tr><td><b>winter funny video</b></td><td>১৬,৫১১</td><td>বাড়ছে, +১০১%</td><td>মাঝারি (৪৯)</td><td>৫৮</td></tr>
+    <tr><td><b>bangla funny shorts</b></td><td>৩৫,৩৪৭</td><td>কমছে, −৩৯%</td><td>মাঝারি (৫০)</td><td>৬১</td></tr>
+    <tr><td><b>sheeter gosol</b>, bangla cartoon funny</td><td>৭৫০-র কম</td><td></td><td>মাঝারি</td><td>২৩</td></tr>
+   </tbody>
+  </table>
+  </div>
+  <div class="grid2" style="margin-top:18px">
+   <div class="card">
+    <h3>যা শিখলাম</h3>
+    <ul>
+     <li><b>natok নয়, cartoon:</b> আপনার চ্যানেলের ধরনে সবচেয়ে ভালো মেলে "bangla cartoon golpo"। প্রতিযোগিতা মাঝারি দলের মধ্যে সবচেয়ে কম (৪৩), সার্চ মাসে ২ লাখ। "bangla golpo"-র স্কোর সবচেয়ে বেশি (৭৯), সেটা যাবে ডেসক্রিপশনে।</li>
+     <li><b>এই পর্ব সার্চ থেকে বেশি ভিউ আনবে না:</b> "শীতের গোসল" vidIQ-এ বাংলা আর ইংরেজি দুই হরফেই ৭৫০-র নিচে। এর প্রমাণ আছে শুধু YouTube-এর সার্চ সাজেশনে, "শীতের গোসল নাটক ১, ২, ৩"। তাই ভিউ আসবে মূলত Shorts ফিড থেকে, আর সেখানে সবচেয়ে বেশি কাজে দেয় শুরুর ৩ সেকেন্ড। সংস্করণ ২-এ সবচেয়ে বড় বদল এ কারণেই শুরুতে।</li>
+     <li><b>শীতের হাসির ভিডিওর খোঁজ বাড়ছে:</b> "winter funny video" এক মাসে দ্বিগুণ (+১০১%)। তবে এটা ইংরেজি সার্চ, সারা দুনিয়ার, বাংলাদেশের আলাদা হিসাব vidIQ দেখায়নি।</li>
+    </ul>
+   </div>
+   <div class="card">
+    <h3>আগের পরামর্শ সংশোধন</h3>
+    <p>এডিটোরিয়াল প্ল্যানের vidIQ অংশে টাইটেলের শেষে "bangla comedy natok" লিখতে বলেছিলাম। কার্টুন চ্যানেলের জন্য সেটা ঠিক না। "natok" সার্চ করা দর্শক মানুষ অভিনীত নাটক আশা করে, কার্টুন দেখে সরে গেলে ভিডিও দর্শক ধরে রাখতে পারে না।</p>
+    <p>এখন থেকে টাইটেলের শেষে "| bangla cartoon golpo"। কিপটা কুদ্দুসের পর্বে ডেসক্রিপশনে "kipta" থাকবে। প্ল্যান পেজেও এটা ঠিক করে দিয়েছি।</p>
+    <p class="note">vidIQ-এর AI দিয়ে স্ক্রিপ্ট রিভিউ করাইনি, কারণ তাতে আপনার স্ক্রিপ্ট একটা বাইরের সার্ভিসে পাঠাতে হতো। চাইলে বলবেন।</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="script">
+ <div class="in">
+  <h2>নতুন স্ক্রিপ্ট, শট ধরে</h2>
+  <p>সংলাপ ৪৯ শব্দ। প্রতিটা সূত্র (চা-পাতা, বাদামি পানি, খালি বালতি) পর্দায় দেখা যায়, তাই শুধু শুনে নয়, দেখেও বোঝা যায়। সংলাপ পর্দায় বড় করে সাবটাইটেল হিসেবে বসিয়ে দিন।</p>
+  <table class="script">
+   <thead><tr><th>সময়</th><th>পর্দায় যা দেখা যাবে</th><th>সংলাপ আর শব্দ</th></tr></thead>
+   <tbody>
+    <tr><td class="t">০:০০–০:০৪</td><td><span class="beat">হুক, সরাসরি ঝামেলায়</span>কুয়াশার সকাল। কুদ্দুস দরজা দিয়ে ছুটে ঢোকে, গায়ে গামছা, চুল থেকে <b>বাদামি</b> পানি টপটপ, মাথায় একটা চা-পাতা লেগে আছে। পেছনে নোটিশ বোর্ড পড়া যায়: <b>"ঠান্ডা পানিতে গোসল = ৭ দিন চা ফ্রি"</b>।</td><td><span class="sfx">শব্দ: কেটলির শিস, দাঁতে দাঁতের কটকট</span><br><span class="who">কুদ্দুস</span>: ম-মামা! গোসল কইরা আইছি! চা ফ্রি!</td></tr>
+    <tr><td class="t">০:০৪–০:০৯</td><td><span class="beat">প্রথম সূত্র</span>নুরু মামা চোখ সরু করে কুদ্দুসকে মাথা থেকে পা পর্যন্ত দেখেন। তারপর আঙুল দিয়ে মাথা থেকে চা-পাতাটা তুলে চোখের সামনে ধরেন।</td><td><span class="who">নুরু মামা</span> <span class="dir">(সন্দেহে)</span>: এই শীতে? তুমি?<br><span class="sfx">শব্দ: গ্লাসে চামচের টুং</span></td></tr>
+    <tr><td class="t">০:০৯–০:১৫</td><td>মামা চা-পাতাটা নাচান। কুদ্দুসের চোখ এদিক-ওদিক।</td><td><span class="who">নুরু মামা</span>: তো মাথায় চা-পাতা ক্যান?<br><span class="who">কুদ্দুস</span> <span class="dir">(তাড়াহুড়ায়)</span>: নতুন শ্যাম্পু! চা-পাতা ফ্লেভার!</td></tr>
+    <tr><td class="t">০:১৫–০:২২</td><td><span class="beat">দ্বিতীয় সূত্র</span>হাবিব চাচা শান্তভাবে চুমুক দেন। কাট: কাউন্টারের নিচে খালি বালতি, তলায় কয়েকটা চা-পাতা। ফজলু ভাই হাসতে গিয়ে চায়ে বিষম খান।</td><td><span class="who">হাবিব চাচা</span> <span class="dir">(না তাকিয়ে)</span>: নুরু, তোমার কাপ ধোয়ার বালতিটা খালি ক্যান?<br><span class="dir">এক সেকেন্ড চুপ।</span></td></tr>
+    <tr><td class="t">০:২২–০:২৯</td><td>সবাই একসাথে কুদ্দুসের দিকে তাকায়। কুদ্দুস দুই হাত তুলে যুক্তি দেয়।</td><td><span class="who">কুদ্দুস</span>: পানি তো ঠান্ডাই আছিল! নিয়মে কোথাও লেখা নাই কোন পানি!</td></tr>
+    <tr><td class="t">০:২৯–০:৪০</td><td><span class="beat">পাল্টা চাল, শেষ লাইন মামার</span>মামা হাসি চেপে মাথা নাড়েন। একটা গ্লাসে ঠান্ডা পানি ঢালেন, তাতে কুদ্দুসের মাথার চা-পাতাটা ফেলে দেন, তারপর গ্লাসটা কুদ্দুসের হাতে ধরিয়ে দেন।</td><td><span class="who">নুরু মামা</span>: ঠিকই কইছো। নিয়মে লেখা নাই কোন পানি...<br><span class="dir">(পাতা ফেলে, বিরতি)</span><br>...তাইলে লেখা নাই কোন চা-ও। লও, ফ্রি চা।</td></tr>
+    <tr><td class="t">০:৪০–০:৪৫</td><td>ক্লোজ-আপ: গ্লাসে একটা চা-পাতা ভাসছে। কুদ্দুস কেঁপে ওঠে, মুখ জমে যায়। লেখা: <b>"পর্ব ২ · ২৪ ডিসেম্বর: এবার কুদ্দুস প্রমাণ আনবে"</b>। শেষ ফ্রেম দরজার দিকে, প্রথম ফ্রেমের মতো।</td><td><span class="sfx">শব্দ: কেটলির শিস</span><br><span class="dir">শেষ আর প্রথম ফ্রেম একই জায়গায় হলে Short-টা লুপে ঘোরে, আর দর্শক দ্বিতীয়বার দেখে।</span></td></tr>
+   </tbody>
+  </table>
+ </div>
+</section>
+
+<section class="band alt" id="pack">
+ <div class="in grid2">
+  <div class="card">
+   <h3>টাইটেল</h3>
+   <p><code>গোসল করে আসা কুদ্দুসের মাথায় চা-পাতা কেন? | শীতের গোসল পর্ব ১ | bangla cartoon golpo</code></p>
+   <p class="note">"[অদ্ভুত জিনিস] কেন?" ছাঁচে, আপনার সেরা Short-এর মতো। এখন টাইটেলের প্রশ্নটা পর্দায় প্রথম ফ্রেমেই দেখা যায়।</p>
+   <h3 style="margin-top:14px">ডেসক্রিপশনের প্রথম দুই লাইন</h3>
+   <p>bangla cartoon golpo | bangla funny cartoon | bangla golpo | kipta<br>নুরু মামার নতুন নিয়ম: ঠান্ডা পানিতে গোসল করলে সাত দিন চা ফ্রি। কিপটা কুদ্দুস কি পারল?</p>
+   <h3 style="margin-top:14px">হ্যাশট্যাগ (২টা)</h3>
+   <p>#শীতের_গোসল #banglacartoon</p>
+   <h3 style="margin-top:14px">পিন করা কমেন্ট</h3>
+   <p>শীতে আপনি সপ্তাহে কয়দিন গোসল করেন? সত্যি কথা বলবেন 🥶</p>
+  </div>
+  <div class="card">
+   <h3>প্রোডাকশন চেকলিস্ট</h3>
+   <ul>
+    <li><b>সেট:</b> দোকানের ব্যাকগ্রাউন্ড, কুয়াশার সকালের আলো।</li>
+    <li><b>নুরু মামা:</b> সন্দেহ, হাসি চাপা, শান্ত জয়।</li>
+    <li><b>কুদ্দুস:</b> কাঁপা, চোরা চোখ, যুক্তি দেওয়া, মুখ জমে যাওয়া।</li>
+    <li><b>হাবিব চাচা:</b> শান্ত, চুমুক। <b>ফজলু ভাই:</b> বিষম খাওয়া হাসি, কোনো সংলাপ নেই।</li>
+    <li><b>ছোট সংযোজন:</b> বাদামি পানির ফোঁটা, চা-পাতা (মাথায় আর গ্লাসে একই পাতা), খালি বালতি, একটা গ্লাস।</li>
+    <li><b>ভয়েস:</b> কুদ্দুসের "ম-মামা" কাঁপা গলায়। মামার শেষ লাইনে "কোন পানি..."-র পর পুরো এক সেকেন্ড থামুন, ওখানেই হাসি।</li>
+    <li><b>মিউজিক:</b> হালকা মজার। দুঃখের মিউজিক নয়।</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+</body>
+</html>
