@@ -51,7 +51,7 @@ lifeflicks-video/              ← the Remotion project (all videos are composit
 | শীতের গোসল পর্ব ২ | `sheeter-gosol-ep2-script.html` | done | `deliverables/sheeter-gosol-ep2-v1.mp4` | thumb | composition `Ep2`; black clip kept for ep 3 |
 | শীতের গোসল পর্ব ৩ | `sheeter-gosol-ep3-script.html` | not made | not made | — | script only |
 | পিঁপড়া সাক্ষী (ant witness) | `pipra-sakkhi-script.md` | done (`audio/pipra/raw`) | `deliverables/pipra-sakkhi-v1.mp4` | thumb + YT SEO | composition `Pipra`, cover `ThumbPipra` |
-| লম্বা চোর (height thief) | `lomba-chor-script.md` | done (`audio/lomba/raw`) | `deliverables/lomba-chor-v2.mp4` (v1 kept) | thumb + YT **and** Facebook SEO | composition `Lomba`, cover `ThumbLomba`. Latest and best-received format. |
+| লম্বা চোর (height thief) | `lomba-chor-script.md` | done (`audio/lomba/raw`) | `deliverables/lomba-chor-v3.mp4` (v1, v2 kept; v3 = dawn fog fixed) | thumb + YT **and** Facebook SEO | composition `Lomba`, cover `ThumbLomba`. Latest and best-received format. |
 | কাকেরা কেন শুধু ফজলুর পিছে লাগে | `kaker-shotru-script.md` | not made | not made | — | crow story, human-voice rewrite done; user moved on to লম্বা চোর before approving |
 | কাচে ভূতের লেখা | `kacher-bhooter-lekha-script.md` | — | — | — | **rejected** by the user ("moteo pochondo hoi nai"). Keep only as a bad example. |
 

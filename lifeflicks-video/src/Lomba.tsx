@@ -260,8 +260,7 @@ const World: React.FC<{f: number; s: number; shot: string; S: ReturnType<typeof 
           rider={shot === 'bride' ? <g transform="scale(-1 1)">{rider(UNCLE, talkOf('UNCLE', f), 'smug')}</g> : null}
           cargo={<g transform="scale(-1 1)">{brideLying}</g>} />
       )}
-      <LightOverlay tod={tod} lampOn={dawn ? 0.5 : 0} f={f} vignette={0.2} />
-      {dawn && <Fog amt={shot === 'van' || shot === 'bride' ? 1 : 0.55} f={f} />}
+      <LightOverlay tod={tod} lampOn={dawn ? 0.15 : 0} f={f} vignette={0.2} />
     </g>
   );
 };
@@ -319,6 +318,7 @@ export const Lomba: React.FC<{at?: number; thumb?: boolean; camOverride?: {x: nu
         <SetDefs tod={S.dawn ? 0.08 : 1.15} />
         <defs><linearGradient id="tapeShade" x1="0" x2="1"><stop offset="0" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.6" /></linearGradient></defs>
         {!graphic && <World f={f} s={s} shot={shot} S={S} />}
+        {!graphic && S.dawn && <Fog amt={shot === 'van' || shot === 'bride' ? 1 : 0.5} f={f} />}
         {(shot === 'spine1' || shot === 'spine2') && (
           <SpineGraphic f={f} squash={shot === 'spine1' ? easeInOut(clamp((u - 0.6) / 2.5, 0, 1)) : 1 - easeInOut(clamp((u - 1.4) / 2, 0, 1))} lie={shot === 'spine2' ? easeInOut(clamp(u / 1.2, 0, 1)) : 0} />
         )}

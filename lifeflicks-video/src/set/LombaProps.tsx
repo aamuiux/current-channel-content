@@ -244,11 +244,22 @@ export const Astronaut: React.FC<{u: number; f: number}> = ({u, f}) => {
   );
 };
 
+// Screen-space dawn mist: a faint tint plus soft wisps kept to the top and bottom edges,
+// so faces and text in the middle of the frame stay clear (it used to sit inside the camera and got magnified).
 export const Fog: React.FC<{amt: number; f: number}> = ({amt, f}) => (
   <g style={{pointerEvents: 'none'}}>
-    <rect x={-3000} y={-1000} width={8000} height={5000} fill="#eef2f4" opacity={0.28 * amt} />
-    {Array.from({length: 7}).map((_, i) => (
-      <ellipse key={i} cx={((i * 360 + f * (0.6 + i * 0.1)) % 2000) - 400} cy={1100 + (i % 3) * 260} rx={520} ry={140} fill="#ffffff" opacity={0.22 * amt} />
+    <defs>
+      <linearGradient id="fogEdge" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0" stopColor="#eef2f4" stopOpacity={0.35 * amt} />
+        <stop offset="0.16" stopColor="#eef2f4" stopOpacity={0} />
+        <stop offset="0.84" stopColor="#eef2f4" stopOpacity={0} />
+        <stop offset="1" stopColor="#eef2f4" stopOpacity={0.3 * amt} />
+      </linearGradient>
+    </defs>
+    <rect width={1080} height={1920} fill="#eef2f4" opacity={0.05 * amt} />
+    <rect width={1080} height={1920} fill="url(#fogEdge)" />
+    {Array.from({length: 4}).map((_, i) => (
+      <ellipse key={i} cx={((i * 420 + f * (0.5 + i * 0.12)) % 1700) - 300} cy={i % 2 ? 1840 : 90} rx={360} ry={70} fill="#ffffff" opacity={0.12 * amt} />
     ))}
   </g>
 );
