@@ -15,6 +15,16 @@ The user writes in Bangla (often romanized Bangla). Answer in Bangla script; kee
 3. Ask the user what today's task is (new story? voices? video? thumbnail/SEO?), then follow the matching
    section: **Writing a story → Voices → Building the video → Thumbnail + SEO**.
 4. Before touching the video project on a new machine, do **Setup on a new machine** once.
+5. Run `git pull` first if the user may have worked on another PC.
+
+## FINISH HERE (end of every task / session)
+
+1. Update the **Status** table: new script, voices, video version, thumbnail, SEO.
+2. If the user gave new feedback ("don't do X", "I liked Y"), add it to **Rules** in one line, so the next session follows it.
+3. A new video version gets a new file (`<story>-v(N+1).mp4`); never overwrite an older version. Never delete `audio/*/raw/*.mp3`.
+4. Commit and push to `origin main` (git@github.com:aamuiux/current-channel-content.git). Keep `node_modules/`, `out/`, `stills/` out
+   (already in `.gitignore`). Files must stay under GitHub's 100 MB limit (videos of 50–90 MB give a warning but push fine).
+5. Tell the user in Bangla what changed, where the file is, and what was not checked (e.g. "full playback with sound not watched").
 
 ---
 
@@ -143,6 +153,9 @@ Prefix per story: `E2_` (ep 2), `P_` (পিঁপড়া), `LC_` (লম্�
 8. **Render**: `npx remotion render src/index.ts <Composition> out/<story>/video_noaudio.mp4 --muted --concurrency=4 --timeout=120000`
 9. **Mux**: `ffmpeg -i out/<story>/video_noaudio.mp4 -i out/<story>/mix.wav -map 0:v -map 1:a -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart ../deliverables/<story>-vN.mp4`
    Check loudness ≈ −14 LUFS and grab a few frames to verify.
+
+Visual rule learned the hard way: fog, mist, glow or any full-frame tint must be drawn in **screen space** (outside the camera
+`<g>`), and kept faint. Inside the camera it gets magnified on zoomed shots and washes out faces and bubbles (লম্বা চোর v2 → fixed in v3).
 
 Video spec: 1080×1920, 60 fps, H.264 + AAC, under 3 minutes. Dialogue goes in speech bubbles; on-screen text for hooks/facts; Hind Siliguri font.
 
