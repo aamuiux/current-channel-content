@@ -11,6 +11,7 @@ import {ThumbLomba} from './ThumbLomba';
 import {Ep3, EP3_TOTAL} from './Ep3';
 import {Thumb3} from './Thumb3';
 import {Asol, ASOL_TOTAL} from './Asol';
+import {ThumbAsol} from './ThumbAsol';
 import {TOTAL as TOTAL2} from './timeline2';
 import {TOTAL, FPS} from './timeline';
 
@@ -22,6 +23,7 @@ export const Root: React.FC = () => (
     <Composition id="Lomba" component={Lomba} durationInFrames={LOMBA_TOTAL} fps={FPS} width={1080} height={1920} />
     <Composition id="Ep3" component={Ep3} durationInFrames={EP3_TOTAL} fps={FPS} width={1080} height={1920} />
     <Composition id="Asol" component={Asol} durationInFrames={ASOL_TOTAL} fps={FPS} width={1080} height={1920} />
+    <Composition id="ThumbAsol" component={ThumbAsol} durationInFrames={1} fps={FPS} width={1080} height={1920} />
     <Composition id="ThumbLomba" component={ThumbLomba} durationInFrames={1} fps={FPS} width={1080} height={1920} />
     <Composition id="ThumbPipra" component={ThumbPipra} durationInFrames={1} fps={FPS} width={1080} height={1920} />
     <Composition id="Thumb3" component={Thumb3} durationInFrames={1} fps={FPS} width={1080} height={1920} />

@@ -13,12 +13,12 @@ import {LINES, SHOTS, T, talkOf, bubbleNow, shotAt, GRAPHIC, KITCHEN, TOTAL, Who
 loadFonts();
 
 // ---------- cast ----------
-const NUSRAT: Spec = {...SALMA, id: 'NS', idCard: false};
+export const NUSRAT: Spec = {...SALMA, id: 'NS', idCard: false};
 const SK = {skin: SALMA.skin, skinShade: SALMA.skinShade, browColor: '#1d1512', hairColor: '#1d1512', lashes: true, lips: '#9a3a40'};
 const N6: Spec = {...SK2, ...SK, id: 'N6', H: 500, headR: 108, shoulderW: 136, hipW: 128, hair: 'pigtails', ribbon: '#e2483c', top: 'frock', topColor: '#f2a33c', topShade: '#d08422', topAccent: '#e2483c', sleeve: 'short', bottom: 'skirt', bottomColor: '#f2a33c', shoe: 'sandal', shoeColor: '#5a3a24', eyeScale: 1.16};
 const N12: Spec = {...SALMA, ...SK, id: 'N12', H: 625, headR: 110, shoulderW: 152, hipW: 142, hair: 'braid', ribbon: '#f6f6f2', top: 'kameez', topColor: '#3d6fb5', topShade: '#2d568f', topAccent: '#f6f6f2', sleeve: 'short', bottomColor: '#f6f6f2', bottomAccent: '#d8dbe0', backpack: '#e2483c', idCard: false, eyeScale: 1.1};
 const N18: Spec = {...SALMA, ...SK, id: 'N18', H: 765, headR: 112, shoulderW: 172, hipW: 166, hair: 'braid', ribbon: '#f1c94a', top: 'kameez', topColor: '#d65f7a', topShade: '#b3465f', topAccent: '#f1c94a', sleeve: 'long', idCard: false};
-const MA: Spec = {
+export const MA: Spec = {
   id: 'MA', H: 800, headR: 118, shoulderW: 206, hipW: 214, belly: 14, skin: SALMA.skin, skinShade: SALMA.skinShade,
   hair: 'bun', hairColor: '#241a16', top: 'saree', topColor: '#7a4fa3', topShade: '#5c3880', topAccent: '#946abd', sleeve: 'short',
   bottom: 'sareeSkirt', bottomColor: '#7a4fa3', bottomAccent: '#f1c94a', shoe: 'sandal', shoeColor: '#5a3a24', lashes: true, browColor: '#241a16', lips: '#9a3a40', teep: '#c8283c',
