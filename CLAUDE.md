@@ -40,7 +40,7 @@ deliverables/                  ← finished outputs: <story>-vN.mp4, <story>-thu
 lifeflicks-assets/ssss/        ← the character kit from the user: STYLE_GUIDE.md (voices, audio, video rules), SVG poses,
                                  original Remotion source (kit/source). STYLE_GUIDE.md is required reading for voices.
 lifeflicks-video/              ← the Remotion project (all videos are compositions here)
-  src/Root.tsx                 ← registers every composition (Ep1, Ep2, Pipra, Lomba, Thumb*)
+  src/Root.tsx                 ← registers every composition (Ep1, Ep2, Ep3, Pipra, Lomba, Asol, Thumb*)
   src/characters/              ← Person.tsx (the character renderer), specs.ts (all character specs), kuddus.ts (cast aliases)
   src/set/                     ← Stall.tsx (the shop set), EpProps/Ep2Props/PipraProps/LombaProps (per-story props)
   src/<Story>.tsx + src/timeline<Story>.ts  ← one composition + its shot/line timeline per story
@@ -62,7 +62,7 @@ lifeflicks-video/              ← the Remotion project (all videos are composit
 | শীতের গোসল পর্ব ৩ | `sheeter-gosol-ep3-script-v2.md` ("মানুষ, না ইট?", approved) | done (`audio/ep3/raw`, line list `audio/ep3/lines.json`) | `deliverables/sheeter-gosol-ep3-v1.mp4` (84.6 s) | thumb (with "পর্ব ৩" badge) + YT **and** Facebook SEO | composition `Ep3`, cover `Thumb3`, upload planned 28 Dec. Older ghost/crowd version: `sheeter-gosol-ep3-script.md` / `.html` |
 | পিঁপড়া সাক্ষী (ant witness) | `pipra-sakkhi-script.md` | done (`audio/pipra/raw`) | `deliverables/pipra-sakkhi-v1.mp4` | thumb + YT SEO | composition `Pipra`, cover `ThumbPipra` |
 | লম্বা চোর (height thief) | `lomba-chor-script.md` | done (`audio/lomba/raw`) | `deliverables/lomba-chor-v3.mp4` (v1, v2 kept; v3 = dawn fog fixed) | thumb + YT **and** Facebook SEO | composition `Lomba`, cover `ThumbLomba`. Latest and best-received format. |
-| আসল মেয়ে না (Nusrat's mother calls her by the dog's name) | `asol-meye-na-script.md` (approved) | done (`audio/asol/raw`, line list `audio/asol/lines.json`) | not made | — | prefix `AM_`. `AM_L07_MA` (the stove ban) is one clip played **four** times on purpose. Clips prepped with `tools/prep_audio_asol.py`; dialogue runs ~79 s, so tighten gaps in the timeline. Flashback follows the structure of a reference clip the user sent, with our own lines and look |
+| আসল মেয়ে না (Nusrat's mother calls her by the dog's name) | `asol-meye-na-script.md` (approved) | done (`audio/asol/raw`, line list `audio/asol/lines.json`) | `deliverables/asol-meye-na-v1.mp4` (83.8 s) | not made | composition `Asol`, prefix `AM_`. `AM_L07_MA` (the stove ban) is one clip played **four** times on purpose, always with the same mother pose (`BanMa`). New reusable art in `src/set/AsolProps.tsx`: kitchen, Montu the dog (sitting / running), cat, drawer of names, shelf photo of Mama's daughter Mitu, ledger page |
 | কাকেরা কেন শুধু ফজলুর পিছে লাগে | `kaker-shotru-script.md` | not made | not made | — | crow story, human-voice rewrite done; user moved on to লম্বা চোর before approving |
 | কাচে ভূতের লেখা | `kacher-bhooter-lekha-script.md` | — | — | — | **rejected** by the user ("moteo pochondo hoi nai"). Keep only as a bad example. |
 
@@ -168,6 +168,9 @@ Two more from পর্ব ৩ (`src/Ep3.tsx`, `src/timelineEp3.ts` is the newes
 (`bubbleNow()` handles it), and `parts` lets a bubble change mid-line so a punchline is not printed early. `tools/mix_ep3.py` reads its times from the
 timeline file. For a small fix after a full render, re-render only those frames with `node tools/patch_frames.mjs <Comp> out/<story>/patch 432-441 …`
 and lay them over the master with ffmpeg `overlay`. Encode the final with `-crf 19 -maxrate 9M -bufsize 18M` to stay under 100 MB.
+
+`src/Asol.tsx` + `src/timelineAsol.ts` is now the newest template (two sets, a split-screen call, `tools/mix_asol.py` reads shot times from the timeline). When a speaker stands in front of Mama,
+give the bubble a name tag (`name=`) instead of a tail: a tail that crosses Mama's head looks like Mama is speaking. Full renders go faster as one `remotion bundle` plus two `--frames` halves joined with ffmpeg concat.
 
 Video spec: 1080×1920, 60 fps, H.264 + AAC, under 3 minutes. Dialogue goes in speech bubbles; on-screen text for hooks/facts; Hind Siliguri font.
 
