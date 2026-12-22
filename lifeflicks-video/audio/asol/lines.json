@@ -1,0 +1,128 @@
+[
+ {
+  "id": "AM_L01_MA",
+  "voice": "Farzana - Gentle and Expressive",
+  "text": "[yelling, frustrated] সুমন! রুবি! মন্টু! আরে ওই, তুই!",
+  "n": 53
+ },
+ {
+  "id": "AM_L02_NUSRAT",
+  "voice": "Nusrat - Easygoing and Friendly",
+  "text": "[sulking, sniffling] মামা, আমি মনে হয় মায়ের আসল মেয়ে না!",
+  "n": 59
+ },
+ {
+  "id": "AM_L03_FAZLU",
+  "voice": "Rafiq - Steady and Persuasive",
+  "text": "[curious] মন্টু তোমার ছোট ভাই?",
+  "n": 30
+ },
+ {
+  "id": "AM_L04_NUSRAT",
+  "voice": "Nusrat - Easygoing and Friendly",
+  "text": "[upset] আরে না! মন্টু আমাগো কুত্তা!",
+  "n": 35
+ },
+ {
+  "id": "AM_L05_FAZLU",
+  "voice": "Rafiq - Steady and Persuasive",
+  "text": "[laughing hard] হা হা হা! তোমার সিরিয়াল কুত্তারও পরে!",
+  "n": 54
+ },
+ {
+  "id": "AM_L06_NURU",
+  "voice": "Kupjoler Manush - Rural Desi Storyteller",
+  "text": "[softly] কান্দে না, মিতু। আর কী করে, ক।",
+  "n": 39
+ },
+ {
+  "id": "AM_L07_MA",
+  "voice": "Farzana - Gentle and Expressive",
+  "text": "[scolding, sharp] চুলার কাছে যাবি না! হাত পুড়বো!",
+  "n": 49
+ },
+ {
+  "id": "AM_L08_MA",
+  "voice": "Farzana - Gentle and Expressive",
+  "text": "[scolding, loud] এত বড় মাইয়া, এক কাপ চা বানাইতে পারে না! শ্বশুরবাড়ি গিয়া কি পানি খাওয়াবি?",
+  "n": 94
+ },
+ {
+  "id": "AM_L09_NUSRAT",
+  "voice": "Nusrat - Easygoing and Friendly",
+  "text": "[exasperated] চুলায় গেলেও দোষ, না গেলেও দোষ!",
+  "n": 45
+ },
+ {
+  "id": "AM_L10_FAZLU",
+  "voice": "Rafiq - Steady and Persuasive",
+  "text": "[laughing uncontrollably] হা হা হা! এই জন্যই তুমি রোজ মামার দোকানে চা খাও!",
+  "n": 74
+ },
+ {
+  "id": "AM_L11_HABIB",
+  "voice": "Habib - Mellow and Grounded",
+  "text": "[cheerful, stumbling] হ্যালো, রনি! না, জনি! ধুর বাপ, তুই কোনটা?",
+  "n": 63
+ },
+ {
+  "id": "AM_L12_NUSRAT",
+  "voice": "Nusrat - Easygoing and Friendly",
+  "text": "[surprised] এই যে, গবেষণা করছে! আপন মানুষের নাম মাথায় এক খোপে থাকে। তাড়াহুড়ায় পাশেরটা উইঠা আসে।",
+  "n": 99
+ },
+ {
+  "id": "AM_L13_FAZLU",
+  "voice": "Rafiq - Steady and Persuasive",
+  "text": "[confused] কুত্তাও?",
+  "n": 19
+ },
+ {
+  "id": "AM_L14_NUSRAT",
+  "voice": "Nusrat - Easygoing and Friendly",
+  "text": "[giggling] কুত্তাও আছে। খালি বিলাই নাই!",
+  "n": 39
+ },
+ {
+  "id": "AM_L15_MA",
+  "voice": "Farzana - Gentle and Expressive",
+  "text": "[calling out, warm] সুমন! রুবি! মন্টু! ধুর! ভাত বাড়ছি, আয়!",
+  "n": 60
+ },
+ {
+  "id": "AM_L16_NUSRAT",
+  "voice": "Nusrat - Easygoing and Friendly",
+  "text": "[laughing softly] আইতাছি মা! মন্টুর আগেই!",
+  "n": 41
+ },
+ {
+  "id": "AM_L17_NURU",
+  "voice": "Kupjoler Manush - Rural Desi Storyteller",
+  "text": "[softly] সাবধানে যাইস, মিতু।",
+  "n": 28
+ },
+ {
+  "id": "AM_L18_NUSRAT",
+  "voice": "Nusrat - Easygoing and Friendly",
+  "text": "[puzzled] মামা, আমি তো নুসরাত। মিতু কে?",
+  "n": 39
+ },
+ {
+  "id": "AM_L19_HABIB",
+  "voice": "Habib - Mellow and Grounded",
+  "text": "[quietly] মামার মাইয়া। রাজশাহী পড়ে।",
+  "n": 37
+ },
+ {
+  "id": "AM_L20_FAZLU",
+  "voice": "Rafiq - Steady and Persuasive",
+  "text": "[hopeful] মামা, আমার নাম তো কোনোদিন ভুল করলেন না!",
+  "n": 49
+ },
+ {
+  "id": "AM_L21_NURU",
+  "voice": "Kupjoler Manush - Rural Desi Storyteller",
+  "text": "[deadpan] তোর নাম তো খাতায় লেখা আছে।",
+  "n": 37
+ }
+]

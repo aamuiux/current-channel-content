@@ -62,7 +62,7 @@ lifeflicks-video/              ← the Remotion project (all videos are composit
 | শীতের গোসল পর্ব ৩ | `sheeter-gosol-ep3-script-v2.md` ("মানুষ, না ইট?", approved) | done (`audio/ep3/raw`, line list `audio/ep3/lines.json`) | `deliverables/sheeter-gosol-ep3-v1.mp4` (84.6 s) | thumb (with "পর্ব ৩" badge) + YT **and** Facebook SEO | composition `Ep3`, cover `Thumb3`, upload planned 28 Dec. Older ghost/crowd version: `sheeter-gosol-ep3-script.md` / `.html` |
 | পিঁপড়া সাক্ষী (ant witness) | `pipra-sakkhi-script.md` | done (`audio/pipra/raw`) | `deliverables/pipra-sakkhi-v1.mp4` | thumb + YT SEO | composition `Pipra`, cover `ThumbPipra` |
 | লম্বা চোর (height thief) | `lomba-chor-script.md` | done (`audio/lomba/raw`) | `deliverables/lomba-chor-v3.mp4` (v1, v2 kept; v3 = dawn fog fixed) | thumb + YT **and** Facebook SEO | composition `Lomba`, cover `ThumbLomba`. Latest and best-received format. |
-| আসল মেয়ে না (Nusrat's mother calls her by the dog's name) | `asol-meye-na-script.md` | not made | not made | — | draft, waiting for the user's approval. Idea came from a reference clip the user sent; flashback 1 follows its structure (same ban at three ages, then the opposite scolding) with our own lines and look |
+| আসল মেয়ে না (Nusrat's mother calls her by the dog's name) | `asol-meye-na-script.md` (approved) | done (`audio/asol/raw`, line list `audio/asol/lines.json`) | not made | — | prefix `AM_`. `AM_L07_MA` (the stove ban) is one clip played **four** times on purpose. Clips prepped with `tools/prep_audio_asol.py`; dialogue runs ~79 s, so tighten gaps in the timeline. Flashback follows the structure of a reference clip the user sent, with our own lines and look |
 | কাকেরা কেন শুধু ফজলুর পিছে লাগে | `kaker-shotru-script.md` | not made | not made | — | crow story, human-voice rewrite done; user moved on to লম্বা চোর before approving |
 | কাচে ভূতের লেখা | `kacher-bhooter-lekha-script.md` | — | — | — | **rejected** by the user ("moteo pochondo hoi nai"). Keep only as a bad example. |
 
@@ -109,6 +109,7 @@ Nothing has been uploaded to YouTube/Facebook by Claude; the user uploads.
 - Settings: model **Eleven v4**, language **Auto**. One "Generate" gives two versions but bills once; download **Version 1** (lands in ~/Downloads),
   then move it to `lifeflicks-video/audio/<story>/raw/<PREFIX>_Lnn_<WHO>.mp3` before the next download, so files never get mixed up.
 - Website tips: click the voice name above the text to switch voice (it has a search box). Before pressing Generate, check that the character counter matches the line.
+  In the voice picker, hover the row and press its **Use** button; clicking the row only plays a preview.
   The tab only updates while it is being drawn, so use plain waits + a screenshot, not a JS polling loop. Press Generate once; if unsure, look at the page before pressing again.
 - Tags must be vocal (`[nervous, fast]`), not visual (`[eyebrow up]` does nothing).
 - Cast → website voice name:
