@@ -59,7 +59,7 @@ lifeflicks-video/              ← the Remotion project (all videos are composit
 |---|---|---|---|---|---|
 | শীতের গোসল পর্ব ১ | `sheeter-gosol-ep1-script*.html` | done | `deliverables/sheeter-gosol-ep1-v3.mp4` | thumb (with "পর্ব ১" badge) + YT SEO | composition `Ep1` |
 | শীতের গোসল পর্ব ২ | `sheeter-gosol-ep2-script.html` | done | `deliverables/sheeter-gosol-ep2-v1.mp4` | thumb (with "পর্ব ২" badge) | composition `Ep2`, cover `Thumb2`; black clip kept for ep 3 |
-| শীতের গোসল পর্ব ৩ | `sheeter-gosol-ep3-script-v2.md` (new story "মানুষ, না ইট?", waiting for user's OK) | not made | not made | — | older ghost/crowd version: `sheeter-gosol-ep3-script.md` / `.html` |
+| শীতের গোসল পর্ব ৩ | `sheeter-gosol-ep3-script-v2.md` ("মানুষ, না ইট?", approved) | done (`audio/ep3/raw`, line list `audio/ep3/lines.json`) | not made | — | upload planned 28 Dec. Hot/cold pour sounds made by `tools/pour_ep3.py`, user still has to confirm they are easy to tell apart on a phone. Older ghost/crowd version: `sheeter-gosol-ep3-script.md` / `.html` |
 | পিঁপড়া সাক্ষী (ant witness) | `pipra-sakkhi-script.md` | done (`audio/pipra/raw`) | `deliverables/pipra-sakkhi-v1.mp4` | thumb + YT SEO | composition `Pipra`, cover `ThumbPipra` |
 | লম্বা চোর (height thief) | `lomba-chor-script.md` | done (`audio/lomba/raw`) | `deliverables/lomba-chor-v3.mp4` (v1, v2 kept; v3 = dawn fog fixed) | thumb + YT **and** Facebook SEO | composition `Lomba`, cover `ThumbLomba`. Latest and best-received format. |
 | কাকেরা কেন শুধু ফজলুর পিছে লাগে | `kaker-shotru-script.md` | not made | not made | — | crow story, human-voice rewrite done; user moved on to লম্বা চোর before approving |
@@ -104,6 +104,8 @@ Nothing has been uploaded to YouTube/Facebook by Claude; the user uploads.
   The `elevenlabs` MCP tool and the built-in browser are signed in to a **different, nearly empty free account** — don't judge the budget from them.
 - Settings: model **Eleven v4**, language **Auto**. One "Generate" gives two versions but bills once; download **Version 1** (lands in ~/Downloads),
   then move it to `lifeflicks-video/audio/<story>/raw/<PREFIX>_Lnn_<WHO>.mp3` before the next download, so files never get mixed up.
+- Website tips: click the voice name above the text to switch voice (it has a search box). Before pressing Generate, check that the character counter matches the line.
+  The tab only updates while it is being drawn, so use plain waits + a screenshot, not a JS polling loop. Press Generate once; if unsure, look at the page before pressing again.
 - Tags must be vocal (`[nervous, fast]`), not visual (`[eyebrow up]` does nothing).
 - Cast → website voice name:
 

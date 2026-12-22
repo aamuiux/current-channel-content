@@ -1,0 +1,146 @@
+[
+ {
+  "id": "E3_L01_NURU",
+  "voice": "Kupjoler Manush - Rural Desi Storyteller",
+  "text": "[curious, hushed] এইটা মানুষ, না ইট?",
+  "n": 36
+ },
+ {
+  "id": "E3_L02_FAZLU",
+  "voice": "Rafiq - Steady and Persuasive",
+  "text": "[amazed, laughing] দশ লাখ মানুষ বইসা বইসা আন্ধার দেখছে!",
+  "n": 55
+ },
+ {
+  "id": "E3_L03_KUDDUS",
+  "voice": "Rakin - Warm",
+  "text": "[blocked nose, demanding] কাইল পুকুরে ঝাঁপ দিছি আমি! দেন, সাত দিনের চা দেন!",
+  "n": 75
+ },
+ {
+  "id": "E3_L04_NURU",
+  "voice": "Kupjoler Manush - Rural Desi Storyteller",
+  "text": "[deadpan] ঝাঁপ কই? খালি তো নুসরাতের আঙুল।",
+  "n": 41
+ },
+ {
+  "id": "E3_L05_NUSRAT",
+  "voice": "Nusrat - Easygoing and Friendly",
+  "text": "[innocent] ভাই, প্ল্যানে না ইট ফালানোর কথা আছিল?",
+  "n": 48
+ },
+ {
+  "id": "E3_L06_KUDDUS",
+  "voice": "Rakin - Warm",
+  "text": "[panicked, blurting] ইট তো আমি জংলায় ফালাইয়া দিছি!",
+  "n": 52
+ },
+ {
+  "id": "E3_L07_NURU",
+  "voice": "Kupjoler Manush - Rural Desi Storyteller",
+  "text": "[dry] ও। ইট তাইলে আছিল।",
+  "n": 23
+ },
+ {
+  "id": "E3_L08_KUDDUS",
+  "voice": "Rakin - Warm",
+  "text": "[desperate] চিল্লানিটা শুনেন নাই?",
+  "n": 33
+ },
+ {
+  "id": "E3_L09_FAZLU",
+  "voice": "Rafiq - Steady and Persuasive",
+  "text": "[screaming, then casual] আআআআ! এই যে, আমিও চিল্লাইলাম। আমি কি ভিজা?",
+  "n": 67
+ },
+ {
+  "id": "E3_L10_NUSRAT",
+  "voice": "Nusrat - Easygoing and Friendly",
+  "text": "[excited] আওয়াজেই কিন্তু ধরা যায়। গরম আর ঠান্ডা পানির আওয়াজ আলাদা।",
+  "n": 69
+ },
+ {
+  "id": "E3_L11_NURU",
+  "voice": "Kupjoler Manush - Rural Desi Storyteller",
+  "text": "[sarcastic] তিরিশ বছর চা ঢালি, আমি জানি না!",
+  "n": 43
+ },
+ {
+  "id": "E3_L12_NURU",
+  "voice": "Kupjoler Manush - Rural Desi Storyteller",
+  "text": "[firm] ফজলু, চোখ বন্ধ কর।",
+  "n": 25
+ },
+ {
+  "id": "E3_L13_FAZLU",
+  "voice": "Rafiq - Steady and Persuasive",
+  "text": "[confident, then yelping in pain] দুইয়েরটা চিকন। ওইটা ঠান্ডা। আর একেরটা... উহ্‌! গরম, গরম!",
+  "n": 91
+ },
+ {
+  "id": "E3_L14_NURU",
+  "voice": "Kupjoler Manush - Rural Desi Storyteller",
+  "text": "[annoyed] আঙুল ডুবাইতে কে কইছে?",
+  "n": 31
+ },
+ {
+  "id": "E3_L15_HABIB",
+  "voice": "Habib - Mellow and Grounded",
+  "text": "[calm] ছাড়ো তো আবার।",
+  "n": 21
+ },
+ {
+  "id": "E3_L16_HABIB",
+  "voice": "Habib - Mellow and Grounded",
+  "text": "[certain] মানুষ।",
+  "n": 16
+ },
+ {
+  "id": "E3_L17_HABIB",
+  "voice": "Habib - Mellow and Grounded",
+  "text": "[calm, wise] দুইবার আওয়াজ হইছে। একবার পড়ছে, একবার উঠছে। ইট তো আর নিজে উইঠা আসে না।",
+  "n": 84
+ },
+ {
+  "id": "E3_L18_FAZLU",
+  "voice": "Rafiq - Steady and Persuasive",
+  "text": "[astonished] চাচা, আপনে এত কিছু জানেন ক্যামনে?",
+  "n": 46
+ },
+ {
+  "id": "E3_L19_HABIB",
+  "voice": "Habib - Mellow and Grounded",
+  "text": "[casual] রোজ ভোরে ওই ঘাটেই গোসল করি। চল্লিশ বছর।",
+  "n": 48
+ },
+ {
+  "id": "E3_L20_NUSRAT",
+  "voice": "Nusrat - Easygoing and Friendly",
+  "text": "[shocked] আগে কন নাই ক্যান?",
+  "n": 27
+ },
+ {
+  "id": "E3_L21_HABIB",
+  "voice": "Habib - Mellow and Grounded",
+  "text": "[deadpan] কেউ তো জিগাও নাই।",
+  "n": 27
+ },
+ {
+  "id": "E3_L22_NURU",
+  "voice": "Kupjoler Manush - Rural Desi Storyteller",
+  "text": "[sly] চাচারে কোনোদিন চায়ের দাম দিতে দেখছো?",
+  "n": 43
+ },
+ {
+  "id": "E3_L23_KUDDUS",
+  "voice": "Rakin - Warm",
+  "text": "[shocked] এইটা তো ঠান্ডা!",
+  "n": 25
+ },
+ {
+  "id": "E3_L24_NURU",
+  "voice": "Kupjoler Manush - Rural Desi Storyteller",
+  "text": "[sly, amused] নিয়মে তো ঠান্ডাই লেখা আছিল।",
+  "n": 42
+ }
+]
