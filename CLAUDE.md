@@ -59,7 +59,7 @@ lifeflicks-video/              ← the Remotion project (all videos are composit
 |---|---|---|---|---|---|
 | শীতের গোসল পর্ব ১ | `sheeter-gosol-ep1-script*.html` | done | `deliverables/sheeter-gosol-ep1-v3.mp4` | thumb (with "পর্ব ১" badge) + YT SEO | composition `Ep1` |
 | শীতের গোসল পর্ব ২ | `sheeter-gosol-ep2-script.html` | done | `deliverables/sheeter-gosol-ep2-v1.mp4` | thumb (with "পর্ব ২" badge) | composition `Ep2`, cover `Thumb2`; black clip kept for ep 3 |
-| শীতের গোসল পর্ব ৩ | `sheeter-gosol-ep3-script.md` (+ older `.html`) | not made | not made | — | script only |
+| শীতের গোসল পর্ব ৩ | `sheeter-gosol-ep3-script-v2.md` (new story "মানুষ, না ইট?", waiting for user's OK) | not made | not made | — | older ghost/crowd version: `sheeter-gosol-ep3-script.md` / `.html` |
 | পিঁপড়া সাক্ষী (ant witness) | `pipra-sakkhi-script.md` | done (`audio/pipra/raw`) | `deliverables/pipra-sakkhi-v1.mp4` | thumb + YT SEO | composition `Pipra`, cover `ThumbPipra` |
 | লম্বা চোর (height thief) | `lomba-chor-script.md` | done (`audio/lomba/raw`) | `deliverables/lomba-chor-v3.mp4` (v1, v2 kept; v3 = dawn fog fixed) | thumb + YT **and** Facebook SEO | composition `Lomba`, cover `ThumbLomba`. Latest and best-received format. |
 | কাকেরা কেন শুধু ফজলুর পিছে লাগে | `kaker-shotru-script.md` | not made | not made | — | crow story, human-voice rewrite done; user moved on to লম্বা চোর before approving |
