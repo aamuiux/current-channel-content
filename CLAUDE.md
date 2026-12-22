@@ -59,7 +59,7 @@ lifeflicks-video/              ← the Remotion project (all videos are composit
 |---|---|---|---|---|---|
 | শীতের গোসল পর্ব ১ | `sheeter-gosol-ep1-script*.html` | done | `deliverables/sheeter-gosol-ep1-v3.mp4` | thumb (with "পর্ব ১" badge) + YT SEO | composition `Ep1` |
 | শীতের গোসল পর্ব ২ | `sheeter-gosol-ep2-script.html` | done | `deliverables/sheeter-gosol-ep2-v1.mp4` | thumb (with "পর্ব ২" badge) | composition `Ep2`, cover `Thumb2`; black clip kept for ep 3 |
-| শীতের গোসল পর্ব ৩ | `sheeter-gosol-ep3-script-v2.md` ("মানুষ, না ইট?", approved) | done (`audio/ep3/raw`, line list `audio/ep3/lines.json`) | not made | — | upload planned 28 Dec. Hot/cold pour sounds made by `tools/pour_ep3.py`, user still has to confirm they are easy to tell apart on a phone. Older ghost/crowd version: `sheeter-gosol-ep3-script.md` / `.html` |
+| শীতের গোসল পর্ব ৩ | `sheeter-gosol-ep3-script-v2.md` ("মানুষ, না ইট?", approved) | done (`audio/ep3/raw`, line list `audio/ep3/lines.json`) | `deliverables/sheeter-gosol-ep3-v1.mp4` (84.6 s; user has not reviewed it yet) | — | composition `Ep3`, upload planned 28 Dec. Older ghost/crowd version: `sheeter-gosol-ep3-script.md` / `.html` |
 | পিঁপড়া সাক্ষী (ant witness) | `pipra-sakkhi-script.md` | done (`audio/pipra/raw`) | `deliverables/pipra-sakkhi-v1.mp4` | thumb + YT SEO | composition `Pipra`, cover `ThumbPipra` |
 | লম্বা চোর (height thief) | `lomba-chor-script.md` | done (`audio/lomba/raw`) | `deliverables/lomba-chor-v3.mp4` (v1, v2 kept; v3 = dawn fog fixed) | thumb + YT **and** Facebook SEO | composition `Lomba`, cover `ThumbLomba`. Latest and best-received format. |
 | কাকেরা কেন শুধু ফজলুর পিছে লাগে | `kaker-shotru-script.md` | not made | not made | — | crow story, human-voice rewrite done; user moved on to লম্বা চোর before approving |
@@ -158,6 +158,11 @@ Prefix per story: `E2_` (ep 2), `P_` (পিঁপড়া), `LC_` (লম্�
 
 Visual rule learned the hard way: fog, mist, glow or any full-frame tint must be drawn in **screen space** (outside the camera
 `<g>`), and kept faint. Inside the camera it gets magnified on zoomed shots and washes out faces and bubbles (লম্বা চোর v2 → fixed in v3).
+
+Two more from পর্ব ৩ (`src/Ep3.tsx`, `src/timelineEp3.ts` is the newest template): a finished line's bubble must not carry over a cut
+(`bubbleNow()` handles it), and `parts` lets a bubble change mid-line so a punchline is not printed early. `tools/mix_ep3.py` reads its times from the
+timeline file. For a small fix after a full render, re-render only those frames with `node tools/patch_frames.mjs <Comp> out/<story>/patch 432-441 …`
+and lay them over the master with ffmpeg `overlay`. Encode the final with `-crf 19 -maxrate 9M -bufsize 18M` to stay under 100 MB.
 
 Video spec: 1080×1920, 60 fps, H.264 + AAC, under 3 minutes. Dialogue goes in speech bubbles; on-screen text for hooks/facts; Hind Siliguri font.
 
