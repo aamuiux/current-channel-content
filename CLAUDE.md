@@ -62,6 +62,7 @@ lifeflicks-video/              ← the Remotion project (all videos are composit
 | শীতের গোসল পর্ব ৩ | `sheeter-gosol-ep3-script-v2.md` ("মানুষ, না ইট?", approved) | done (`audio/ep3/raw`, line list `audio/ep3/lines.json`) | `deliverables/sheeter-gosol-ep3-v1.mp4` (84.6 s; user has not reviewed it yet) | — | composition `Ep3`, upload planned 28 Dec. Older ghost/crowd version: `sheeter-gosol-ep3-script.md` / `.html` |
 | পিঁপড়া সাক্ষী (ant witness) | `pipra-sakkhi-script.md` | done (`audio/pipra/raw`) | `deliverables/pipra-sakkhi-v1.mp4` | thumb + YT SEO | composition `Pipra`, cover `ThumbPipra` |
 | লম্বা চোর (height thief) | `lomba-chor-script.md` | done (`audio/lomba/raw`) | `deliverables/lomba-chor-v3.mp4` (v1, v2 kept; v3 = dawn fog fixed) | thumb + YT **and** Facebook SEO | composition `Lomba`, cover `ThumbLomba`. Latest and best-received format. |
+| আসল মেয়ে না (Nusrat's mother calls her by the dog's name) | `asol-meye-na-script.md` | not made | not made | — | draft, waiting for the user's approval. Idea came from a reference clip the user sent; only the "mother's contradictory scolding" idea was used, none of its lines or look |
 | কাকেরা কেন শুধু ফজলুর পিছে লাগে | `kaker-shotru-script.md` | not made | not made | — | crow story, human-voice rewrite done; user moved on to লম্বা চোর before approving |
 | কাচে ভূতের লেখা | `kacher-bhooter-lekha-script.md` | — | — | — | **rejected** by the user ("moteo pochondo hoi nai"). Keep only as a bad example. |
 
