@@ -28,6 +28,9 @@ export const Thumb2: React.FC = () => {
       <div style={{position: 'absolute', top: 340, width: 1080, ...st, fontSize: 150, color: '#ffffff'}}>লাইভে</div>
       <div style={{position: 'absolute', top: 500, width: 1080, ...st, fontSize: 170, color: '#ffd21f'}}>পুকুরে গোসল!?</div>
       <div style={{position: 'absolute', top: 1180, right: 70, ...st, fontSize: 260, color: '#e2483c', transform: 'rotate(10deg)'}}>!</div>
+      <div style={{position: 'absolute', top: 120, width: 1080, display: 'flex', justifyContent: 'center'}}>
+        <div style={{background: '#d9473d', border: `8px solid ${INK}`, borderRadius: 28, padding: '6px 44px 16px', fontFamily: FONT_DISPLAY, fontWeight: 800, fontSize: 96, lineHeight: 1.1, color: '#fff7e2', transform: 'rotate(-3deg)', boxShadow: '0 10px 0 rgba(0,0,0,0.4)'}}>পর্ব ২</div>
+      </div>
     </AbsoluteFill>
   );
 };

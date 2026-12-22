@@ -57,8 +57,8 @@ lifeflicks-video/              ← the Remotion project (all videos are composit
 
 | Story | Script | Voices | Video | Thumb + SEO | Notes |
 |---|---|---|---|---|---|
-| শীতের গোসল পর্ব ১ | `sheeter-gosol-ep1-script*.html` | done | `deliverables/sheeter-gosol-ep1-v3.mp4` | thumb + YT SEO | composition `Ep1` |
-| শীতের গোসল পর্ব ২ | `sheeter-gosol-ep2-script.html` | done | `deliverables/sheeter-gosol-ep2-v1.mp4` | thumb | composition `Ep2`; black clip kept for ep 3 |
+| শীতের গোসল পর্ব ১ | `sheeter-gosol-ep1-script*.html` | done | `deliverables/sheeter-gosol-ep1-v3.mp4` | thumb (with "পর্ব ১" badge) + YT SEO | composition `Ep1` |
+| শীতের গোসল পর্ব ২ | `sheeter-gosol-ep2-script.html` | done | `deliverables/sheeter-gosol-ep2-v1.mp4` | thumb (with "পর্ব ২" badge) | composition `Ep2`, cover `Thumb2`; black clip kept for ep 3 |
 | শীতের গোসল পর্ব ৩ | `sheeter-gosol-ep3-script.html` | not made | not made | — | script only |
 | পিঁপড়া সাক্ষী (ant witness) | `pipra-sakkhi-script.md` | done (`audio/pipra/raw`) | `deliverables/pipra-sakkhi-v1.mp4` | thumb + YT SEO | composition `Pipra`, cover `ThumbPipra` |
 | লম্বা চোর (height thief) | `lomba-chor-script.md` | done (`audio/lomba/raw`) | `deliverables/lomba-chor-v3.mp4` (v1, v2 kept; v3 = dawn fog fixed) | thumb + YT **and** Facebook SEO | composition `Lomba`, cover `ThumbLomba`. Latest and best-received format. |
