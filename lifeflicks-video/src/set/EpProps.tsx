@@ -74,9 +74,9 @@ export const Muffler: React.FC<{R: number; neckY: number}> = ({R, neckY}) => (
 );
 
 /** Steel cup-wash bucket. `empty` shows dry tea grounds and one leaf at the bottom. */
-export const Bucket: React.FC<{x: number; y: number; s?: number; top?: boolean}> = ({x, y, s = 1, top = false}) => (
+export const Bucket: React.FC<{x: number; y: number; s?: number; top?: boolean; shadow?: boolean}> = ({x, y, s = 1, top = false, shadow = true}) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
-    <ellipse cx={0} cy={6} rx={92} ry={16} fill="#000" opacity={0.18} />
+    {shadow && <ellipse cx={0} cy={6} rx={92} ry={16} fill="#000" opacity={0.18} />}
     <path d="M -80 -130 L 80 -130 L 62 0 L -62 0 Z" fill="url(#tin)" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
     <path d="M -76 -92 L 76 -92 M -70 -46 L 70 -46" stroke="#5f6f78" strokeWidth={4} opacity={0.6} />
     <ellipse cx={0} cy={-130} rx={80} ry={top ? 30 : 18} fill="#6d7d86" stroke={INK} strokeWidth={SW} />

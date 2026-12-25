@@ -57,7 +57,7 @@ lifeflicks-video/              ← the Remotion project (all videos are composit
 
 | Story | Script | Voices | Video | Thumb + SEO | Notes |
 |---|---|---|---|---|---|
-| শীতের গোসল পর্ব ১ | `sheeter-gosol-ep1-script*.html` | done | `deliverables/sheeter-gosol-ep1-v3.mp4` | thumb (with "পর্ব ১" badge) + YT SEO | composition `Ep1` |
+| শীতের গোসল পর্ব ১ | `sheeter-gosol-ep1-script*.html` | done | `deliverables/sheeter-gosol-ep1-v3.mp4` | thumb v2 `sheeter-gosol-ep1-thumb-v2.png` (Kuddus close-up; old thumb kept) + YT SEO | composition `Ep1`, cover `Thumb` |
 | শীতের গোসল পর্ব ২ | `sheeter-gosol-ep2-script.html` | done | `deliverables/sheeter-gosol-ep2-v1.mp4` | thumb (with "পর্ব ২" badge) + YT **and** Facebook SEO | composition `Ep2`, cover `Thumb2`; black clip kept for ep 3 |
 | শীতের গোসল পর্ব ৩ | `sheeter-gosol-ep3-script-v2.md` ("মানুষ, না ইট?", approved) | done (`audio/ep3/raw`, line list `audio/ep3/lines.json`) | `deliverables/sheeter-gosol-ep3-v1.mp4` (84.6 s) | thumb (with "পর্ব ৩" badge) + YT **and** Facebook SEO | composition `Ep3`, cover `Thumb3`, upload planned 28 Dec. Older ghost/crowd version: `sheeter-gosol-ep3-script.md` / `.html` |
 | পিঁপড়া সাক্ষী (ant witness) | `pipra-sakkhi-script.md` | done (`audio/pipra/raw`) | `deliverables/pipra-sakkhi-v1.mp4` | thumb + YT SEO | composition `Pipra`, cover `ThumbPipra` |
@@ -175,6 +175,7 @@ give the bubble a name tag (`name=`) instead of a tail: a tail that crosses Mama
 Video spec: 1080×1920, 60 fps, H.264 + AAC, under 3 minutes. Dialogue goes in speech bubbles; on-screen text for hooks/facts; Hind Siliguri font.
 
 ## Thumbnail + SEO
+- For ep 1 the user asked for a cover with only one character, zoomed on the action, background blurred, no one else, and a short big title (`src/Thumb.tsx`).
 - Thumbnail = a `Thumb<Story>.tsx` composition: blurred scene behind, a framed card of the key moment, two-line title (white + yellow),
   rendered with `npx remotion still src/index.ts Thumb<Story> ../deliverables/<story>-thumb.png`. Make the story's core idea readable at
   thumbnail size (for লম্বা চোর the user asked for a bigger ruler and a clearly visible measuring tape).
