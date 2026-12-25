@@ -10,12 +10,13 @@ import {FONT_DISPLAY, loadFonts} from './ui/fonts';
 
 loadFonts();
 
+// Keep all text and the face inside y 285..1635: web grids crop the cover to 4:5.
 // Episode 1 cover: only Kuddus, close up, pouring the bucket over his own head; empty stall blurred behind.
 const R = KUDDUS.headR;
 const HEAD = {x: 0, y: -KUDDUS.H + R}; // head centre, feet at (0, 0)
 const BUCKET = {x: 22, y: HEAD.y - 137}; // where the upturned bucket is drawn
-const ZOOM = 2.35;
-const AT = {x: 540, y: 1390}; // head centre on screen
+const ZOOM = 2.0;
+const AT = {x: 540, y: 1360}; // head centre on screen
 
 // two-bone arm that puts the hand on a target
 const ik = (s: Spec, side: 1 | -1, tx: number, ty: number): Arm => {
@@ -95,10 +96,10 @@ export const Thumb: React.FC = () => (
         <g transform={`translate(${BUCKET.x} ${BUCKET.y}) rotate(180 0 -65)`}><Bucket x={0} y={0} s={0.7} shadow={false} /></g>
       </g>
     </svg>
-    <div style={{position: 'absolute', top: 100, width: 1080, display: 'flex', justifyContent: 'center'}}>
-      <div style={{background: '#d9473d', border: `8px solid ${INK}`, borderRadius: 28, padding: '6px 48px 16px', fontFamily: FONT_DISPLAY, fontWeight: 800, fontSize: 100, lineHeight: 1.1, color: '#fff7e2', transform: 'rotate(-3deg)', boxShadow: '0 10px 0 rgba(0,0,0,0.4)'}}>পর্ব ১</div>
+    <div style={{position: 'absolute', top: 305, width: 1080, display: 'flex', justifyContent: 'center'}}>
+      <div style={{background: '#d9473d', border: `8px solid ${INK}`, borderRadius: 28, padding: '0 40px 10px', fontFamily: FONT_DISPLAY, fontWeight: 800, fontSize: 82, lineHeight: 1.1, color: '#fff7e2', transform: 'rotate(-3deg)', boxShadow: '0 10px 0 rgba(0,0,0,0.4)'}}>পর্ব ১</div>
     </div>
-    <Title top={270} size={190} color="#ffffff">৭ দিন</Title>
-    <Title top={465} size={220} color="#ffd21f">ফ্রি চা!</Title>
+    <Title top={445} size={150} color="#ffffff">৭ দিন</Title>
+    <Title top={600} size={180} color="#ffd21f">ফ্রি চা!</Title>
   </AbsoluteFill>
 );
