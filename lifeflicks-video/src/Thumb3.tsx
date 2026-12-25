@@ -9,6 +9,7 @@ import {FONT_DISPLAY} from './ui/fonts';
 import {rnd} from './lib/anim';
 
 // পর্ব ৩ cover, same card + badge layout as পর্ব ১ and ২. The question is the picture: did a man fall in, or a brick?
+// Keep all text inside y 285..1635: web grids crop the cover to 4:5.
 const CARD = {x: 90, y: 275, w: 900};
 const K = CARD.w / 1080;
 const WATER = 1500;
@@ -64,11 +65,11 @@ export const Thumb3: React.FC = () => {
       <div style={{position: 'absolute', left: CARD.x, top: CARD.y, width: CARD.w, height: 1920 * K, overflow: 'hidden', boxShadow: '0 24px 60px rgba(0,0,0,0.55)'}}>
         <div style={{width: 1080, height: 1920, transform: `scale(${K})`, transformOrigin: '0 0'}}><Scene /></div>
       </div>
-      <div style={{position: 'absolute', top: 330, width: 1080, ...st, fontSize: 168, color: '#ffffff'}}>মানুষ পড়ছে,</div>
-      <div style={{position: 'absolute', top: 505, width: 1080, ...st, fontSize: 230, color: '#ffd21f'}}>না ইট?</div>
-      <div style={{position: 'absolute', top: 1640, width: 1080, ...st, fontSize: 150, color: '#8fe0ff', transform: 'rotate(-4deg)'}}>ঝপাস!</div>
-      <div style={{position: 'absolute', top: 120, width: 1080, display: 'flex', justifyContent: 'center'}}>
-        <div style={{background: '#d9473d', border: `8px solid ${INK}`, borderRadius: 28, padding: '6px 44px 16px', fontFamily: FONT_DISPLAY, fontWeight: 800, fontSize: 96, lineHeight: 1.1, color: '#fff7e2', transform: 'rotate(-3deg)', boxShadow: '0 10px 0 rgba(0,0,0,0.4)'}}>পর্ব ৩</div>
+      <div style={{position: 'absolute', top: 440, width: 1080, ...st, fontSize: 140, color: '#ffffff'}}>মানুষ পড়ছে,</div>
+      <div style={{position: 'absolute', top: 585, width: 1080, ...st, fontSize: 185, color: '#ffd21f'}}>না ইট?</div>
+      <div style={{position: 'absolute', top: 1455, width: 1080, ...st, fontSize: 150, color: '#8fe0ff', transform: 'rotate(-4deg)'}}>ঝপাস!</div>
+      <div style={{position: 'absolute', top: 305, width: 1080, display: 'flex', justifyContent: 'center'}}>
+        <div style={{background: '#d9473d', border: `8px solid ${INK}`, borderRadius: 28, padding: '0 40px 10px', fontFamily: FONT_DISPLAY, fontWeight: 800, fontSize: 82, lineHeight: 1.1, color: '#fff7e2', transform: 'rotate(-3deg)', boxShadow: '0 10px 0 rgba(0,0,0,0.4)'}}>পর্ব ৩</div>
       </div>
     </AbsoluteFill>
   );
